@@ -162,7 +162,7 @@ const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return 
 Object.assign(ui,store.get('bits-ui')||{},{topic:'',st:''});
 
 /* ---------- storage: every note is kept on this device first, then synced to Google Drive ---------- */
-const CLIENT_ID='';   // optional: paste the Google client ID between the quotes to skip that setup step on new devices
+const CLIENT_ID='874598155836-obdguef9jdsunff0ocdrchvcqtr3lq5v.apps.googleusercontent.com';   // public identifier, not a secret
 const G='https://www.googleapis.com/',SCOPE='https://www.googleapis.com/auth/drive.file',APP='comedy-notebook';
 const entries=new Map();                      // id -> {id,data,fileId,md5,dirty,deleted}
 let meta_=store.get('cn-meta')||{},tok=store.get('cn-token'),idb,bc,msg='',busy=false,again=false,syncT,installer;
