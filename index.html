@@ -5,15 +5,17 @@
 <title>Comedy notebook</title>
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
-<meta name="theme-color" content="#f6f5f2">
+<meta name="theme-color" content="#2d5b87">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="fonts.css">
 <style>
-:root{color-scheme:light only;--bg:#fff;--ground:#f6f5f2;--ink:#2a2d30;--soft:#686c70;--line:#e6e4df;--acc:#38686b;--tint:#e1ecea;
---c1:#b0433a;--c2:#9c5f1c;--c3:#3d7549;--c4:#3a66a0;--c5:#75508f;--c6:#73777b;
+:root{color-scheme:light only;--bg:#fff;--ground:#f6f5f2;--ink:#2a2d30;--soft:#585c60;--line:#e0dfda;--acc:#235a87;--tint:#dcebfa;
+--en:#dcebfa;--en-i:#1b4870;--ar:#fbe9d9;--ar-i:#713f14;--joke:#ddf0de;--set:#e9e3f7;--l:var(--en);--li:var(--en-i);--btn:#bcdaf4;--deep:#2d5b87;
+--c1:#a83a32;--c2:#875013;--c3:#2f673c;--c4:#2f5b95;--c5:#6d4888;--c6:#5d6165;
 --h1:#fbf0c4;--h2:#f8dfe2;--h3:#dcefdc;--h4:#dce8f6}
+[data-l=ar]{--l:var(--ar);--li:var(--ar-i)}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html,body{height:100%}
 body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.5 Calibri,Carlito,"Noto Sans Arabic",system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow:hidden}
@@ -26,7 +28,7 @@ select{text-overflow:ellipsis;background:var(--ground) url("data:image/svg+xml,%
 .wrap{width:100%;max-width:820px;margin-inline:auto;padding-inline:16px}
 .scroller{flex:1;overflow-y:auto;overscroll-behavior:contain}
 .x{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.x::-webkit-scrollbar{display:none}.x>*{flex:none}
-.go{background:var(--acc);color:#fff;font-weight:700}.alt{background:var(--ground)}.plain{color:var(--acc);font-size:16px}
+.go{background:var(--btn);color:var(--en-i);font-weight:700}.alt{background:var(--ground)}.plain{color:var(--acc);font-size:16px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:3px;background:var(--ground);border-radius:12px;padding:3px}
 .seg button{padding:0 2px;font-size:16px;color:var(--soft)}.seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 4px #0002;font-weight:700;color:var(--acc)}
@@ -36,33 +38,35 @@ select{text-overflow:ellipsis;background:var(--ground) url("data:image/svg+xml,%
 .lab{font-size:15px;color:var(--soft);margin:0 0 6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-h1{font-size:34px;line-height:1.1;margin:0 0 12px}.hd{display:flex;justify-content:space-between;align-items:flex-start;padding-top:16px}
-#gear{padding:0 6px;margin-inline-end:-6px;color:var(--acc)}#gear svg{width:26px;height:26px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+h1{font-size:34px;line-height:1.1;margin:0 0 12px}#start{background:var(--deep)}#start h1,#gear{color:#fff}.hd{display:flex;justify-content:space-between;align-items:flex-start;padding-top:16px}
+#gear{padding:0 6px;margin-inline-end:-6px}#gear svg{width:26px;height:26px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 #start .scroller{display:flex}#langs{display:grid;gap:14px;padding-block:6px 20px;grid-auto-rows:minmax(170px,1fr);max-height:640px}
-.lang{position:relative;display:flex}.lang>button:first-child{flex:1;border-radius:22px;background:var(--bg);padding:20px;display:grid;align-content:center;justify-items:center;gap:4px}
-.lang strong{font-size:44px;line-height:1.35;color:var(--acc)}.lang span{color:var(--soft)}
-.lang>.go{position:absolute;right:14px;bottom:14px;border-radius:22px}
+.lang{position:relative;display:flex}.lang>button:first-child{flex:1;border-radius:22px;background:var(--l);padding:20px;display:grid;align-content:center;justify-items:center;gap:4px}
+.lang strong{font-size:44px;line-height:1.35;color:var(--li)}.lang span{color:var(--li)}
+.lang>.go{background:#fff;color:var(--li);position:absolute;right:14px;bottom:14px;border-radius:22px}
 @media(min-width:640px){#langs,#boxes{grid-template-columns:1fr 1fr}#boxes{align-items:start}}
 #boxes{display:grid;gap:14px;padding-bottom:30px}
-.box{background:var(--bg);border-radius:20px;padding:8px 16px 6px}.box header{display:flex;align-items:center;justify-content:space-between;min-height:52px}.box h2{margin:0;font-size:24px}.box h2 span{font-weight:400;color:var(--soft);font-size:17px;margin-inline-start:6px}
-.box header button{width:44px;padding:0;border-radius:50%;display:grid;place-items:center}.box header svg,#new svg{width:24px;height:24px;stroke:#fff;stroke-width:2.4;stroke-linecap:round;fill:none}
-.box .card{border-top:1px solid var(--line);border-radius:0;margin:0;padding:10px 0;background:none}.box .card b{font-size:18px}.box .card span{-webkit-line-clamp:1}.box .grp{margin:8px 0 4px}.box .none{color:var(--soft);margin:6px 0 12px}.box .all{border-top:1px solid var(--line);width:100%;border-radius:0;text-align:start;padding:0}
+.box{background:var(--joke);border-radius:20px;padding:8px 16px 6px}.box header{display:flex;align-items:center;justify-content:space-between;min-height:52px}.box.sets{background:var(--set)}.box h2{margin:0;font-size:24px}.box h2 span{font-weight:400;color:var(--soft);font-size:17px;margin-inline-start:6px}
+.box header button{width:44px;padding:0;border-radius:50%;display:grid;place-items:center}.box header svg,#new svg{width:24px;height:24px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+.box .card{border-radius:12px;margin:0 0 6px;padding:9px 12px;background:var(--bg)}.box .card>b{font-size:18px}.box .card>span{-webkit-line-clamp:1}.box .grp{margin:8px 0 4px}.box .none{color:var(--soft);margin:6px 0 12px}.box .all{width:100%;border-radius:0;text-align:start;padding:0}
 .find{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-bottom:10px}.find input{grid-column:1/-1}.find input,.find select{background-color:#e9e7e2}
 .find select.on{background-color:var(--tint);color:var(--acc);font-weight:700}
-.warn{background:var(--h1);font-size:16px}.warn .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px;padding-block:2px}.warn button{flex:none;font-weight:700;color:var(--acc);padding:0 8px}
+.warn{background:#e9ebed;font-size:16px}.warn .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px;padding-block:2px}.warn button{flex:none;font-weight:700;color:var(--acc);padding:0 8px}
 #rows{padding-top:4px;padding-bottom:90px}
+#list[data-k=sets] .card{background:var(--set)}.lh{background:var(--joke);padding-top:12px}#list[data-k=sets] .lh{background:var(--set)}#rows{padding-top:12px!important}.lh .find input,.lh .find select{background-color:#ffffffc0}
+.tp{display:inline-block;background:var(--t);color:var(--ti);border-radius:9px;padding:0 8px;margin:2px 0;line-height:1.5}.t0{--t:#cfe3f7;--ti:#1b4870}.t1{--t:#f9dcc4;--ti:#6d3a10}.t2{--t:#f7d3df;--ti:#76233f}.t3{--t:#c9e8e4;--ti:#14514c}.t4{--t:#dcd2f2;--ti:#44346f}.t5{--t:#e4d9cc;--ti:#53402a}.t6{--t:#f6cfc8;--ti:#7a2a1d}.t7{--t:#d8dcdf;--ti:#3b4248}
 .grp{font-size:16px;color:var(--soft);font-weight:400;margin:14px 4px 8px}
-.card{display:block;width:100%;text-align:start;padding:14px 16px;border-radius:16px;background:var(--bg);margin-bottom:10px}
-.card b{display:block;font-size:19px;line-height:1.4;overflow-wrap:anywhere}
-.card span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--soft);font-size:16px;overflow-wrap:anywhere}
+.card{display:block;width:100%;text-align:start;padding:14px 16px;border-radius:16px;background:var(--joke);margin-bottom:10px}
+.card>b,.card>div:not(.rich)>b{display:block;font-size:19px;line-height:1.4;overflow-wrap:anywhere}
+.card>span,.card>div:not(.rich)>span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--soft);font-size:16px;overflow-wrap:anywhere}
 .card small{display:block;font-size:14px;color:var(--acc);margin-top:4px}.r small{text-align:end}
 .empty{padding:16vh 16px 0;text-align:center}.empty b{display:block;font-size:22px;line-height:1.25;margin-bottom:6px}.empty p{margin:0 auto;color:var(--soft);max-width:32ch}
 #new{position:fixed;inset-inline-end:max(16px,calc(50vw - 394px));bottom:calc(20px + env(safe-area-inset-bottom,0px));width:58px;height:58px;padding:0;border-radius:50%;box-shadow:0 4px 14px #0003;display:grid;place-items:center}
 
 @keyframes push{from{transform:translateX(100%)}}@keyframes rise{from{transform:translateY(100%)}}
 .view:not(#start){animation:push .22s ease-out}
-.bar{color:var(--acc);display:flex;align-items:center;gap:2px;min-height:52px;padding-inline:6px}
-.bar button{font-size:18px;padding:0 10px}.state{flex:1;font-size:14px;text-align:center;color:var(--soft)}
+.bar{background:var(--l);color:var(--li);display:flex;align-items:center;gap:0;min-height:52px;padding-inline:max(6px,calc(50% - 404px))}
+.bar button{font-size:16px;padding:0 7px}.mid{flex:1;text-align:center;line-height:1.2;padding:0 2px}.mid strong{display:block;font-size:15px;line-height:1.55}.state{font-size:13px}
 #edit,#stage{background:var(--bg)}
 #tools{border-block:1px solid var(--line)}
 #tools .x{gap:2px;padding:4px 8px;max-width:820px;margin:auto}
@@ -72,14 +76,17 @@ h1{font-size:34px;line-height:1.1;margin:0 0 12px}.hd{display:flex;justify-conte
 #tools.rtl .flip svg{transform:scaleX(-1)}
 #pal .sw{width:44px;font-weight:700;font-size:19px}#pal .sw i{font-style:normal;display:grid;place-items:center;width:32px;height:32px;border-radius:8px}
 #ver{margin:12px 0 0}
-.big{background:none;border-radius:0;padding:4px 0;height:58px;font-size:27px;font-weight:700;line-height:1.7;outline:0}#title{font-size:21px;height:50px}#crumb{margin:12px 0 0}#subs{display:grid}#addsub{background:var(--bg);color:var(--acc);font-weight:700;margin-bottom:20px}#jokev .info{border:0;padding-top:0}#jokev .seg,#jokev .chip,#jokev .hist{background-color:#ebe9e4}#jokev .seg button[aria-pressed=true]{background:var(--bg)}#jokev .chip[aria-pressed=true]{background:var(--tint)}#jver{margin:4px 0 2px}
+.big{background:none;border-radius:0;padding:4px 0;height:58px;font-size:27px;font-weight:700;line-height:1.7;outline:0}#title{font-size:21px;height:50px}#crumb{margin:12px 0 0}#addsub{background:var(--bg);border:1px solid #b9cfe2;color:var(--acc);font-weight:700;margin-bottom:20px}
+textarea{font:inherit;color:inherit;width:100%;border:0;border-radius:12px;background:#ebe9e4;padding:9px 12px;resize:none;display:block;outline-offset:-2px;overflow:hidden;line-height:1.5}
+.row{display:flex;justify-content:space-between;align-items:center;min-height:44px}.row .lab{margin:0}.row .plain{padding-inline-end:4px}#items{padding-top:0!important}
+#addtag{font-weight:700;padding:0;margin-bottom:14px}.it.tagrow{background:none;border-top:1px solid var(--line);border-radius:0;margin:0}.tagrow .h{width:34px;margin-inline-start:-8px}.tagrow .part{flex:1;border:0}.tagrow .x{flex:none;color:var(--soft);padding:0;width:40px;align-self:start;font-size:20px;display:block}.tagrow.drag{background:var(--bg)}#jokev .info{border:0;padding-top:0}#jokev .seg,#jokev .chip,#jokev .hist{background-color:#ebe9e4}#jokev .seg button[aria-pressed=true]{background:var(--bg)}#jokev .chip[aria-pressed=true]{background:var(--t)}#jver{margin:12px 0 2px}#hubname{margin-top:14px}#pick .find{padding-top:12px}
 .part{padding:10px 0 12px;border-top:1px solid var(--line)}
 .part h3{margin:0 0 2px;font-size:15px;font-weight:700;color:var(--acc)}
 .rich{position:relative;outline:0;font-size:19px;line-height:1.65;overflow-wrap:anywhere}
 .part .rich{min-height:48px;padding-bottom:8px}#premise{min-height:96px}
 .rich.blank::before{content:attr(data-hint);color:#8a8d90;position:absolute;inset-inline-start:0;pointer-events:none}
 .info{border-top:1px solid var(--line);padding:14px 0 40vh;display:grid;gap:16px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:var(--ground);border-radius:22px;font-size:16px}.chip[aria-pressed=true]{background:var(--tint);color:var(--acc);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{background:var(--ground);border-radius:22px;font-size:16px}.chip[aria-pressed=true]{background:var(--t);color:var(--ti);font-weight:700}
 .hist{display:block;width:100%;text-align:start;background:var(--ground);border-radius:12px;padding:8px 12px;margin-bottom:6px;font-size:16px}.hist em{display:block;font-style:normal;color:var(--soft);overflow-wrap:anywhere}
 .tell{margin:0 0 8px;font-size:16px}
 .rich h2{font-size:23px;line-height:1.35;margin:14px 0 6px}.rich ul,.rich ol{margin:4px 0;padding:0;padding-inline-start:26px}.rich p{margin:0}
@@ -88,23 +95,27 @@ h1{font-size:34px;line-height:1.1;margin:0 0 12px}.hd{display:flex;justify-conte
 .rich font[color="#000000"]{color:var(--ink)}.rich font[color="#c8102e"]{color:var(--c1)}.rich font[color="#b85000"]{color:var(--c2)}.rich font[color="#0b7a43"]{color:var(--c3)}.rich font[color="#1557c0"]{color:var(--c4)}.rich font[color="#7a2bb5"]{color:var(--c5)}.rich font[color="#757075"]{color:var(--c6)}
 .rich [style*="rgb(255, 224, 102)"]{background:var(--h1)!important}.rich [style*="rgb(255, 194, 212)"]{background:var(--h2)!important}.rich [style*="rgb(185, 239, 201)"]{background:var(--h3)!important}.rich [style*="rgb(191, 220, 255)"]{background:var(--h4)!important}
 
-#setv .two input,#setv .two button{background:var(--bg)}#setv .two .go{background:var(--acc)}
+#setv .two input,#setv .two button{background:var(--bg)}#setv .two .go{background:var(--btn)}
 #when{display:flex;align-items:center;gap:8px;margin:2px 0 10px}#when label{flex:none;color:var(--soft);font-size:16px}#when input{background:var(--bg);flex:1}#when button{flex:none;padding:0 6px}
 #items{padding:14px 0 30vh}
-.it{display:flex;background:var(--bg);border-radius:16px;margin-bottom:10px;align-items:stretch}
-.it .main{flex:1}.it .card{margin:0;padding-inline-start:4px;background:none}
+.it{display:flex;background:var(--joke);border-radius:16px;margin-bottom:10px;align-items:stretch}#items .it{background:var(--set)}
+.it .main{flex:1;padding-block:2px}.it .card{margin:0;padding-inline:4px;background:none}
 .it .h{flex:none;width:46px;padding:0;touch-action:none;cursor:grab;color:var(--soft);font-size:15px;display:grid;place-content:center;justify-items:center;gap:2px;user-select:none;-webkit-user-select:none}
-.it .h svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;stroke-linecap:round}
-.it.cont{margin-top:-6px}.it .main>.st{display:inline-block;font-size:14px;padding:0 0 10px 4px}
+.it .h svg,.ex svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.ex{flex:none;width:44px;padding:0;color:var(--soft);display:grid;place-items:center;align-self:start;margin-top:6px}.ex[aria-expanded=true] svg{transform:rotate(180deg)}
 .it.drag{box-shadow:0 6px 20px #0003;outline:2px solid var(--acc)}
-.it .seg{margin:0 12px 12px 4px}.it .seg .st::before,#info .seg .st::before{display:none}
+#items .gh{border-radius:16px 16px 0 0;margin:0;min-height:54px}.gh .main{align-self:center;padding:8px 14px 8px 4px}.gh b{font-size:19px;line-height:1.4;overflow-wrap:anywhere}.about{color:var(--soft);font-size:16px;overflow-wrap:anywhere}
+#items .child{border-radius:0;margin:0;border-top:1px solid #fff}#items .child .h{width:58px;padding-inline-start:18px}#items .child.last{border-radius:0 0 16px 16px;margin-bottom:10px}#items .child .card>b{font-size:17px;font-weight:400}#items .child .card.t>b{font-weight:700}
+.units .child{display:none}#items.units .gh{border-radius:16px;margin-bottom:10px}
+.it .seg{margin:0 0 10px 4px;background:#ffffff80}.it .seg .st::before,#info .seg .st::before{display:none}
+.card .rich{color:var(--soft);font-size:16px;line-height:1.5;margin-top:3px}.card .rich h2{font-size:17px;margin:2px 0}
 #pick .bot{flex:none;background:var(--bg);border-top:1px solid var(--line);padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}#pick .bot button{width:100%}
-#prow{padding-bottom:20px}.pj{background:var(--bg);border-radius:16px;margin-bottom:10px;overflow:hidden}#prow .card{display:grid;grid-template-columns:30px 1fr;gap:10px;margin:0;border-radius:0}#prow .sub{padding-inline-start:34px;border-top:1px solid var(--line)}#prow .sub b{font-size:17px;font-weight:400}.pj .more{width:100%;border-top:1px solid var(--line);border-radius:0;text-align:start;padding-inline-start:56px}#prow .card>i{width:26px;height:26px;border-radius:50%;border:2px solid #b9bcbd;margin-top:2px;display:grid;place-items:center;font-style:normal;color:#fff;font-size:15px;line-height:1}
-#prow [aria-pressed=mixed]>i{border-color:var(--acc);color:var(--acc)}#prow [aria-pressed=true]>i{background:var(--acc);border-color:var(--acc)}#prow [aria-pressed=true]{background:var(--tint)}#prow :disabled{opacity:.55}
+#prow{padding-bottom:20px}.pj{background:var(--joke);border-radius:16px;margin-bottom:10px;overflow:hidden}#prow .card{display:grid;grid-template-columns:30px 1fr;gap:10px;margin:0;border-radius:0;background:none}#prow .sub{padding-inline-start:34px;border-top:1px solid var(--line)}#prow .sub>div>b{font-size:17px;font-weight:400}.pj .more{width:100%;border-top:1px solid var(--line);border-radius:0;text-align:start;padding-inline-start:56px}#prow .card>i{width:26px;height:26px;border-radius:50%;border:2px solid #b9bcbd;margin-top:2px;display:grid;place-items:center;font-style:normal;color:#fff;font-size:15px;line-height:1}
+#prow [aria-pressed=mixed]>i{border-color:var(--acc);color:var(--acc)}#prow [aria-pressed=true]>i{background:var(--acc);border-color:var(--acc)}#prow [aria-pressed=true]{background:#c6e4c8}#prow :disabled{opacity:.55}
 #lines{font-size:calc(1px*var(--fs,26));padding-bottom:50vh}#lines section{padding:.5em 0;border-bottom:1px solid var(--line)}#lines h2{font-size:.72em;margin:0 0 .15em;color:var(--acc);line-height:1.5}#lines .rich{font-size:1em;line-height:1.5}#lines p{margin:0;color:var(--soft);font-size:.8em}#lines.short h2{font-size:1.15em;margin:0;color:var(--ink)}
 dialog{border:0;border-radius:22px 22px 0 0;background:var(--bg);color:var(--ink);padding:22px 18px calc(18px + env(safe-area-inset-bottom,0px));width:100%;max-width:560px;max-height:88%;margin:auto auto 0;overflow:auto;animation:rise .24s ease-out}
 dialog::backdrop{background:#2a2d3066}dialog h2{margin:0 0 12px;font-size:22px}dialog p{font-size:15px;color:var(--soft);margin:4px 0 14px}
-.li{display:flex;gap:4px;margin-bottom:8px}.li button{padding:0 10px;font-size:16px;flex:none}
+.sw8{width:44px;padding:0!important;display:grid;place-items:center}.sw8 i{width:26px;height:26px;border-radius:50%;background:var(--t);border:2px solid var(--ti)}.li{display:flex;gap:4px;margin-bottom:8px}.li button{padding:0 10px;font-size:16px;flex:none}
 .wide{width:100%}#set .two{margin:10px 0}#inst{grid-column:1/-1}#smsg:not(:empty){color:var(--ink);font-weight:700}
 #toast{position:fixed;inset-inline:16px;bottom:calc(146px + env(safe-area-inset-bottom,0px));max-width:420px;margin:auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:6px 6px 6px 16px;display:flex;align-items:center;justify-content:space-between;min-height:52px;z-index:9}#toast button{font-weight:700;flex:none}
 </style>
@@ -117,61 +128,63 @@ dialog::backdrop{background:#2a2d3066}dialog h2{margin:0 0 12px;font-size:22px}d
 </div>
 
 <div class="view" id="hub" hidden>
-  <header class="bar wrap"><button class="back">‹ Languages</button></header>
+  <header class="bar"><button class="back">‹ Languages</button></header>
   <div class="warn" role="status" hidden><div class="wrap"><span></span><button></button></div></div>
   <main class="scroller"><div class="wrap"><h1 id="hubname"></h1><div id="boxes"></div></div></main>
 </div>
 
 <div class="view" id="list" hidden>
-  <header class="bar wrap"><button class="back">‹ Back</button></header>
-  <div class="wrap"><h1 id="head"></h1><div class="find"><input id="q" type="search" placeholder="Search" aria-label="Search" autocomplete="off"><select id="ftopic" aria-label="Filter by topic"></select><select id="fstat" aria-label="Filter by status"></select></div></div>
+  <header class="bar"><button class="back">‹ Back</button><div class="mid"><strong class="ln"></strong></div><button style="visibility:hidden" aria-hidden="true" tabindex="-1">‹ Back</button></header>
+  <div class="lh"><div class="wrap"><h1 id="head"></h1><div class="find"><input id="q" type="search" placeholder="Search" aria-label="Search" autocomplete="off"><select id="ftopic" aria-label="Filter by topic"></select><select id="fstat" aria-label="Filter by status"></select></div></div></div>
   <main class="scroller"><div class="wrap" id="rows"></div></main>
   <button id="new" class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></button>
 </div>
 
 <div class="view" id="jokev" hidden>
-  <header class="bar wrap"><button class="back">‹ Back</button><div class="state" role="status"></div><button id="jcopy">Copy</button><button id="jdel">Delete</button></header>
+  <header class="bar"><button class="back">‹ Back</button><div class="mid"><strong class="ln"></strong><div class="state" role="status"></div></div><button id="jcopy">Copy</button><button id="jdup">Duplicate</button><button id="jdel">Delete</button></header>
   <main class="scroller"><div class="wrap">
     <div id="jver" class="seg" role="group" aria-label="Version" hidden></div>
     <input id="jtitle" class="big" placeholder="Joke title" aria-label="Joke title" autocomplete="off">
-    <p class="lab">Sub-jokes</p><div id="subs"></div><button id="addsub" class="wide">+ Add sub-joke</button>
+    <textarea id="desc" rows="1" placeholder="Description or intro line" aria-label="Description"></textarea>
+    <div class="row"><p class="lab">Sub-jokes</p><button id="jall" class="plain"></button></div><div id="subs"></div><button id="addsub" class="wide">+ Add sub-joke</button>
     <div id="jinfo" class="info"></div>
   </div></main>
 </div>
 
 <div class="view" id="edit" hidden>
-  <header class="bar wrap"><button class="back">‹ Back</button><div class="state" role="status"></div><button id="copy">Copy</button><button id="del">Delete</button></header>
+  <header class="bar"><button class="back">‹ Back</button><div class="mid"><strong class="ln"></strong><div class="state" role="status"></div></div><button id="copy">Copy</button><button id="edup">Duplicate</button><button id="del">Delete</button></header>
   <div id="tools"><div class="x" id="bar" role="toolbar" aria-label="Formatting"></div><div class="x" id="pal" hidden></div></div>
   <main class="scroller"><div class="wrap">
     <p id="crumb" class="lab"></p>
     <div id="ver" class="seg" role="group" aria-label="Version" hidden></div>
-    <input id="title" class="big" placeholder="Sub-joke title (optional)" aria-label="Sub-joke title" autocomplete="off">
+    <input id="title" class="big" placeholder="Sub-joke title" aria-label="Sub-joke title" autocomplete="off">
     <section class="part"><h3 id="l1">Setup</h3><div class="rich" id="setup" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="l1" data-hint="What they need to know first"></div></section>
     <section class="part"><h3 id="l2">Premise</h3><div class="rich" id="premise" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="l2" data-hint="The idea"></div></section>
     <section class="part"><h3 id="l3">Punchline</h3><div class="rich" id="punch" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="l3" data-hint="The laugh"></div></section>
+    <div id="tags"></div><button id="addtag" class="plain">+ Add tag</button>
     <div id="info" class="info"></div>
   </div></main>
 </div>
 
 <div class="view" id="setv" hidden>
-  <header class="bar wrap"><button class="back">‹ Back</button><div class="state" role="status"></div><button id="dup">Duplicate</button><button id="sdel">Delete</button></header>
+  <header class="bar"><button class="back">‹ Back</button><div class="mid"><strong class="ln"></strong><div class="state" role="status"></div></div><button id="dup">Duplicate</button><button id="sdel">Delete</button></header>
   <main class="scroller"><div class="wrap">
     <input id="stitle" class="big" placeholder="Set name" aria-label="Set name" autocomplete="off">
     <div id="when"><label for="date">Gig date</label><input id="date" type="date"><button id="nodate" class="plain">Clear</button></div>
     <div class="two"><button id="addj" class="go">Add jokes</button><button id="write">Write new</button><button id="onstage">Stage view</button><button id="scopy">Copy text</button></div>
-    <div id="items"></div>
+    <div class="row"><span></span><button id="sall" class="plain"></button></div><div id="items"></div>
   </div></main>
 </div>
 
 <div class="view" id="pick" hidden>
-  <header class="bar wrap"><button class="back">‹ Set</button><div class="state" role="status"></div></header>
+  <header class="bar"><button class="back">‹ Set</button><div class="mid"><strong class="ln"></strong><div class="state" role="status"></div></div></header>
   <div class="wrap find"><input id="pq" type="search" placeholder="Search jokes" aria-label="Search jokes" autocomplete="off"><select id="ptopic" aria-label="Filter by topic"></select><select id="pstat" aria-label="Filter by status"></select></div>
   <main class="scroller"><div class="wrap" id="prow"></div></main>
   <div class="bot"><div class="wrap"><button id="addsel" class="go">Add</button></div></div>
 </div>
 
 <div class="view" id="stage" hidden>
-  <header class="bar wrap"><button class="back">‹ Set</button><div class="state"></div><button id="mode">Titles only</button><button id="small" aria-label="Smaller text">A−</button><button id="big" aria-label="Larger text">A+</button></header>
+  <header class="bar"><button class="back">‹ Set</button><div class="mid"><strong class="ln"></strong><div class="state"></div></div><button id="mode">Titles only</button><button id="small" aria-label="Smaller text">A−</button><button id="big" aria-label="Larger text">A+</button></header>
   <main class="scroller"><div class="wrap" id="lines"></div></main>
 </div>
 
@@ -211,50 +224,53 @@ const filt={topic:'',stat:''},pfilt={topic:'',stat:''};
 const saveUi=()=>store.set('cn-ui',ui);
 
 /* ---------- data: jokes are the master; a set holds its own copy of each sub-joke picked for it ----------
-   joke2 {kind,lang:'ar'|'en'|'both',title:{ar,en},subs:[{id,v:{ar:{title,setup,premise,punch},en:{…}}}],topics,status,created,updated}
-   set2  {kind,title,lang,date:''|'YYYY-MM-DD',items:[{id,from:joke id,sub:sub-joke id,joke:its title,base,title,setup,premise,punch,mark,note}],created,updated}
+   joke3 {kind,lang:'ar'|'en'|'both',title:{ar,en},desc:{ar,en},subs:[{id,status,v:{ar:{title,setup,premise,punch,tags:[…]},en:{…}}}],topics,status,created,updated}
+   set3  {kind,title,lang,date:''|'YYYY-MM-DD',items:[{id,from:joke id,sub:sub-joke id,joke:its title,base,title,setup,premise,punch,tags,mark,note}],created,updated}
    When the shape changes, give it a new kind: older copies of the app then refuse it instead of emptying it. */
 const str=x=>typeof x==='string'?x:'',arr=x=>Array.isArray(x)?x:[];
-const text=v=>({title:str(v?.title),setup:str(v?.setup),premise:str(v?.premise),punch:str(v?.punch)});
+const text=v=>({title:str(v?.title),setup:str(v?.setup),premise:str(v?.premise),punch:str(v?.punch),tags:arr(v?.tags).filter(x=>typeof x==='string'&&x)});
 function norm(d){
   if(!d||typeof d!=='object')return null;
   const t={created:+d.created||0,updated:+d.updated||0},mark=m=>m==='ok'?'fine':MARK[m]?m:'';
-  if(d.kind==='set2'||d.kind==='set')return{kind:'set2',title:str(d.title),lang:d.lang==='en'?'en':'ar',date:/^\d{4}-\d\d-\d\d$/.test(d.date)?d.date:'',items:arr(d.items).filter(i=>i&&typeof i.id==='string').map(i=>{
+  if(/^set[23]?$/.test(d.kind))return{kind:'set3',title:str(d.title),lang:d.lang==='en'?'en':'ar',date:/^\d{4}-\d\d-\d\d$/.test(d.date)?d.date:'',items:arr(d.items).filter(i=>i&&typeof i.id==='string').map(i=>{
     const x=text(i),from=str(i.from);let sub=str(i.sub),joke=str(i.joke),base=str(i.base);
     if(d.kind==='set'&&from){const same=sig(x)===base;joke=x.title;x.title='';sub='s1';base=same?sig(x):'?'}
     return{id:i.id,from,sub,joke,base,...x,mark:mark(i.mark),note:str(i.note)}}),...t};
   const topics=arr(d.topics).filter(x=>typeof x==='string'),status=STAT[d.status]?d.status:'new',rest={topics,status,...(d.section?{section:str(d.section)}:{}),...t};
-  if(d.kind==='joke2'){const subs=arr(d.subs).filter(s=>s&&typeof s.id==='string').map(s=>({id:s.id,v:{ar:text(s.v?.ar),en:text(s.v?.en)}}));
-    return{kind:'joke2',lang:/^(ar|en|both)$/.test(d.lang)?d.lang:'ar',title:{ar:str(d.title?.ar),en:str(d.title?.en)},subs:subs.length?subs:[blank('s1')],...rest}}
+  if(/^joke[23]$/.test(d.kind)){const subs=arr(d.subs).filter(s=>s&&typeof s.id==='string').map(s=>({id:s.id,status:STAT[s.status]?s.status:status,v:{ar:text(s.v?.ar),en:text(s.v?.en)}}));
+    return{kind:'joke3',lang:/^(ar|en|both)$/.test(d.lang)?d.lang:'ar',title:{ar:str(d.title?.ar),en:str(d.title?.en)},desc:{ar:str(d.desc?.ar),en:str(d.desc?.en)},subs:subs.length?subs:[blank('s1',status)],...rest}}
   // jokes and notes from earlier versions become a joke with one sub-joke
-  if(d.kind==='joke'){const a=text(d.v?.ar),e=text(d.v?.en);return{kind:'joke2',lang:/^(ar|en|both)$/.test(d.lang)?d.lang:'ar',title:{ar:a.title,en:e.title},subs:[{id:'s1',v:{ar:{...a,title:''},en:{...e,title:''}}}],...rest}}
-  if(typeof d.html==='string'){const lang=d.lang==='en'?'en':'ar',b=blank('s1');b.v[lang].premise=d.html;return{kind:'joke2',lang,title:{ar:'',en:'',[lang]:str(d.title)},subs:[b],...rest}}
+  if(d.kind==='joke'){const a=text(d.v?.ar),e=text(d.v?.en);return{kind:'joke3',lang:/^(ar|en|both)$/.test(d.lang)?d.lang:'ar',title:{ar:a.title,en:e.title},desc:{ar:'',en:''},subs:[{id:'s1',status,v:{ar:{...a,title:''},en:{...e,title:''}}}],...rest}}
+  if(typeof d.html==='string'){const lang=d.lang==='en'?'en':'ar',b=blank('s1',status);b.v[lang].premise=d.html;return{kind:'joke3',lang,title:{ar:'',en:'',[lang]:str(d.title)},desc:{ar:'',en:''},subs:[b],...rest}}
   return null;
 }
-const blank=id=>({id,v:{ar:text(),en:text()}});
+const blank=(id,status='new')=>({id,status,v:{ar:text(),en:text()}});
 const drafts=new Map();   // new and still empty: not saved until something is written
 const get=id=>{const e=entries.get(id);return e&&!e.deleted?e.data:drafts.get(id)};
 const all=k=>[...notes()].filter(([,d])=>d.kind===k);
 const flat=new Map();
 function plain(h){if(!h)return'';let t=flat.get(h);if(t===undefined){t=new DOMParser().parseFromString(h.replace(/<(\/?(div|p|li|h2|blockquote)|br)\b/gi,' <$1'),'text/html').body.textContent.replace(/\s+/g,' ').trim();if(flat.size>4000)flat.clear();flat.set(h,t)}return t}
-const words=v=>PARTS.map(p=>plain(v[p])).filter(Boolean).join(' ');
+const pieces=v=>[...PARTS.map(p=>v[p]),...v.tags].filter(plain);
+const words=v=>pieces(v).map(plain).join(' · ');
 const has=v=>!!(v.title.trim()||words(v));
 const inLang=(j,l)=>j.lang===l||j.lang==='both';
 const other=l=>l==='ar'?'en':'ar';
 const best=(s,l)=>has(s.v[l])?s.v[l]:has(s.v[other(l)])?s.v[other(l)]:s.v[l];
 const full=s=>has(s.v.ar)||has(s.v.en);
-const hasJoke=j=>!!(j.title.ar.trim()||j.title.en.trim()||j.subs.some(full));
+const hasJoke=j=>!!(j.title.ar.trim()||j.title.en.trim()||j.desc.ar.trim()||j.desc.en.trim()||j.subs.some(full));
 const label=v=>v.title.trim()||words(v).slice(0,70);
 const titleIn=(j,l)=>j.title[l].trim()||(j.lang==='both'||j.lang!==l?j.title[other(l)].trim():'');
+const descIn=(j,l)=>j.desc[l].trim()||j.desc[other(l)].trim();
 const jokeName=(j,l)=>titleIn(j,l)||label(best(j.subs.find(full)||j.subs[0],l))||'Untitled';
-const nameOf=d=>d.kind==='set2'?d.title.trim()||'Untitled set':jokeName(d,d.lang==='en'?'en':'ar');
-const sig=v=>{const s=[v.title.trim(),...PARTS.map(p=>str(v[p]).replace(/ (dir|data-b)="[^"]*"/g,'').replace(/;?\s*"/g,'"'))].join('\u0001');let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}return(a>>>0).toString(36)+(b>>>0).toString(36)};
+const nameOf=d=>d.kind==='set3'?d.title.trim()||'Untitled set':jokeName(d,d.lang==='en'?'en':'ar');
+const sig=v=>{const s=[v.title.trim(),...[...PARTS.map(p=>str(v[p])),...v.tags].map(x=>x.replace(/ (dir|data-b)="[^"]*"/g,'').replace(/;?\s*"/g,'"'))].join('\u0001');let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}return(a>>>0).toString(36)+(b>>>0).toString(36)};
 const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const day=s=>{const[y,m,d]=s.split('-').map(Number),o={weekday:'short',day:'numeric',month:'short'};if(y!==new Date().getFullYear())o.year='numeric';return new Date(y,m-1,d).toLocaleDateString('en-GB',o)};
 const fold=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
-const topicName=id=>settings.topics.find(t=>t.id===id)?.name;
+const topicOf=id=>settings.topics.find(t=>t.id===id),topicName=id=>topicOf(id)?.name;
+const hue=t=>t.c>=0?t.c%8:[...t.id].reduce((n,c)=>n+c.charCodeAt(0),0)%8;
 function edit(id,f){const d=structuredClone(get(id));if(!d)return;f(d);d.updated=Date.now();
-  if(!entries.has(id)||entries.get(id).deleted){if(d.kind==='joke2'&&!hasJoke(d)){drafts.set(id,d);return}drafts.delete(id)}
+  if(!entries.has(id)||entries.get(id).deleted){if(d.kind==='joke3'&&!hasJoke(d)){drafts.set(id,d);return}drafts.delete(id)}
   queue(id,d)}
 
 /* ---------- storage: every note is kept on this device first, then synced to Google Drive ---------- */
@@ -358,7 +374,7 @@ async function pass(){
     else if(JSON.stringify(d)===JSON.stringify(id===SET?e.data:norm(e.data)))e.dirty=false;
     else if(id===SET){e.data=mergeSet(e.data,d);took(id)}
     else if(!first||d.updated>e.data.updated){                                     // changed in two places: keep both
-      const cid=uid(),copy=structuredClone(e.data);const more=t=>(t||'Untitled')+' (other version)';if(copy.kind==='set2')copy.title=more(copy.title);else for(const l of['ar','en'])if(inLang(copy,l))copy.title[l]=more(copy.title[l]);
+      const cid=uid(),copy=structuredClone(e.data);const more=t=>(t||'Untitled')+' (other version)';if(copy.kind==='set3')copy.title=more(copy.title);else for(const l of['ar','en'])if(inLang(copy,l))copy.title[l]=more(copy.title[l]);
       const c={id:cid,data:copy,fileId:null,md5:null,dirty:true,deleted:false};
       entries.set(cid,c);await put(c);e.data=d;e.dirty=false;
       if(stack.some(v=>v.id===id)){for(const v of stack)if(v.id===id)v.id=cid;render()}
@@ -414,7 +430,7 @@ $('exp').onclick=()=>{const d=new Date(),n=`comedy-notebook-${d.getFullYear()}-$
 $('imp').onclick=()=>$('file').click();
 $('file').onchange=async()=>{const f=$('file').files[0];$('file').value='';if(!f)return;
   try{const o=JSON.parse(await f.text());if(!o.notes||typeof o.notes!=='object')throw 0;let c=0;
-    if(o.settings){settings=mergeSet(settings,{topics:arr(o.settings.topics).filter(s=>s&&typeof s.id==='string'&&typeof s.name==='string').map(({id,name})=>({id,name}))});queue(SET,settings)}
+    if(o.settings){settings=mergeSet(settings,{topics:arr(o.settings.topics).filter(s=>s&&typeof s.id==='string'&&typeof s.name==='string').map(({id,name,c})=>({id,name,...(c>=0?{c:+c}:{})}))});queue(SET,settings)}
     for(const[id,n]of Object.entries(o.notes)){const d=norm(n);if(!d||id===SET||!/^[\w-]{1,60}$/.test(id))continue;const e=entries.get(id);if(e&&!e.deleted&&e.data.updated>=d.updated)continue;queue(id,d);c++}
     $('smsg').textContent=c?`${c} ${c===1?'item':'items'} brought in.`:'Those are already here.';render()}
   catch{$('smsg').textContent='That file isn’t a Comedy notebook backup.'}};
@@ -456,6 +472,8 @@ function render(){const t=stack.at(-1);
   if(!alive(t))return leave();
   for(const v of new Set(Object.values(VIEWS)))$(v).hidden=v!==VIEWS[t.v];
   ({start:drawStart,hub:drawHub,list:drawList,joke:drawJoke,sub:drawEdit,item:drawEdit,set:drawSet,pick:drawPick,stage:drawStage})[t.v](t);
+  const l=t.v==='start'?'':t.v==='joke'||t.v==='sub'?t.ver:t.id?get(t.id).lang:ui.lang;document.body.dataset.l=l;document.querySelectorAll('.ln').forEach(e=>e.textContent=SELF[l]||'');
+  document.querySelector('meta[name=theme-color]').content=l==='ar'?'#fbe9d9':l?'#dcebfa':'#2d5b87';
   if(t.id)status(!entries.has(t.id)?'':entries.get(t.id).dirty?'Saved on this device':'Saved to Drive')}
 function go(v,p={}){$('toast').hidden=true;stack.at(-1).y=scroller()?.scrollTop;stack.push({v,...p});history.pushState({d:stack.length-1},'');render();scroller().scrollTop=0}
 const scroller=()=>$(VIEWS[stack.at(-1).v]).querySelector('.scroller');
@@ -476,37 +494,38 @@ const seg=(opts,now,pick,cls)=>Object.entries(opts).map(([k,t])=>el('button',{cl
 const PLUS=svg('M12 4v16M4 12h16'),count=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
 const empty=(b,p)=>el('div',{className:'empty'},el('b',{textContent:b}),el('p',{textContent:p}));
 const SELF={ar:'عربي',en:'English'};
-const jokesIn=l=>all('joke2').filter(([,j])=>inLang(j,l)),setsIn=l=>all('set2').filter(([,s])=>s.lang===l);
+const jokesIn=l=>all('joke3').filter(([,j])=>inLang(j,l)),setsIn=l=>all('set3').filter(([,s])=>s.lang===l);
 function drawStart(){$('langs').replaceChildren(...['ar','en'].map(l=>{const n=jokesIn(l).length,m=setsIn(l).length;
-  return el('div',{className:'lang'},el('button',{onclick(){ui.lang=l;saveUi();go('hub')}},el('strong',{lang:l,textContent:SELF[l]}),el('span',{textContent:ready?`${count(n,'joke')} · ${count(m,'set')}`:'Loading…'})),
+  return el('div',{className:'lang','data-l':l},el('button',{onclick(){ui.lang=l;saveUi();go('hub')}},el('strong',{lang:l,textContent:SELF[l]}),el('span',{textContent:ready?`${count(n,'joke')} · ${count(m,'set')}`:'Loading…'})),
     el('button',{className:'go',textContent:'+ Joke','aria-label':`New joke in ${LANG[l]}`,onclick(){ui.lang=l;saveUi();newJoke()}}))}))}
-function newJoke(topic){const id=uid(),s=blank(uid());drafts.set(id,{kind:'joke2',lang:ui.lang,title:{ar:'',en:''},subs:[s],topics:topic?[topic]:[],status:'new',created:Date.now(),updated:Date.now()});
+function newJoke(topic){const id=uid(),s=blank(uid());drafts.set(id,{kind:'joke3',lang:ui.lang,title:{ar:'',en:''},desc:{ar:'',en:''},subs:[s],topics:topic?[topic]:[],status:'new',created:Date.now(),updated:Date.now()});
   go('joke',{id,ver:ui.lang});go('sub',{id,sub:s.id,ver:ui.lang});$('premise').focus();caret($('premise'))}
-function newSet(){const id=uid();drafts.set(id,{kind:'set2',title:'',lang:ui.lang,date:'',items:[],created:Date.now(),updated:Date.now()});go('set',{id});$('stitle').focus()}
+function newSet(){const id=uid();drafts.set(id,{kind:'set3',title:'',lang:ui.lang,date:'',items:[],created:Date.now(),updated:Date.now()});go('set',{id});$('stitle').focus()}
 function grouped(S){const now=today();return[['Upcoming',S.filter(([,s])=>s.date&&s.date>=now).sort((a,b)=>a[1].date.localeCompare(b[1].date))],['Working on',S.filter(([,s])=>!s.date).sort((a,b)=>b[1].updated-a[1].updated)],['Past gigs',S.filter(([,s])=>s.date&&s.date<now).sort((a,b)=>b[1].date.localeCompare(a[1].date))]]}
 function drawHub(){const l=ui.lang,J=find(l,'',{}),S=setsIn(l),G=grouped(S);$('hubname').textContent=SELF[l];
   const box=(name,n,add,kind,...k)=>{const b=el('button',{className:'go','aria-label':`New ${kind==='jokes'?'joke':'set'}`,onclick:add});b.innerHTML=PLUS;
-    return el('section',{className:'box'},el('header',{},el('h2',{},name,el('span',{textContent:n})),b),...k,...(n?[el('button',{className:'plain all',textContent:`See all ${kind}`,onclick(){$('q').value='';filt.topic=filt.stat='';go('list',{kind})}})]:[]))};
+    return el('section',{className:'box '+kind},el('header',{},el('h2',{},name,el('span',{textContent:n})),b),...k,...(n?[el('button',{className:'plain all',textContent:`See all ${kind}`,onclick(){$('q').value='';filt.topic=filt.stat='';go('list',{kind})}})]:[]))};
   const near=G.slice(0,2).filter(([,g])=>g.length);
-  $('boxes').replaceChildren(box('Jokes',J.length,()=>newJoke(),'jokes',...(J.length?J.slice(0,4).map(jokeRow):[el('p',{className:'none',textContent:'Tap + and get your first one down.'})])),
-    box('Sets',S.length,newSet,'sets',...(near.length?near.flatMap(([t,g])=>[el('h3',{className:'grp',textContent:t}),...g.slice(0,3).map(setRow)]):[el('p',{className:'none',textContent:S.length?'Nothing coming up. Your past gigs are under See all.':'Tap + to build one from your jokes.'})])))}
+  $('boxes').replaceChildren(box('Sets',S.length,newSet,'sets',...(near.length?near.flatMap(([t,g])=>[el('h3',{className:'grp',textContent:t}),...g.slice(0,3).map(setRow)]):[el('p',{className:'none',textContent:S.length?'Nothing coming up. Your past gigs are under See all.':'Tap + to build one from your jokes.'})])),
+    box('Jokes',J.length,()=>newJoke(),'jokes',...(J.length?J.slice(0,4).map(jokeRow):[el('p',{className:'none',textContent:'Tap + and get your first one down.'})])))}
 
 /* ---------- full lists ---------- */
 function filters(t,s,f){
   t.replaceChildren(new Option('Any topic',''),...settings.topics.map(x=>new Option(x.name,x.id)),new Option('Edit topics…','~edit'));if(f.topic&&!topicName(f.topic))f.topic='';t.value=f.topic;t.className=f.topic?'on':'';
   s.replaceChildren(new Option('Any status',''),...Object.entries(STAT).map(([k,x])=>new Option(x,k)),new Option('No punchline yet','~nop'));s.value=f.stat;s.className=f.stat?'on':''}
 const wire=(t,s,f,go)=>{t.onchange=()=>{if(t.value==='~edit'){t.value=f.topic;return topics()}f.topic=t.value;go()};s.onchange=()=>{f.stat=s.value;go()}};
+const fits=(s,l,k)=>!k||(k==='~nop'?!plain(best(s,l).punch):s.status===k);
 function find(lang,q,f){q=fold(q.trim());
-  return jokesIn(lang).filter(([,j])=>(!f.topic||j.topics.includes(f.topic))&&(!f.stat||(f.stat==='~nop'?j.subs.some(s=>!plain(best(s,lang).punch)):j.status===f.stat))&&(!q||fold([j.title.ar,j.title.en,...j.subs.flatMap(s=>[s.v.ar.title,words(s.v.ar),s.v.en.title,words(s.v.en)]),...j.topics.map(topicName)].join(' ')).includes(q))).sort((a,b)=>b[1].updated-a[1].updated)}
-function past(id,sub){const r=[];for(const[sid,s]of all('set2')){const items=s.items.filter(i=>i.from===id&&(!sub||i.sub===sub));if(items.length)r.push({sid,s,items})}return r.sort((a,b)=>(b.s.date||'9').localeCompare(a.s.date||'9'))}
+  return jokesIn(lang).filter(([,j])=>(!f.topic||j.topics.includes(f.topic))&&(!f.stat||(f.stat!=='~nop'&&j.status===f.stat||j.subs.some(s=>fits(s,lang,f.stat))))&&(!q||fold([j.title.ar,j.title.en,j.desc.ar,j.desc.en,...j.subs.flatMap(s=>[s.v.ar.title,words(s.v.ar),s.v.en.title,words(s.v.en)]),...j.topics.map(topicName)].join(' ')).includes(q))).sort((a,b)=>b[1].updated-a[1].updated)}
+function past(id,sub){const r=[];for(const[sid,s]of all('set3')){const items=s.items.filter(i=>i.from===id&&(!sub||i.sub===sub));if(items.length)r.push({sid,s,items})}return r.sort((a,b)=>(b.s.date||'9').localeCompare(a.s.date||'9'))}
 const tally=items=>Object.entries(MARK).reverse().map(([k,t])=>[items.filter(i=>i.mark===k).length,t]).filter(([n])=>n).map(([n,t])=>items.length===1?t:`${n} ${t.toLowerCase()}`).join(', ');
 const lately=(id,sub)=>{const m=past(id,sub).find(x=>x.items.some(i=>i.mark));return m?[tally(m.items),m.s.date&&day(m.s.date)].filter(Boolean).join(', '):''};
-function jokeCard(j,lang,extra=[]){const S=j.subs.filter(full),t=titleIn(j,lang),w=S.map(s=>label(best(s,lang))).filter(Boolean),name=t||w[0]||'Untitled',d=way(name,DIR[lang])||DIR[lang],sum=(t?w:w.slice(1)).join(' / ').slice(0,200);
+function jokeCard(j,lang,extra=[]){const S=j.subs.filter(full),t=titleIn(j,lang),w=S.map(s=>label(best(s,lang))).filter(Boolean),name=t||w[0]||'Untitled',d=way(name,DIR[lang])||DIR[lang],sum=(descIn(j,lang)||(t?w:w.slice(1)).join(' / ')).slice(0,200),by=Object.entries(STAT).map(([k,x])=>[S.filter(s=>s.status===k).length,x.toLowerCase(),k]).filter(([n])=>n),mixed=by.length>1||by[0]&&by[0][2]!==j.status;
   return{r:d==='rtl',kids:[el('b',{dir:d,textContent:name}),...(sum?[el('span',{dir:way(sum,DIR[lang])||d,textContent:sum})]:[]),
-    el('small',{},el('i',{className:'st '+j.status,textContent:STAT[j.status]}),...[S.length>1?count(S.length,'sub-joke'):'',...j.topics.map(topicName),j.lang==='both'?(S.some(s=>has(s.v[lang]))||!S.length?'Both languages':`Not in ${LANG[lang]} yet`):'',...extra].filter(Boolean).map(x=>' · '+x))]}}
+    el('small',{},el('i',{className:'st '+j.status,textContent:STAT[j.status]}),...[mixed?by.map(([n,x])=>`${n} ${x}`).join(', '):S.length>1?count(S.length,'sub-joke'):'',j.lang==='both'?(S.some(s=>has(s.v[lang]))||!S.length?'Both languages':`Not in ${LANG[lang]} yet`):'',...extra].filter(Boolean).map(x=>' · '+x),...j.topics.map(topicOf).filter(Boolean).flatMap(x=>[' ',el('i',{className:'tp t'+hue(x),style:'font-style:normal',textContent:x.name})]))]}}
 const jokeRow=([id,j])=>{const c=jokeCard(j,ui.lang,[lately(id)]);return el('button',{className:'card'+(c.r?' r':''),onclick(){go('joke',{id,ver:ui.lang})}},...c.kids)};
 const setRow=([id,s])=>{const d=way(s.title,DIR[s.lang])||'ltr';return el('button',{className:'card'+(d==='rtl'?' r':''),onclick(){go('set',{id})}},el('b',{dir:d,textContent:nameOf(s)}),el('small',{textContent:[s.date&&day(s.date),count(s.items.length,'sub-joke'),s.items.some(i=>i.mark)?tally(s.items):''].filter(Boolean).join(' · ')}))};
-function drawList(t){const J=t.kind==='jokes',q=$('q').value,o=[];$('head').textContent=`${LANG[ui.lang]} ${t.kind}`;$('new').setAttribute('aria-label',J?'New joke':'New set');
+function drawList(t){const J=t.kind==='jokes',q=$('q').value,o=[];$('list').dataset.k=t.kind;$('head').textContent=`${LANG[ui.lang]} ${t.kind}`;$('new').setAttribute('aria-label',J?'New joke':'New set');
   $('ftopic').hidden=$('fstat').hidden=!J;if(J)filters($('ftopic'),$('fstat'),filt);
   if(J){const r=find(ui.lang,q,filt);if(!r.length)o.push(q||filt.topic||filt.stat?empty('No jokes match','Try another word, topic or status.'):empty('No jokes here yet','Tap + and get it down before you forget it.'));o.push(...r.map(jokeRow))}
   else{const f=fold(q.trim()),S=setsIn(ui.lang).filter(([,s])=>!f||fold([s.title,...s.items.map(i=>[i.joke,i.title,words(i)].join(' '))].join(' ')).includes(f));
@@ -520,44 +539,65 @@ $('new').onclick=()=>stack.at(-1).kind==='jokes'?newJoke(filt.topic):newSet();
 const subOf=t=>get(t.id)?.subs?.find(s=>s.id===t.sub);
 const switchTo=(id,k)=>{for(const v of stack)if(v.id===id&&v.ver)v.ver=k};
 function verBar(box,t){const d=get(t.id);box.hidden=d.lang!=='both';box.replaceChildren(...seg(SELF,t.ver,k=>{switchTo(t.id,k);render()}))}
-function drawJoke(t){const j=get(t.id),b=DIR[t.ver];verBar($('jver'),t);$('jtitle').value=j.title[t.ver];$('jtitle').dir=way(j.title[t.ver],b)||b;drawSubs(t);jokeInfo(t)}
-function drawSubs(t){const j=get(t.id);$('subs').replaceChildren(...j.subs.map((s,n)=>{const v=best(s,t.ver),l=label(v),w=v.title.trim()?words(v).slice(0,200):'',d=way(l,DIR[t.ver])||DIR[t.ver],m=lately(t.id,s.id),miss=[j.lang==='both'&&full(s)&&!has(s.v[t.ver])?`Not in ${LANG[t.ver]} yet`:'',full(s)&&!plain(v.punch)?'No punchline yet':'',m].filter(Boolean).join(' · ');
-  return line(n,s.id,'sub-joke',$('subs'),()=>{const ids=ordered($('subs'));edit(t.id,x=>x.subs=ids.map(i=>x.subs.find(y=>y.id===i)).filter(Boolean));drawSubs(t)},
-    el('button',{className:'card'+(d==='rtl'?' r':''),onclick(){go('sub',{id:t.id,sub:s.id,ver:t.ver})}},el('b',{dir:d,textContent:l||'Tap to write'}),...(w?[el('span',{dir:way(w,d)||d,textContent:w})]:[]),...(miss?[el('small',{textContent:miss})]:[])))}))}
+function drawJoke(t){const j=get(t.id),b=DIR[t.ver];verBar($('jver'),t);$('jtitle').value=j.title[t.ver];$('jtitle').dir=way(j.title[t.ver],b)||b;$('desc').value=j.desc[t.ver];$('desc').dir=way(j.desc[t.ver],b)||b;grow();drawSubs(t);jokeInfo(t)}
+const grow=()=>{const e=$('desc');e.style.height='auto';e.style.height=e.scrollHeight+'px'};
+const opened=new Set();   // which cards are unfolded, until the app is closed
+const more=(id,again)=>{const b=el('button',{className:'ex','aria-expanded':opened.has(id),'aria-label':opened.has(id)?'Collapse':'Expand',onclick(){opened.has(id)?opened.delete(id):opened.add(id);again()}});b.innerHTML=svg('M6 9l6 6 6-6');return b};
+function unfold(b,ids,again){b.hidden=!ids.length;const all=ids.every(i=>opened.has(i));b.textContent=all?'Collapse all':'Expand all';b.onclick=()=>{for(const i of ids)all?opened.delete(i):opened.add(i);again()}}
+const spread=(v,base)=>pieces(v).map(h=>{const e=el('div',{className:'rich'});show(e,h,base);return e});
+function drawSubs(t){const j=get(t.id),base=DIR[t.ver],again=()=>drawSubs(t);unfold($('jall'),j.subs.filter(full).map(s=>s.id),again);
+  $('subs').replaceChildren(...j.subs.map((s,n)=>{const v=best(s,t.ver),l=label(v),w=v.title.trim()?words(v).slice(0,200):'',d=way(l,base)||base,op=opened.has(s.id)&&full(s),extra=[j.lang==='both'&&full(s)&&!has(s.v[t.ver])?`Not in ${LANG[t.ver]} yet`:'',full(s)&&!plain(v.punch)?'No punchline yet':'',lately(t.id,s.id)].filter(Boolean).map(x=>' · '+x);
+  return line({n:n+1,id:s.id,what:'sub-joke',box:$('subs'),tail:full(s)?more(s.id,again):'',done:()=>{const ids=ordered($('subs'));edit(t.id,x=>x.subs=ids.map(i=>x.subs.find(y=>y.id===i)).filter(Boolean));drawSubs(t)}},
+    el('button',{className:'card'+(d==='rtl'?' r':''),onclick(){go('sub',{id:t.id,sub:s.id,ver:t.ver})}},...(op&&!v.title.trim()?[]:[el('b',{dir:d,textContent:l||'Tap to write'})]),...(op?spread(v,base):w?[el('span',{dir:way(w,d)||d,textContent:w})]:[]),el('small',{},el('i',{className:'st '+s.status,textContent:STAT[s.status]}),...extra)))}))}
+$('desc').oninput=()=>{const t=stack.at(-1),v=$('desc').value,b=DIR[t.ver];$('desc').dir=way(v,b)||b;grow();edit(t.id,j=>j.desc[t.ver]=v)};
 $('jtitle').oninput=()=>{const t=stack.at(-1),v=$('jtitle').value,b=DIR[t.ver];$('jtitle').dir=way(v,b)||b;edit(t.id,j=>j.title[t.ver]=v)};
 $('addsub').onclick=()=>{const t=stack.at(-1),s=blank(uid());edit(t.id,j=>j.subs.push(s));go('sub',{id:t.id,sub:s.id,ver:t.ver});$('premise').focus();caret($('premise'))};
 function jokeInfo(t){const d=get(t.id),h=past(t.id);
   $('jinfo').replaceChildren(
     el('div',{},el('p',{className:'lab',textContent:'Works in'}),el('div',{className:'seg'},...seg({ar:'Arabic',en:'English',both:'Both'},d.lang,k=>{
-      edit(t.id,x=>{const from=x.lang==='both'?t.ver:x.lang;if(k!=='both'&&k!==from&&!x.title[k].trim()&&!x.subs.some(s=>has(s.v[k]))){x.title[k]=x.title[from];x.title[from]='';for(const s of x.subs){s.v[k]=s.v[from];s.v[from]=text()}}x.lang=k});if(k!=='both')switchTo(t.id,k);render()}))),
+      edit(t.id,x=>{const from=x.lang==='both'?t.ver:x.lang;if(k!=='both'&&k!==from&&!x.title[k].trim()&&!x.desc[k].trim()&&!x.subs.some(s=>has(s.v[k]))){for(const p of['title','desc']){x[p][k]=x[p][from];x[p][from]=''}for(const s of x.subs){s.v[k]=s.v[from];s.v[from]=text()}}x.lang=k});if(k!=='both')switchTo(t.id,k);render()}))),
     el('div',{},el('p',{className:'lab',textContent:'Status'}),el('div',{className:'seg'},...seg(STAT,d.status,k=>{edit(t.id,x=>x.status=k);jokeInfo(t)},1))),
-    el('div',{},el('p',{className:'lab',textContent:'Topics'}),el('div',{className:'chips'},...settings.topics.map(x=>el('button',{className:'chip',textContent:x.name,'aria-pressed':d.topics.includes(x.id),onclick(){edit(t.id,y=>y.topics=y.topics.includes(x.id)?y.topics.filter(z=>z!==x.id):[...y.topics,x.id]);jokeInfo(t)}})),el('button',{className:'plain',textContent:settings.topics.length?'Edit topics':'+ Add a topic',onclick:topics}))),
+    el('div',{},el('p',{className:'lab',textContent:'Topics'}),el('div',{className:'chips'},...settings.topics.map(x=>el('button',{className:'chip t'+hue(x),textContent:x.name,'aria-pressed':d.topics.includes(x.id),onclick(){edit(t.id,y=>y.topics=y.topics.includes(x.id)?y.topics.filter(z=>z!==x.id):[...y.topics,x.id]);jokeInfo(t)}})),el('button',{className:'plain',textContent:settings.topics.length?'Edit topics':'+ Add a topic',onclick:topics}))),
     ...(h.length?[history_(h,'Used in')]:[]))}
 const history_=(h,t)=>el('div',{},el('p',{className:'lab',textContent:t}),...h.map(({sid,s,items})=>el('button',{className:'hist',onclick(){go('set',{id:sid})}},[nameOf(s),s.date&&day(s.date),tally(items)].filter(Boolean).join(' · '),...items.filter(i=>i.note).map(i=>el('em',{dir:'auto',textContent:i.note})))));
-$('jcopy').onclick=()=>{const t=stack.at(-1),j=get(t.id);copy([j.title[t.ver],...j.subs.map(s=>asText(s.v[t.ver]))].filter(Boolean).join('\n\n'))};
+$('jcopy').onclick=()=>{const t=stack.at(-1),j=get(t.id);copy([[j.title[t.ver],j.desc[t.ver]].filter(Boolean).join('\n'),...j.subs.map(s=>asText(s.v[t.ver]))].filter(Boolean).join('\n\n'))};
+$('jdup').onclick=()=>{const t=stack.at(-1),j=structuredClone(get(t.id)),id=uid();if(!hasJoke(j))return toast('Write something first');
+  for(const l of['ar','en'])if(j.title[l].trim()||inLang(j,l)&&(j.lang!=='both'||j.subs.some(s=>has(s.v[l]))))j.title[l]=(j.title[l].trim()||jokeName(j,l))+' (copy)';
+  j.status='new';j.subs.forEach(s=>{s.id=uid();s.status='new'});j.created=j.updated=Date.now();queue(id,j);t.id=id;render();scroller().scrollTop=0;toast('This is the copy. The original is unchanged.')};
 $('jdel').onclick=()=>{const t=stack.at(-1),d=get(t.id);if(entries.has(t.id)){queue(t.id,null);toast('Joke deleted. Sets that use it keep their copy.',()=>{queue(t.id,d);render()})}else drafts.delete(t.id);leave()};
 
 /* ---------- writing: a master sub-joke, or its copy inside a set ---------- */
-const FIELDS=PARTS.map(p=>$(p));let T=$('premise');
+const FIELDS=PARTS.map(p=>$(p)),TAGS_=()=>[...$('tags').querySelectorAll('.rich')],fields=()=>[...FIELDS,...TAGS_()];let T=$('premise');
 const item=t=>get(t.id)?.items?.find(i=>i.id===t.item);
 const where=t=>t.v==='item'?item(t):subOf(t).v[t.ver];
 const tongue=t=>t.v==='item'?get(t.id).lang:t.ver;
 const write=(t,f)=>edit(t.id,d=>f(t.v==='item'?d.items.find(i=>i.id===t.item):d.subs.find(s=>s.id===t.sub).v[t.ver]));
 const caret=e=>{const s=getSelection();s.selectAllChildren(e);s.collapseToEnd()};
 function drawEdit(t){const d=get(t.id),v=where(t),b=DIR[tongue(t)];
-  $('title').value=v.title;FIELDS.forEach(e=>{show(e,v[e.id],b);e.previousElementSibling.dir=b});$('title').dir=way(v.title,b)||b;$('tools').className=b==='rtl'?'rtl':'';palette('');range=null;T=$('premise');
+  $('title').value=v.title;FIELDS.forEach(e=>{show(e,v[e.id],b);e.previousElementSibling.dir=b});$('tags').replaceChildren(...v.tags.map(tagRow));tagNames();$('edup').hidden=t.v==='item';$('title').dir=way(v.title,b)||b;$('tools').className=b==='rtl'?'rtl':'';palette('');range=null;T=$('premise');
   if(t.v==='item'){const n=v.from&&headOf(d,v);$('crumb').textContent=n?`From: ${n}`:'Written for this set';$('ver').hidden=true}
   else{verBar($('ver'),t);$('crumb').textContent=[titleIn(d,t.ver),`Sub-joke ${d.subs.findIndex(s=>s.id===t.sub)+1} of ${d.subs.length}`].filter(Boolean).join(' · ')}
   $('del').textContent=t.v==='item'?'Remove':'Delete';info(t)}
+function tagRow(h=''){const E=el('div',{className:'rich',contentEditable:'true',role:'textbox','aria-multiline':'true','data-hint':'Another laugh from the same setup'}),name=el('h3',{dir:here()});wireRich(E);show(E,h,here());
+  const r=line({n:'',id:uid(),what:'tag',box:$('tags'),cls:'tagrow',tail:el('button',{className:'x',textContent:'×','aria-label':'Remove tag',onclick(){const had=out(E),at=[...$('tags').children].indexOf(r),t=stack.at(-1);r.remove();T=$('punch');tagNames();saveTags();if(had)toast('Tag removed',()=>{write(t,v=>v.tags.splice(at,0,had));render()})}}),done:()=>{tagNames();saveTags()}});
+  r.querySelector('.main').replaceWith(el('section',{className:'part'},name,E));return r}
+function tagNames(){[...$('tags').children].forEach((r,n)=>{r.querySelector('h3').textContent=`Tag ${n+1}`;r.querySelector('.rich').setAttribute('aria-label',`Tag ${n+1}`)})}
+function saveTags(){const t=stack.at(-1),a=TAGS_().map(out).filter(Boolean);if(JSON.stringify(a)===JSON.stringify(where(t).tags))return;write(t,v=>v.tags=a);later()}
+$('addtag').onclick=()=>{const r=tagRow();$('tags').append(r);tagNames();const E=r.querySelector('.rich');E.focus();caret(E);r.scrollIntoView({block:'center'})};
+$('edup').onclick=()=>{const t=stack.at(-1),s=structuredClone(subOf(t)),old=t.sub;if(!full(s))return toast('Write something first');s.id=uid();s.status='new';for(const l of['ar','en'])if(s.v[l].title.trim())s.v[l].title+=' (copy)';
+  edit(t.id,j=>j.subs.splice(j.subs.findIndex(x=>x.id===old)+1,0,s));t.sub=s.id;render();scroller().scrollTop=0;toast('This is the copy. The original is unchanged.')};
 function headOf(s,i){const m=i.from&&get(i.from);return m?titleIn(m,s.lang):i.joke}
+const statusBar=(now,pick)=>el('div',{},el('p',{className:'lab',textContent:'Status'}),el('div',{className:'seg',role:'group','aria-label':'Status'},...seg(STAT,now,pick,1)));
+const setStatus=(i,k)=>edit(i.from,j=>{const s=j.subs.find(x=>x.id===i.sub);if(s)s.status=k});
 function info(t){const d=get(t.id),o=[];
-  if(t.v==='sub'){const h=past(t.id,t.sub);if(h.length)o.push(history_(h,'Used in'))}
+  if(t.v==='sub'){const s=subOf(t);o.push(statusBar(s.status,k=>{edit(t.id,j=>j.subs.find(x=>x.id===t.sub).status=k);info(t)}));const h=past(t.id,t.sub);if(h.length)o.push(history_(h,'Used in'))}
   else{const i=item(t),l=link(d,i),m=[];
     if(!l.master)m.push(el('p',{className:'tell',textContent:'This is only in this set.'}),el('button',{className:'go wide',textContent:l.joke?'Put back in the joke':'Add to Jokes',onclick(){promote(t);render()}}));
     else if(l.same)m.push(el('p',{className:'tell',textContent:'Same wording as in Jokes.'}));
     else m.push(el('p',{className:'tell',textContent:l.newer&&l.edited?'Changed here, and also changed in Jokes.':l.newer?'There’s a newer version in Jokes.':'You’ve changed this for the set.'}),
       el('div',{className:'two'},el('button',{className:'go',textContent:'Update master',onclick(){toMaster(t);info(t)}}),el('button',{className:'alt',textContent:'Use master version',onclick(){fromMaster(t);render()}})));
     o.push(el('div',{},...m));
+    if(l.master)o.push(statusBar(l.master.status,k=>{setStatus(i,k);info(t)}));
     if(d.date&&d.date<=today()){const n=el('input',{id:'gnote',value:i.note,placeholder:'Note, e.g. pause longer','aria-label':'Note after the gig',dir:'auto'});n.oninput=()=>write(t,x=>x.note=n.value);
       o.push(el('div',{},el('p',{className:'lab',textContent:'How did it land?'}),el('div',{className:'seg',style:'margin-bottom:8px'},...seg(MARK,i.mark,k=>{write(t,x=>x.mark=x.mark===k?'':k);info(t)},1)),n))}
   }
@@ -568,15 +608,15 @@ const rebase=(t,id,f)=>edit(t.id,d=>{const x=d.items.find(y=>y.id===id);if(x)f(x
 function toMaster(t){const s=get(t.id),i=item(t),old=get(i.from),base=i.base;
   edit(i.from,m=>{m.subs.find(x=>x.id===i.sub).v[s.lang]=text(i);if(!inLang(m,s.lang))m.lang='both'});rebase(t,i.id,x=>x.base=sig(x));
   toast('Master updated',()=>{queue(i.from,old);if(get(t.id))rebase(t,i.id,x=>x.base=base);render()})}
-function fromMaster(t){const s=get(t.id),m=masterOf(item(t));rebase(t,t.item,x=>{Object.assign(x,text(m.v[s.lang]));x.base=sig(x)});toast('Now matches the master',()=>{queue(t.id,s);render()})}
+function fromMaster(t){const s=get(t.id),m=masterOf(item(t));rebase(t,t.item,x=>{Object.assign(x,structuredClone(text(m.v[s.lang])));x.base=sig(x)});toast('Now matches the master',()=>{queue(t.id,s);render()})}
 function promote(t){const s=get(t.id),i=item(t);if(!has(i))return toast('Write something first');
   if(i.from&&get(i.from)){edit(i.from,j=>{const b=blank(i.sub);b.v[s.lang]=text(i);j.subs.push(b)});rebase(t,i.id,x=>x.base=sig(x));return toast('Back in the joke')}
   const id=uid(),b=blank('s1');b.v[s.lang]=text(i);const title={ar:'',en:''};title[s.lang]=i.joke;
-  queue(id,{kind:'joke2',lang:s.lang,title,subs:[b],topics:[],status:'new',created:Date.now(),updated:Date.now()});rebase(t,i.id,x=>{x.from=id;x.sub='s1';x.base=sig(x)});toast('Added to Jokes')}
+  queue(id,{kind:'joke3',lang:s.lang,title,desc:{ar:'',en:''},subs:[b],topics:[],status:'new',created:Date.now(),updated:Date.now()});rebase(t,i.id,x=>{x.from=id;x.sub='s1';x.base=sig(x)});toast('Added to Jokes')}
 let it_;const later=()=>{clearTimeout(it_);it_=setTimeout(()=>{const t=stack.at(-1);if(t.v==='item'&&document.activeElement?.id!=='gnote')info(t)},400)};
-function touch(e){const t=stack.at(-1);if(VIEWS[t.v]!=='edit')return;const h=out(e);if(h===where(t)[e.id])return;write(t,v=>v[e.id]=h);later()}
+function touch(e){const t=stack.at(-1);if(VIEWS[t.v]!=='edit')return;if(!FIELDS.includes(e))return saveTags();const h=out(e);if(h===where(t)[e.id])return;write(t,v=>v[e.id]=h);later()}
 const here=()=>DIR[tongue(stack.at(-1))];
-FIELDS.forEach(E=>{
+function wireRich(E){
   E.addEventListener('focus',()=>{T=E});
   E.addEventListener('input',e=>{
     if(e.inputType==='insertParagraph'&&document.queryCommandValue('formatBlock').toLowerCase()==='h2'){const a=getSelection().anchorNode,h=(a.nodeType===1?a:a.parentElement).closest('h2');if(h&&!h.textContent)document.execCommand('formatBlock',false,'<div>')}
@@ -584,10 +624,11 @@ FIELDS.forEach(E=>{
     lines(E,here());touch(E)});
   E.addEventListener('paste',e=>{const c=e.clipboardData;if(!c)return;e.preventDefault();const h=c.getData('text/html');h?cmd('insertHTML',pasted(h)):document.execCommand('insertText',false,c.getData('text/plain'));lines(E,here());touch(E)});
   E.addEventListener('drop',e=>e.preventDefault());
-  E.addEventListener('keydown',e=>{if(e.key==='Tab'&&(e.shiftKey||document.queryCommandState('insertUnorderedList')||document.queryCommandState('insertOrderedList'))){e.preventDefault();cmd(e.shiftKey?'outdent':'indent')}})});
+  E.addEventListener('keydown',e=>{if(e.key==='Tab'&&(e.shiftKey||document.queryCommandState('insertUnorderedList')||document.queryCommandState('insertOrderedList'))){e.preventDefault();cmd(e.shiftKey?'outdent':'indent')}})}
+FIELDS.forEach(wireRich);
 $('title').oninput=()=>{const t=stack.at(-1),v=$('title').value;$('title').dir=way(v,here())||here();write(t,x=>x.title=v);later()};
 $('title').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();$('premise').focus();caret($('premise'))}};
-const asText=v=>[v.title,...PARTS.map(p=>{const d=el('div');d.innerHTML=clean(v[p]).replace(/<li>/g,'<li>• ').replace(/<br>|<\/(div|p|li|h2)>/g,m=>'\n'+m);return d.textContent.replace(/\n{3,}/g,'\n\n').trim()})].filter(Boolean).join('\n');
+const asText=v=>[v.title,...pieces(v).map(h=>{const d=el('div');d.innerHTML=clean(h).replace(/<li>/g,'<li>• ').replace(/<br>|<\/(div|p|li|h2)>/g,m=>'\n'+m);return d.textContent.replace(/\n{3,}/g,'\n\n').trim()})].filter(Boolean).join('\n');
 async function copy(t){try{await navigator.clipboard.writeText(t);toast('Copied')}catch{toast('Copy was blocked')}}
 $('copy').onclick=()=>copy(asText(where(stack.at(-1))));
 $('del').onclick=()=>{const t=stack.at(-1),d=get(t.id);
@@ -613,7 +654,7 @@ function align(v){focusText();
   else picked().forEach(e=>{e.style.textAlign='';if(!e.getAttribute('style'))e.removeAttribute('style')});
   lines(T,here());touch(T)}
 $('tools').addEventListener('mousedown',e=>e.preventDefault());
-function cmd(c,v){focusText();document.execCommand('styleWithCSS',false,false);document.execCommand(c,false,v);(/^(un|re)do$/.test(c)?FIELDS:[T]).forEach(e=>{blocks(e);lines(e,here());touch(e)});marks()}
+function cmd(c,v){focusText();document.execCommand('styleWithCSS',false,false);document.execCommand(c,false,v);(/^(un|re)do$/.test(c)?fields():[T]).forEach(e=>{blocks(e);lines(e,here());touch(e)});marks()}
 function marks(){for(const b of $('bar').children){const c=b.dataset.c;let on;
   if(/^(bold|italic|underline|strikeThrough|insert.*List)$/.test(c))on=document.queryCommandState(c);else if(c==='head')on=document.queryCommandValue('formatBlock').toLowerCase()==='h2';else continue;b.setAttribute('aria-pressed',on)}}
 function palette(k){pal=k;$('pal').hidden=!k;for(const b of $('bar').children)if(/^(ink|hi|al)$/.test(b.dataset.c))b.setAttribute('aria-expanded',b.dataset.c===k);
@@ -629,55 +670,66 @@ try{document.execCommand('defaultParagraphSeparator',false,'div')}catch{}
 
 /* ---------- a set ---------- */
 function drawSet(t){const s=get(t.id),b=DIR[s.lang];$('stitle').value=s.title;$('stitle').dir=way(s.title,b)||'ltr';$('date').value=s.date;$('nodate').hidden=!s.date;$('onstage').disabled=$('scopy').disabled=!s.items.length;drawItems(t)}
-function drawItems(t){const s=get(t.id),gone=s.date&&s.date<=today();
-  $('items').replaceChildren(...(s.items.length?s.items.map((i,n)=>{const p=s.items[n-1],cont=!!(p&&i.from&&p.from===i.from),head=cont?'':headOf(s,i),l=label(i)||'Empty',x=head?l:i.title.trim()?words(i).slice(0,200):'',top=head||l,d=way(top,DIR[s.lang])||DIR[s.lang],k=link(s,i);
-    const say=!k.master?'Only in this set':k.newer?'Newer version in Jokes':k.edited?'Changed for this set':'';
-    const r=line(n,i.id,'sub-joke',$('items'),()=>{const ids=ordered($('items'));edit(t.id,y=>y.items=ids.map(q=>y.items.find(z=>z.id===q)).filter(Boolean));drawItems(t)},
-      el('button',{className:'card'+(d==='rtl'?' r':''),onclick(){go('item',{id:t.id,item:i.id})}},cont?el('span',{style:'color:var(--ink)',dir:d,textContent:l}):el('b',{dir:d,textContent:top}),...(x?[el('span',{dir:way(x,d)||d,textContent:x})]:[]),...(say||i.note?[el('small',{textContent:[say,i.note].filter(Boolean).join(' · ')})]:[])),
-      ...(gone?[el('div',{className:'seg',role:'group','aria-label':'How did it land?'},...seg(MARK,i.mark,q=>{rebase(t,i.id,y=>y.mark=y.mark===q?'':q);drawItems(t)},1))]:[]));
-    if(cont)r.classList.add('cont');return r}):[empty('Nothing in this set yet','Add jokes from your master list, or write something new.')]))}
+const aboutOf=(s,i)=>{const m=i.from&&get(i.from);return m?descIn(m,s.lang):''};
+function drawItems(t){const s=get(t.id),gone=s.date&&s.date<=today(),base=DIR[s.lang],again=()=>drawItems(t),box=$('items');unfold($('sall'),s.items.filter(has).map(i=>i.id),again);
+  if(!s.items.length)return box.replaceChildren(empty('Nothing in this set yet','Add jokes from your master list, or write something new.'));
+  const groups=[];for(const i of s.items){const g=groups.at(-1);g&&i.from&&g[0].from===i.from?g.push(i):groups.push([i])}
+  const units={},reorder=ids=>{if(ids.join()!==get(t.id).items.map(i=>i.id).join())edit(t.id,y=>y.items=ids.map(q=>y.items.find(z=>z.id===q)).filter(Boolean));drawItems(t)};
+  const byUnit=()=>reorder([...box.children].filter(e=>!e.classList.contains('child')).flatMap(e=>units[e.dataset.id])),byRow=()=>reorder([...box.children].filter(e=>!e.classList.contains('gh')).map(e=>e.dataset.id));
+  const about=i=>{const a=aboutOf(s,i);return a?[el('div',{className:'about',dir:way(a,base)||base,textContent:a})]:[]};
+  box.replaceChildren(...groups.flatMap((g,n)=>{const many=g.length>1,name=headOf(s,g[0])||(many?'Untitled':''),o=[];
+    if(many){const id='g:'+g[0].id;units[id]=g.map(i=>i.id);o.push(line({n:n+1,id,what:'joke',box,cls:'gh',unit:1,done:byUnit},el('b',{style:'display:block',dir:way(name,base)||base,textContent:name}),...about(g[0])))}else units[g[0].id]=[g[0].id];
+    return o.concat(g.map((i,m)=>{const own=i.title.trim(),l=label(i)||'Empty',op=opened.has(i.id)&&has(i),k=link(s,i),top=many?own||(op?'':l):name||own||(op?'':l),under=!many&&name&&own?own:'',x=op||(!own&&(many||!name))?'':words(i).slice(0,200),d=way(top||l,base)||base;
+      const say=[!k.master?'Only in this set':k.newer?'Newer version in Jokes':k.edited?'Changed for this set':'',i.note].filter(Boolean).map(z=>' · '+z);
+      return line({n:many?'':n+1,id:i.id,what:'sub-joke',box,cls:many?'child'+(m===g.length-1?' last':''):'',tail:has(i)?more(i.id,again):'',done:byRow},
+        el('button',{className:'card'+(d==='rtl'?' r':'')+(own?' t':''),onclick(){go('item',{id:t.id,item:i.id})}},...(top?[el('b',{dir:d,textContent:top})]:[]),...(many?[]:about(i)),...(under?[el('div',{dir:way(under,base)||base,textContent:under})]:[]),...(op?spread(i,base):x?[el('span',{dir:way(x,d)||d,textContent:x})]:[]),
+          el('small',{},...(k.master?[el('i',{className:'st '+k.master.status,textContent:STAT[k.master.status]})]:[]),k.master?say.join(''):say.join('').slice(3))),
+        ...(gone?[el('div',{className:'seg',role:'group','aria-label':'How did it land?'},...seg(MARK,i.mark,q=>{rebase(t,i.id,y=>y.mark=y.mark===q?'':q);drawItems(t)},1))]:[]),
+        ...(gone&&i.mark&&k.master?[el('p',{className:'lab',style:'margin:0 0 4px 6px',textContent:'Status in Jokes'}),el('div',{className:'seg',role:'group','aria-label':'Status in Jokes'},...seg(STAT,k.master.status,q=>{setStatus(i,q);drawItems(t)},1))]:[]))}))}))}
 
 /* ---------- rows you can drag into order ---------- */
 const ordered=b=>[...b.children].map(e=>e.dataset.id);
-function line(n,id,what,box,done,...kids){const h=el('button',{className:'h','aria-label':`Move ${what} ${n+1}. Use the arrow keys or drag`});h.innerHTML=`<span>${n+1}</span>`+svg('M5 9h14M5 15h14');drag(h,box,done);return el('div',{className:'it','data-id':id},h,el('div',{className:'main'},...kids))}
-function drag(h,list,done){
-  h.onpointerdown=e=>{if(e.button)return;e.preventDefault();h.setPointerCapture(e.pointerId);const row=h.closest('.it'),box=scroller(),was=ordered(list).join();let y=e.clientY,on=true;row.classList.add('drag');
-    const step=()=>{for(;;){const p=row.previousElementSibling,n=row.nextElementSibling,mid=x=>{const r=x.getBoundingClientRect();return r.top+r.height/2};
+function line({n,id,what,box,done,unit,cls='',tail=''},...kids){const h=el('button',{className:'h','aria-label':`Move ${what} ${n}. Use the arrow keys or drag`});h.innerHTML=(n?`<span>${n}</span>`:'')+svg('M5 9h14M5 15h14');drag(h,box,done,unit);return el('div',{className:'it '+cls,'data-id':id},h,el('div',{className:'main'},...kids),tail)}
+function drag(h,list,done,unit){   // unit: a whole joke moves, with its sub-jokes folded away while it does
+  const near=(r,way)=>{let x=r;do x=x[way];while(x&&unit&&x.classList.contains('child'));return x},P='previousElementSibling',N='nextElementSibling';
+  h.onpointerdown=e=>{if(e.button)return;e.preventDefault();h.setPointerCapture(e.pointerId);const row=h.closest('.it'),box=scroller(),was=ordered(list).join(),top=row.getBoundingClientRect().top;if(unit)list.classList.add('units');
+    const off=row.getBoundingClientRect().top-top;let at=e.clientY,on=true;row.classList.add('drag');
+    const step=()=>{const y=at+off;for(;;){const p=near(row,P),n=near(row,N),mid=x=>{const r=x.getBoundingClientRect();return r.top+r.height/2};
       if(p&&y<mid(p))row.after(p);else if(n&&y>mid(n))row.before(n);else break}};
-    const loop=()=>{if(!on)return;const r=box.getBoundingClientRect(),k=y<r.top+70?-9:y>r.bottom-70?9:0;if(k){box.scrollTop+=k;step()}requestAnimationFrame(loop)};loop();
-    h.onpointermove=m=>{y=m.clientY;step()};
-    h.onpointerup=h.onpointercancel=()=>{on=false;h.onpointermove=h.onpointerup=h.onpointercancel=null;row.classList.remove('drag');if(ordered(list).join()!==was)done()}};
-  h.onkeydown=e=>{const row=h.closest('.it'),k=e.key==='ArrowUp'?row.previousElementSibling:e.key==='ArrowDown'?row.nextElementSibling:null;if(!k)return;e.preventDefault();e.key==='ArrowUp'?row.after(k):row.before(k);const id=row.dataset.id;done();list.querySelector(`[data-id="${id}"] .h`).focus()}}
+    const loop=()=>{if(!on)return;const r=box.getBoundingClientRect(),k=at<r.top+70?-9:at>r.bottom-70?9:0;if(k){box.scrollTop+=k;step()}requestAnimationFrame(loop)};loop();
+    h.onpointermove=m=>{at=m.clientY;step()};
+    h.onpointerup=h.onpointercancel=()=>{on=false;h.onpointermove=h.onpointerup=h.onpointercancel=null;row.classList.remove('drag');list.classList.remove('units');if(unit||ordered(list).join()!==was)done()}};
+  h.onkeydown=e=>{const row=h.closest('.it'),k=e.key==='ArrowUp'?near(row,P):e.key==='ArrowDown'?near(row,N):null;if(!k)return;e.preventDefault();e.key==='ArrowUp'?row.after(k):row.before(k);const id=row.dataset.id;done();list.querySelector(`[data-id="${id}"] .h`)?.focus()}}
 $('stitle').oninput=()=>{const t=stack.at(-1),v=$('stitle').value;$('stitle').dir=way(v,DIR[get(t.id).lang])||'ltr';edit(t.id,s=>s.title=v)};
 $('date').onchange=()=>{const t=stack.at(-1),v=$('date').value;edit(t.id,s=>s.date=v);drawSet(t)};
 $('nodate').onclick=()=>{const t=stack.at(-1);edit(t.id,s=>s.date='');drawSet(t)};
 $('write').onclick=()=>{const t=stack.at(-1),i=uid();edit(t.id,s=>s.items.push({id:i,from:'',sub:'',joke:'',base:'',...text(),mark:'',note:''}));go('item',{id:t.id,item:i});$('premise').focus();caret($('premise'))};
 $('addj').onclick=()=>{$('pq').value='';pfilt.topic=pfilt.stat='';go('pick',{id:stack.at(-1).id,sel:[],open:[]})};
 $('onstage').onclick=()=>go('stage',{id:stack.at(-1).id});
-$('scopy').onclick=()=>{const s=get(stack.at(-1).id);copy([s.title,...s.items.map((i,n)=>[i.from&&s.items[n-1]?.from===i.from?'':headOf(s,i),asText(i)].filter(Boolean).join('\n'))].filter(Boolean).join('\n\n'))};
+$('scopy').onclick=()=>{const s=get(stack.at(-1).id);copy([s.title,...s.items.map((i,n)=>[...(i.from&&s.items[n-1]?.from===i.from?[]:[headOf(s,i),aboutOf(s,i)]),asText(i)].filter(Boolean).join('\n'))].filter(Boolean).join('\n\n'))};
 $('dup').onclick=()=>{const t=stack.at(-1),s=structuredClone(get(t.id)),id=uid();s.title=(s.title||'Untitled set')+' (copy)';s.date='';s.items.forEach(i=>{i.id=uid();i.mark=i.note=''});s.created=s.updated=Date.now();queue(id,s);t.id=id;render();scroller().scrollTop=0;toast('This is the copy. The original is unchanged.')};
 $('sdel').onclick=()=>{const t=stack.at(-1),s=get(t.id);if(entries.has(t.id)){queue(t.id,null);toast('Set deleted. Your jokes are untouched.',()=>{queue(t.id,s);render()})}else drafts.delete(t.id);leave()};
 
 /* ---------- picking whole jokes or single sub-jokes for a set ---------- */
 function drawPick(t){const s=get(t.id),inside=new Set(s.items.map(i=>i.from+'/'+i.sub));filters($('ptopic'),$('pstat'),pfilt);
-  const again=()=>{const y=scroller().scrollTop;drawPick(t);scroller().scrollTop=y},r=find(s.lang,$('pq').value,pfilt).filter(([,j])=>j.subs.some(full));
-  $('prow').replaceChildren(...(r.length?r.map(([id,j])=>{const S=j.subs.filter(full),keys=S.map(x=>id+'/'+x.id),free=keys.filter(k=>!inside.has(k)),on=free.filter(k=>t.sel.includes(k)),c=jokeCard(j,s.lang,[free.length?free.length<keys.length?'Partly in this set':'':'Already in this set',lately(id)]),op=t.open.includes(id);
+  const again=()=>{const y=scroller().scrollTop;drawPick(t);scroller().scrollTop=y},r=find(s.lang,$('pq').value,pfilt).filter(([,j])=>j.subs.some(x=>full(x)&&fits(x,s.lang,pfilt.stat)));
+  $('prow').replaceChildren(...(r.length?r.map(([id,j])=>{const S=j.subs.filter(x=>full(x)&&fits(x,s.lang,pfilt.stat)),some=S.length<j.subs.filter(full).length,keys=S.map(x=>id+'/'+x.id),free=keys.filter(k=>!inside.has(k)),on=free.filter(k=>t.sel.includes(k)),c=jokeCard(j,s.lang,[free.length?free.length<keys.length?'Partly in this set':'':'Already in this set',lately(id)]),op=some||t.open.includes(id);
     const state=!on.length?false:on.length===free.length?true:'mixed';
     return el('div',{className:'pj'},el('button',{className:'card','aria-pressed':state,disabled:!free.length,onclick(){t.sel=state===true?t.sel.filter(k=>!free.includes(k)):[...t.sel,...free.filter(k=>!t.sel.includes(k))];again()}},el('i',{textContent:state===true?'✓':state?'–':''}),el('div',{className:c.r?'r':''},...c.kids)),
-      ...(S.length>1?[el('button',{className:'more plain','aria-expanded':op,textContent:op?'Hide sub-jokes':'Pick sub-jokes',onclick(){t.open=op?t.open.filter(x=>x!==id):[...t.open,id];again()}})]:[]),
-      ...(op?S.map((x,n)=>{const k=keys[n],y=t.sel.includes(k),l=label(best(x,s.lang)),m=inside.has(k)?'Already in this set':lately(id,x.id);return el('button',{className:'card sub','aria-pressed':y,disabled:inside.has(k),onclick(){t.sel=y?t.sel.filter(q=>q!==k):[...t.sel,k];again()}},el('i',{textContent:y?'✓':''}),el('div',{},el('b',{dir:way(l,DIR[s.lang])||DIR[s.lang],textContent:l}),...(m?[el('small',{textContent:m})]:[])))}):[]))}):[$('pq').value||pfilt.topic||pfilt.stat?empty('No jokes match','Try another word, topic or status.'):empty(`No ${LANG[s.lang]} jokes yet`,'Add some to your jokes first.')]));
+      ...(S.length>1&&!some?[el('button',{className:'more plain','aria-expanded':op,textContent:op?'Hide sub-jokes':'Pick sub-jokes',onclick(){t.open=op?t.open.filter(x=>x!==id):[...t.open,id];again()}})]:[]),
+      ...(op?S.map((x,n)=>{const k=keys[n],y=t.sel.includes(k),l=label(best(x,s.lang)),m=inside.has(k)?'Already in this set':lately(id,x.id);return el('button',{className:'card sub','aria-pressed':y,disabled:inside.has(k),onclick(){t.sel=y?t.sel.filter(q=>q!==k):[...t.sel,k];again()}},el('i',{textContent:y?'✓':''}),el('div',{},el('b',{dir:way(l,DIR[s.lang])||DIR[s.lang],textContent:l}),el('small',{},el('i',{className:'st '+x.status,textContent:STAT[x.status]}),m?' · '+m:'')))}):[]))}):[$('pq').value||pfilt.topic||pfilt.stat?empty('No jokes match','Try another word, topic or status.'):empty(`No ${LANG[s.lang]} jokes yet`,'Add some to your jokes first.')]));
   $('addsel').disabled=!t.sel.length;$('addsel').style.opacity=t.sel.length?1:.45;$('addsel').textContent=t.sel.length?`Add ${count(t.sel.length,'sub-joke')}`:'Tick what you want'}
 $('pq').oninput=()=>drawPick(stack.at(-1));wire($('ptopic'),$('pstat'),pfilt,()=>drawPick(stack.at(-1)));
 $('addsel').onclick=()=>{const t=stack.at(-1);if(!t.sel.length)return;
   const by=[];for(const k of t.sel){const[id,sub]=k.split('/');let g=by.find(x=>x.id===id);if(!g)by.push(g={id,subs:[]});g.subs.push(sub)}   // sub-jokes arrive together, in the joke's own order
-  edit(t.id,s=>{for(const g of by){const j=get(g.id);if(j)for(const x of j.subs)if(g.subs.includes(x.id))s.items.push({id:uid(),from:g.id,sub:x.id,joke:titleIn(j,s.lang),base:sig(x.v[s.lang]),...text(best(x,s.lang)),mark:'',note:''})}});leave()};
+  edit(t.id,s=>{for(const g of by){const j=get(g.id);if(j)for(const x of j.subs)if(g.subs.includes(x.id))s.items.push({id:uid(),from:g.id,sub:x.id,joke:titleIn(j,s.lang),base:sig(x.v[s.lang]),...structuredClone(text(best(x,s.lang))),mark:'',note:''})}});leave()};
 
 /* ---------- stage view ---------- */
 let lock;
 async function awake(){try{lock=await navigator.wakeLock?.request('screen')}catch{}}
 function drawStage(t){const s=get(t.id),b=DIR[s.lang];saveUi();$('lines').style.setProperty('--fs',ui.fs);$('lines').className='wrap'+(ui.short?' short':'');$('mode').textContent=ui.short?'Full text':'Titles only';
-  let g=0;$('lines').replaceChildren(...s.items.map((i,n)=>{const cont=i.from&&s.items[n-1]?.from===i.from;if(!cont)g++;const head=cont?'':headOf(s,i),own=i.title.trim()||(ui.short||!head&&!cont?label(i):''),name=head||(cont?'':ui.short||i.title.trim()?own:''),d=way(name,b)||b,line=ui.short?(head||cont)&&own:(head||cont)&&i.title.trim();
-    return el('section',{},...(name||!cont?[el('h2',{dir:d,textContent:`${g}. ${name}`})]:[]),...(line?[el('p',{dir:way(line,b)||b,textContent:line})]:[]),...(ui.short?[]:PARTS.filter(p=>i[p]).map(p=>{const e=el('div',{className:'rich'});show(e,i[p],b);return e})))}));awake()}
+  let g=0;const told=new Set();$('lines').replaceChildren(...s.items.map((i,n)=>{const cont=i.from&&s.items[n-1]?.from===i.from;if(!cont)g++;const head=cont?'':headOf(s,i),own=i.title.trim()||(ui.short||!head&&!cont?label(i):''),name=head||(cont?'':ui.short||i.title.trim()?own:''),d=way(name,b)||b,line=ui.short?(head||cont)&&own:(head||cont)&&i.title.trim();
+    return el('section',{},...(name||!cont?[el('h2',{dir:d,textContent:`${g}. ${name}`})]:[]),...(!cont&&!ui.short&&aboutOf(s,i)&&!told.has(i.from)&&told.add(i.from)?[el('p',{dir:way(aboutOf(s,i),b)||b,textContent:aboutOf(s,i)})]:[]),...(line?[el('p',{dir:way(line,b)||b,textContent:line})]:[]),...(ui.short?[]:spread(i,b)))}));awake()}
 $('mode').onclick=()=>{ui.short=!ui.short;drawStage(stack.at(-1))};
 $('small').onclick=()=>{ui.fs=Math.max(18,ui.fs-3);drawStage(stack.at(-1))};$('big').onclick=()=>{ui.fs=Math.min(60,ui.fs+3);drawStage(stack.at(-1))};
 
@@ -687,10 +739,11 @@ function topics(){topicList();if(!$('dlg').open)$('dlg').showModal()}
 function change(list){settings={...settings,topics:list};queue(SET,settings);topicList()}
 function topicList(){$('tlist').replaceChildren(...settings.topics.map((s,i)=>el('div',{className:'li'},
   el('input',{value:s.name,maxLength:60,'aria-label':'Topic name',onchange(e){const v=e.target.value.trim();v?change(settings.topics.map(x=>x.id===s.id?{...x,name:v}:x)):e.target.value=s.name}}),
+  el('button',{className:'sw8 t'+hue(s),'aria-label':`Change colour of ${s.name}`,onclick(){change(settings.topics.map(x=>x.id===s.id?{...x,c:(hue(x)+1)%8}:x))}},el('i')),
   el('button',{textContent:'↑','aria-label':'Move up',disabled:!i,onclick(){const a=[...settings.topics];[a[i-1],a[i]]=[a[i],a[i-1]];change(a)}}),
   el('button',{textContent:'Remove',onclick(){change(settings.topics.filter(x=>x.id!==s.id))}}))))}
 $('add').onsubmit=e=>{e.preventDefault();const v=$('addname').value.trim();if(!v)return;const t=stack.at(-1);
-  if(!settings.topics.some(s=>fold(s.name)===fold(v))){const id=uid();if(t.v==='joke')edit(t.id,d=>d.topics.push(id));change([...settings.topics,{id,name:v}])}
+  if(!settings.topics.some(s=>fold(s.name)===fold(v))){const id=uid();if(t.v==='joke')edit(t.id,d=>d.topics.push(id));change([...settings.topics,{id,name:v,c:settings.topics.length%8}])}
   $('addname').value='';$('addname').focus()};
 $('done').onclick=()=>{if($('addname').value.trim())$('add').requestSubmit();$('dlg').close()};
 $('dlg').onclose=()=>{const t=stack.at(-1);t.v==='joke'?jokeInfo(t):render()};
