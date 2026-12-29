@@ -482,7 +482,7 @@ const tongue=t=>t.v==='item'?get(t.id).lang:t.ver;
 const write=(t,f)=>edit(t.id,d=>f(t.v==='item'?d.items.find(i=>i.id===t.item):d.v[t.ver]));
 const caret=e=>{const s=getSelection();s.selectAllChildren(e);s.collapseToEnd()};
 function drawEdit(t){const d=get(t.id),v=where(t),b=DIR[tongue(t)];
-  $('title').value=v.title;FIELDS.forEach(e=>show(e,v[e.id],b));$('title').dir=way(v.title,b)||b;$('tools').className=b==='rtl'?'rtl':'';palette('');range=null;T=$('premise');
+  $('title').value=v.title;FIELDS.forEach(e=>{show(e,v[e.id],b);e.previousElementSibling.dir=b});$('title').dir=way(v.title,b)||b;$('tools').className=b==='rtl'?'rtl':'';palette('');range=null;T=$('premise');
   $('del').textContent=t.v==='item'?'Remove':'Delete';info(t)}
 function info(t){const d=get(t.id),o=[];$('ver').hidden=t.v==='item'||d.lang!=='both';
   if(t.v==='joke'){
@@ -624,6 +624,7 @@ $('dlg').onclose=()=>{const t=stack.at(-1);t.v==='joke'?info(t):render()};
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if([...entries.values()].some(e=>e.dirty))sync()}else{if(stack.at(-1).v==='stage')awake();if(live())sync();else{banner();quietly()}}});
 addEventListener('online',()=>{live()?sync():(banner(),quietly())});addEventListener('offline',banner);
 setInterval(()=>{if(!document.hidden)live()?sync():banner()},60000);
+navigator.serviceWorker?.addEventListener('message',e=>{if(e.data==='new-version'&&stack.length===1&&!$('set').open)toast('A new version is ready',()=>location.reload(),'Reload')});navigator.serviceWorker?.startMessages();
 (async()=>{
   const back=returned();if(history.state)history.replaceState(null,'');
   try{idb=await openDb();for(const e of await tx('readonly',s=>s.getAll())){if(e.id!==SET)e.data=norm(e.data);if(e.data)entries.set(e.id,e)}}
@@ -631,7 +632,7 @@ setInterval(()=>{if(!document.hidden)live()?sync():banner()},60000);
   readSettings();ready=true;draw();banner();
   try{bc=new BroadcastChannel('comedy-notebook');bc.onmessage=async({data:id})=>{const e=await tx('readonly',s=>s.get(id)),old=entries.get(id);if(e&&id!==SET)e.data=norm(e.data);e?entries.set(id,e):entries.delete(id);if(id===SET)readSettings();const t=stack.at(-1);if(t.v==='home')draw();else if(t.id===id&&e?.data.updated>(old?.data.updated||0))render()}}catch{}
   navigator.storage?.persist?.().catch(()=>{});
-  if('serviceWorker'in navigator){navigator.serviceWorker.addEventListener('message',e=>{if(e.data==='new-version'&&stack.length===1&&!$('set').open)toast('A new version is ready',()=>location.reload(),'Reload')});navigator.serviceWorker.register('sw.js').catch(()=>{})}
+  if('serviceWorker'in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
   if(live())sync();else if(!back)quietly();
 })();
 }
