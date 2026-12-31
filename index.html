@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="fonts.css">
 <style>
 :root{color-scheme:light only;--bg:#fff;--ground:#f6f5f2;--ink:#2a2d30;--soft:#585c60;--line:#e0dfda;--acc:#235a87;--tint:#dcebfa;
---en:#dcebfa;--en-i:#1b4870;--ar:#fbe9d9;--ar-i:#713f14;--joke:#ddf0de;--set:#e9e3f7;--gig:#f9dfe5;--gig-i:#74283f;--l:var(--en);--li:var(--en-i);--btn:#bcdaf4;--deep:#2d5b87;
+--en:#dcebfa;--en-i:#1b4870;--ar:#fbe9d9;--ar-i:#713f14;--joke:#ddf0de;--joke-l:#f0f9f0;--set:#e2d9f5;--set-l:#f3effc;--gig:#f9dfe5;--gig-i:#74283f;--l:var(--en);--li:var(--en-i);--btn:#bcdaf4;--deep:#2d5b87;
 --c1:#a83a32;--c2:#875013;--c3:#2f673c;--c4:#2f5b95;--c5:#6d4888;--c6:#5d6165;
 --h1:#fbf0c4;--h2:#f8dfe2;--h3:#dcefdc;--h4:#dce8f6}
 [data-l=""]{--l:var(--deep);--li:#fff}[data-l=en]{--l:var(--en);--li:var(--en-i)}[data-l=ar]{--l:var(--ar);--li:var(--ar-i)}
@@ -53,7 +53,7 @@ h1{font-size:34px;line-height:1.1;margin:0 0 12px}#start,#tongues{background:var
 .find select.on{background-color:var(--tint);color:var(--acc);font-weight:700}
 .warn{background:#e9ebed;font-size:16px}.warn .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px;padding-block:2px}.warn button{flex:none;font-weight:700;color:var(--acc);padding:0 8px}
 #rows{padding-top:4px;padding-bottom:90px}
-#list[data-k=sets] .card{background:var(--set)}.lh{background:var(--joke);padding-top:12px}#gigs .lh,#gigs .card{background:var(--gig)}#gigs .lh input{background:#ffffffc0}#grows{padding:4px 16px 90px}#list[data-k=sets] .lh{background:var(--set)}#rows{padding-top:12px!important}.lh .find input,.lh .find select{background-color:#ffffffc0}
+#list[data-k=sets] .card{background:var(--set)}.lh{background:var(--joke);padding-top:12px}#gigs .lh,#gigs .card{background:var(--gig)}#gigs .lh input,#gigs .lh select{background-color:#ffffffc0}#gigs .find{padding-bottom:8px;grid-template-columns:1.3fr 1fr}#gigs .find input{grid-column:auto}#gtypes{margin-inline:-16px;padding:0 16px 10px}#gtypes .chip{background:#ffffffc0;min-height:40px}#gtypes .chip[aria-pressed=true]{background:var(--gig-i);color:#fff}#grows{padding:4px 16px 90px}#list[data-k=sets] .lh{background:var(--set)}#rows{padding-top:12px!important}.lh .find input,.lh .find select{background-color:#ffffffc0}
 .tp{display:inline-block;background:var(--t);color:var(--ti);border-radius:9px;padding:0 8px;margin:2px 0;line-height:1.5}.t0{--t:#cfe3f7;--ti:#1b4870}.t1{--t:#f9dcc4;--ti:#6d3a10}.t2{--t:#f7d3df;--ti:#76233f}.t3{--t:#c9e8e4;--ti:#14514c}.t4{--t:#dcd2f2;--ti:#44346f}.t5{--t:#e4d9cc;--ti:#53402a}.t6{--t:#f6cfc8;--ti:#7a2a1d}.t7{--t:#d8dcdf;--ti:#3b4248}
 .grp{font-size:16px;color:var(--soft);font-weight:400;margin:14px 4px 8px}
 .card{display:block;width:100%;text-align:start;padding:14px 16px;border-radius:16px;background:var(--joke);margin-bottom:10px}
@@ -96,7 +96,7 @@ textarea{font:inherit;color:inherit;width:100%;border:0;border-radius:12px;backg
 .rich [style*="rgb(255, 224, 102)"]{background:var(--h1)!important}.rich [style*="rgb(255, 194, 212)"]{background:var(--h2)!important}.rich [style*="rgb(185, 239, 201)"]{background:var(--h3)!important}.rich [style*="rgb(191, 220, 255)"]{background:var(--h4)!important}
 
 #setv .two input,#setv .two button{background:var(--bg)}#setv .two .go{background:var(--btn)}
-.when{display:flex;align-items:center;gap:8px;margin:2px 0 12px}.when label{flex:none;color:var(--soft);font-size:16px;min-width:38px}#gigv input:not(.big),#gigv textarea{background:var(--bg)}.when input{flex:1}.when button{flex:none;padding:0 6px}.fld{margin-bottom:14px}#other{margin-top:8px}#gigv .seg{background:#ebe9e4}#gigv .chip{background:var(--bg)}#gigv .chip[aria-pressed=true]{background:var(--btn);color:var(--en-i)}#gset{border-top:1px solid var(--line);padding:14px 0 6px}#gset select{background-color:var(--bg)}#gset .two{margin-top:8px}#gset .two .alt{background:var(--bg)}#show{padding-bottom:30vh}#show .it{background:var(--set)}#show .main{padding-inline:12px}#show .card{padding-inline-end:0}#show .gh{border-radius:16px 16px 0 0;margin:0}#show .child{border-radius:0;margin:0;border-top:1px solid #fff}#show .child.last{border-radius:0 0 16px 16px;margin-bottom:10px}#show .child .card>b{font-size:17px;font-weight:400}#show .child .card.t>b{font-weight:700}#show .note1{width:calc(100% - 4px);margin:0 0 10px 4px}#perf{padding-bottom:30vh}#perf .hist{background:var(--gig)}#perf .alt{background:var(--bg);margin-top:4px}
+.when{display:flex;align-items:center;gap:8px;margin:2px 0 12px}.when label{flex:none;color:var(--soft);font-size:16px;min-width:38px}#gigv input:not(.big),#gigv textarea{background:var(--bg)}.when input{flex:1}.when button{flex:none;padding:0 6px}.when select{flex:1;background-color:var(--bg)}#othercity{margin-bottom:12px}#gdone{padding:0 20px}#gform{padding-top:10px}#gview h1{font-size:30px;margin:14px 0 2px;overflow-wrap:anywhere}#gview .row{min-height:44px}#gview .row b{font-size:18px}#gview .facts{margin:2px 0 14px;line-height:1.8}#gview .facts .tp{font-size:15px;font-weight:700}#gview .said{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 14px}#gview .none{color:var(--soft)}.rate{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.rate button{background:var(--bg);padding:0;font-size:18px}.rate button[aria-pressed=true]{background:var(--gig-i);color:#fff;font-weight:700}.fld{margin-bottom:14px}#other{margin-top:8px}#gigv .seg{background:#ebe9e4}#gigv .chip{background:var(--bg)}#gigv .chip[aria-pressed=true]{background:var(--btn);color:var(--en-i)}#gset{border-top:1px solid var(--line);padding:14px 0 6px}#gset select{background-color:var(--bg)}#gset .two{margin-top:8px}#gset .two .alt{background:var(--bg)}#show{padding-bottom:30vh}#show .it{background:var(--set)}#show .main{padding-inline:12px}#show .card{padding-inline-end:0}#show .gh{border-radius:16px 16px 0 0;margin:0}#show .child{background:var(--set-l);border-radius:0;margin:0;border-top:1px solid #fff}#show .child.last{border-radius:0 0 16px 16px;margin-bottom:10px}#show .child .card>b{font-size:17px;font-weight:400}#show .child .card.t>b{font-weight:700}#show .note1{width:calc(100% - 4px);margin:0 0 10px 4px}#perf{padding-bottom:30vh}#perf .hist{background:var(--gig)}#perf .alt{background:var(--bg);margin-top:4px}
 .vers{background:var(--ground);border-radius:12px;padding:10px 12px;margin-bottom:8px}.vers .rich{font-size:16px;line-height:1.5}.vers p{margin:0 0 4px;font-size:15px}.vers .plain{padding:0;min-height:36px}
 #items{padding:14px 0 10px}
 .it{display:flex;background:var(--joke);border-radius:16px;margin-bottom:10px;align-items:stretch}#items .it{background:var(--set)}
@@ -105,13 +105,13 @@ textarea{font:inherit;color:inherit;width:100%;border:0;border-radius:12px;backg
 .it .h svg,.ex svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none}
 .ex{flex:none;width:44px;padding:0;color:var(--soft);display:grid;place-items:center;align-self:start;margin-top:6px}.ex[aria-expanded=true] svg{transform:rotate(180deg)}
 .it.drag{box-shadow:0 6px 20px #0003;outline:2px solid var(--acc)}
-#items .gh{border-radius:16px 16px 0 0;margin:0;min-height:54px}.gh .main{align-self:center;padding:8px 14px 8px 4px}.gh b{font-size:19px;line-height:1.4;overflow-wrap:anywhere}.about{color:var(--soft);font-size:16px;overflow-wrap:anywhere}
-#items .child{border-radius:0;margin:0;border-top:1px solid #fff}#items .child .h{width:58px;padding-inline-start:18px}#items .child.last{border-radius:0 0 16px 16px;margin-bottom:10px}#items .child .card>b{font-size:17px;font-weight:400}#items .child .card.t>b{font-weight:700}
-.units .child{display:none}#items.units .gh{border-radius:16px;margin-bottom:10px}
+#subs .it{background:var(--joke-l);border:1px solid #cfe6d0}#items .solo .h{visibility:hidden;width:20px!important;padding:0!important}#items .gh{border-radius:16px 16px 0 0;margin:0;min-height:54px}.gh .main{align-self:center;padding:8px 14px 8px 4px}.gh b{font-size:19px;line-height:1.4;overflow-wrap:anywhere}.about{color:var(--soft);font-size:16px;overflow-wrap:anywhere}
+#items .child{background:var(--set-l);border-radius:0;margin:0;border-top:1px solid #fff}#items .child .h{width:58px;padding-inline-start:18px}#items .child.last{border-radius:0 0 16px 16px;margin-bottom:10px}#items .child .card>b{font-size:17px;font-weight:400}#items .child .card.t>b{font-weight:700}
+.units .child{display:none!important}#items.units .gh{border-radius:16px;margin-bottom:10px}
 .it .seg{margin:0 0 10px 4px;background:#ffffff80}.it .seg .st::before,#info .seg .st::before{display:none}
 .card .rich{color:var(--soft);font-size:16px;line-height:1.5;margin-top:3px}.card .rich h2{font-size:17px;margin:2px 0}
 #pick .bot{flex:none;background:var(--bg);border-top:1px solid var(--line);padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}#pick .bot button{width:100%}
-#prow{padding-bottom:20px}.pj{background:var(--joke);border-radius:16px;margin-bottom:10px;overflow:hidden}#prow .card{display:grid;grid-template-columns:30px 1fr;gap:10px;margin:0;border-radius:0;background:none}#prow .sub{padding-inline-start:34px;border-top:1px solid var(--line)}#prow .sub>div>b{font-size:17px;font-weight:400}.pj .more{width:100%;border-top:1px solid var(--line);border-radius:0;text-align:start;padding-inline-start:56px}#prow .card>i{width:26px;height:26px;border-radius:50%;border:2px solid #b9bcbd;margin-top:2px;display:grid;place-items:center;font-style:normal;color:#fff;font-size:15px;line-height:1}
+#prow{padding-bottom:20px}.pj{background:var(--joke);border-radius:16px;margin-bottom:10px;overflow:hidden}#prow .card{display:grid;grid-template-columns:30px 1fr;gap:10px;margin:0;border-radius:0;background:none}#prow .sub{background:var(--joke-l);padding-inline-start:34px;border-top:1px solid var(--line)}#prow .sub>div>b{font-size:17px;font-weight:400}.pj .more{width:100%;border-top:1px solid var(--line);border-radius:0;text-align:start;padding-inline-start:56px}#prow .card>i{width:26px;height:26px;border-radius:50%;border:2px solid #b9bcbd;margin-top:2px;display:grid;place-items:center;font-style:normal;color:#fff;font-size:15px;line-height:1}
 #prow [aria-pressed=mixed]>i{border-color:var(--acc);color:var(--acc)}#prow [aria-pressed=true]>i{background:var(--acc);border-color:var(--acc)}#prow [aria-pressed=true]{background:#c6e4c8}#prow :disabled{opacity:.55}
 #lines{font-size:calc(1px*var(--fs,26));padding-bottom:50vh}#lines section{padding:.5em 0;border-bottom:1px solid var(--line)}#lines h2{font-size:.72em;margin:0 0 .15em;color:var(--acc);line-height:1.5}#lines .rich{font-size:1em;line-height:1.5}#lines p{margin:0;color:var(--soft);font-size:.8em}#lines.short h2{font-size:1.15em;margin:0;color:var(--ink)}
 dialog{border:0;border-radius:22px 22px 0 0;background:var(--bg);color:var(--ink);padding:22px 18px calc(18px + env(safe-area-inset-bottom,0px));width:100%;max-width:560px;max-height:88%;margin:auto auto 0;overflow:auto;animation:rise .24s ease-out}
@@ -129,13 +129,13 @@ dialog::backdrop{background:#2a2d3066}dialog h2{margin:0 0 12px;font-size:22px}d
 </div>
 
 <div class="view" id="tongues" hidden>
-  <header class="bar"><button class="back">‹ Back</button><div class="mid"><strong>Sets and jokes</strong></div><button style="visibility:hidden" aria-hidden="true" tabindex="-1">‹ Back</button></header>
+  <header class="bar"><button class="back">‹ Back</button><div class="mid"><strong id="which"></strong></div><button style="visibility:hidden" aria-hidden="true" tabindex="-1">‹ Back</button></header>
   <main class="scroller"><div class="wrap lg" id="langs"></div></main>
 </div>
 
 <div class="view" id="gigs" hidden>
-  <header class="bar"><button class="back">‹ Back</button></header>
-  <div class="lh"><div class="wrap"><h1>Gigs</h1><div class="find"><input id="gq" type="search" placeholder="Search venue, host or set" aria-label="Search gigs" autocomplete="off"></div></div></div>
+  <header class="bar"><button class="back">‹ Back</button><div class="mid"><strong class="ln"></strong></div><button style="visibility:hidden" aria-hidden="true" tabindex="-1">‹ Back</button></header>
+  <div class="lh"><div class="wrap"><h1 id="ghead">Gigs</h1><div class="find"><input id="gq" type="search" placeholder="Venue, host or set" aria-label="Search gigs" autocomplete="off"><select id="gcity" aria-label="Filter by location"></select></div><div class="x" id="gtypes" role="group" aria-label="Filter by gig type"></div></div></div>
   <main class="scroller"><div class="wrap" id="grows"></div></main>
   <button id="gnew" class="go plus" aria-label="New gig"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></button>
 </div>
@@ -143,12 +143,18 @@ dialog::backdrop{background:#2a2d3066}dialog h2{margin:0 0 12px;font-size:22px}d
 <div class="view" id="gigv" hidden>
   <header class="bar"><button class="back">‹ Back</button><div class="mid"><strong class="ln"></strong><div class="state" role="status"></div></div><button id="gdel">Delete</button></header>
   <main class="scroller"><div class="wrap">
-    <input id="venue" class="big" placeholder="Venue" aria-label="Venue" autocomplete="off" dir="auto">
-    <div class="when"><label for="gdate">Date</label><input id="gdate" type="date"><button id="nodate" class="plain">Clear</button></div>
-    <div class="fld"><p class="lab">Set length in minutes</p><div class="chips" id="mins"></div><input id="other" type="number" inputmode="numeric" min="1" max="600" placeholder="Minutes" aria-label="Set length in minutes" hidden></div>
-    <div class="when" id="hostrow"><label for="host">Host</label><input id="host" autocomplete="off" dir="auto"></div>
-    <div class="fld"><p class="lab">Language</p><div class="seg" id="glang" role="group" aria-label="Language"></div></div>
-    <div class="fld"><p class="lab">Notes</p><textarea id="gnotes" rows="2" placeholder="How did the night go?" aria-label="Notes" dir="auto"></textarea></div>
+    <div id="gview"></div>
+    <div id="gform">
+      <div class="row"><p class="lab">Editing</p><button id="gdone" class="go">Done</button></div>
+      <input id="venue" class="big" placeholder="Venue" aria-label="Venue" autocomplete="off" dir="auto">
+      <div class="when"><label for="city">Location</label><select id="city"></select></div>
+      <input id="othercity" placeholder="Type the city" aria-label="City" autocomplete="off" dir="auto" hidden>
+      <div class="when"><label for="gdate">Date</label><input id="gdate" type="date"><button id="nodate" class="plain">Clear</button></div>
+      <div class="fld"><p class="lab">Gig type</p><div class="chips" id="types"></div></div>
+      <div class="fld"><p class="lab">Set length in minutes</p><div class="chips" id="mins"></div><input id="other" type="number" inputmode="numeric" min="1" max="600" placeholder="Minutes" aria-label="Set length in minutes" hidden></div>
+      <div class="when" id="hostrow"><label for="host">Host</label><input id="host" autocomplete="off" dir="auto"></div>
+      <div class="fld"><p class="lab">Notes</p><textarea id="gnotes" rows="2" placeholder="Anything to remember" aria-label="Notes" dir="auto"></textarea></div>
+    </div>
     <div id="gset"></div>
     <div id="show"></div>
   </div></main>
@@ -240,6 +246,8 @@ const svg=p=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 const LANG={ar:'Arabic',en:'English'},SET='~settings',PARTS=['setup','premise','punch'];
 const STAT={new:'New',tested:'Tested',works:'Works',retired:'Retired'},MARK={bombed:'Bombed',fine:'Fine',well:'Did well',killed:'Killed'};
+const TYPES={mic:'Open mic',host:'Host',opening:'Opening act',wip:'WIP',hour:'1 hour',spot:'Comedy night spot',showcase:'Showcase'},THUE={mic:0,host:5,opening:1,wip:3,hour:4,spot:6,showcase:7};
+const CITIES={UK:['London','Manchester','Birmingham','Leeds','Liverpool','Bristol','Brighton','Edinburgh','Glasgow','Cardiff','Belfast'],Europe:['Paris','Berlin','Amsterdam','Madrid','Barcelona','Lisbon','Brussels','Vienna','Rome','Milan','Dublin','Stockholm','Copenhagen'],'Middle East':['Beirut']};
 const DEFAULTS={sections:[],topics:[]};
 const INK=['#000000','#c8102e','#b85000','#0b7a43','#1557c0','#7a2bb5','#757075'],INKN=['Normal','Red','Orange','Green','Blue','Purple','Grey'];
 const HI=['transparent','#ffe066','#ffc2d4','#b9efc9','#bfdcff'],HIN=['No highlight','Yellow','Pink','Green','Blue'];
@@ -252,7 +260,7 @@ const saveUi=()=>store.set('cn-ui',ui);
 /* ---------- data: jokes are the master; a set holds its own copy of each sub-joke picked for it ----------
    joke3 {kind,lang:'ar'|'en'|'both',title:{ar,en},desc:{ar,en},subs:[{id,status,v:{ar:{title,setup,premise,punch,tags:[…]},en:{…}}}],topics,status,created,updated}
    set4  {kind,title,lang,items:[{id,from:joke id,sub:sub-joke id,joke:its title,base,title,setup,premise,punch,tags}],created,updated}
-   gig1  {kind,venue,date:''|'YYYY-MM-DD',host,mins,hosting,lang,set:set id,notes,title,items:null|[the set as performed, each with mark and note],created,updated}
+   gig2  {kind,venue,city,type:''|one of TYPES,date:''|'YYYY-MM-DD',host,mins,rating:0-10 (0: not rated),lang,set:set id,notes,title,items:null|[the set as performed, each with mark and note],created,updated}
          items stays null while the gig follows its set, and is filled once, when the date passes or the first mark is made
    When the shape changes, give it a new kind: older copies of the app then refuse it instead of emptying it. */
 const str=x=>typeof x==='string'?x:'',arr=x=>Array.isArray(x)?x:[];
@@ -269,7 +277,7 @@ function norm(d){
     // sets used to carry a gig date and marks; migrate() turns those into a gig
     const legacy=d.kind==='set4'?d.legacy:date(d.date)||was.length?{date:date(d.date),was}:null;
     return{kind:'set4',title:str(d.title),lang:d.lang==='en'?'en':'ar',items,...(legacy?{legacy}:{}),...t}}
-  if(d.kind==='gig1')return{kind:'gig1',venue:str(d.venue),date:date(d.date),host:str(d.host),mins:Math.min(600,Math.max(0,Math.round(+d.mins||0))),hosting:!!d.hosting,lang:d.lang==='en'?'en':'ar',set:str(d.set),notes:str(d.notes),title:str(d.title),
+  if(d.kind==='gig2'||d.kind==='gig1')return{kind:'gig2',venue:str(d.venue),city:str(d.city).trim()||'London',type:TYPES[d.type]?d.type:d.hosting?'host':'',date:date(d.date),host:str(d.host),mins:Math.min(600,Math.max(0,Math.round(+d.mins||0))),rating:Math.min(10,Math.max(0,Math.round(+d.rating||0))),lang:d.lang==='en'?'en':'ar',set:str(d.set),notes:str(d.notes),title:str(d.title),
     items:Array.isArray(d.items)?d.items.filter(i=>i&&typeof i.id==='string').map(i=>({id:i.id,from:str(i.from),sub:str(i.sub),joke:str(i.joke),desc:str(i.desc),...text(i),mark:mark(i.mark),note:str(i.note)})):null,...t};
   const topics=arr(d.topics).filter(x=>typeof x==='string'),status=STAT[d.status]?d.status:'new',rest={topics,status,...(d.section?{section:str(d.section)}:{}),...t};
   if(/^joke[23]$/.test(d.kind)){const subs=arr(d.subs).filter(s=>s&&typeof s.id==='string').map(s=>({id:s.id,status:STAT[s.status]?s.status:status,v:{ar:text(s.v?.ar),en:text(s.v?.en)}}));
@@ -297,7 +305,7 @@ const label=v=>v.title.trim()||words(v).slice(0,70);
 const titleIn=(j,l)=>j.title[l].trim()||(j.lang==='both'||j.lang!==l?j.title[other(l)].trim():'');
 const descIn=(j,l)=>j.desc[l].trim()||j.desc[other(l)].trim();
 const jokeName=(j,l)=>titleIn(j,l)||label(best(j.subs.find(full)||j.subs[0],l))||'Untitled';
-const nameOf=d=>d.kind==='gig1'?[d.venue.trim()||'Untitled gig',d.date].filter(Boolean).join(' '):d.kind==='set4'?d.title.trim()||'Untitled set':jokeName(d,d.lang==='en'?'en':'ar');
+const nameOf=d=>d.kind==='gig2'?[d.venue.trim()||'Untitled gig',d.date].filter(Boolean).join(' '):d.kind==='set4'?d.title.trim()||'Untitled set':jokeName(d,d.lang==='en'?'en':'ar');
 const sig=v=>{const s=[v.title.trim(),...[...PARTS.map(p=>str(v[p])),...v.tags].map(x=>x.replace(/ (dir|data-b)="[^"]*"/g,'').replace(/;?\s*"/g,'"'))].join('\u0001');let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}return(a>>>0).toString(36)+(b>>>0).toString(36)};
 const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const day=s=>{const[y,m,d]=s.split('-').map(Number),o={weekday:'short',day:'numeric',month:'short'};if(y!==new Date().getFullYear())o.year='numeric';return new Date(y,m-1,d).toLocaleDateString('en-GB',o)};
@@ -310,7 +318,7 @@ const snap=s=>s.items.map(i=>({id:i.id,from:i.from,sub:i.sub,joke:headOf(s,i),de
 const locked=(g,s)=>({...g,title:s.title,items:snap(s)});
 let settling=false;const building=new Set();   // past gigs whose new set is still being written: saved on return to the gig
 function settle(){if(settling)return;settling=true;   // runs before every change, so what was performed is saved first
-  const now=today();for(const[id,g]of all('gig1'))if(!g.items&&g.date&&g.date<now&&!building.has(id)){const s=setOf(g);if(s?.items.length)queue(id,locked(g,s))}settling=false}
+  const now=today();for(const[id,g]of all('gig2'))if(!g.items&&g.date&&g.date<now&&!building.has(id)){const s=setOf(g);if(s?.items.length)queue(id,locked(g,s))}settling=false}
 function moveOut(id){const s=entries.get(id)?.data;if(s?.kind!=='set4'||!s.legacy)return;const{legacy:{date,was},...rest}=s,gid='gig-'+id,on=settling;settling=true;
   if(!entries.has(gid)){const m=new Map(was.map(([i,mark,note])=>[i,{mark,note}])),g={kind:'gig1',venue:s.title,date,host:'',mins:0,hosting:false,lang:s.lang,set:id,notes:'',title:'',items:null,created:s.created,updated:s.updated};
     queue(gid,norm(was.length||date&&date<today()?{...g,title:s.title,items:snap(rest).map(i=>({...i,...m.get(i.id)}))}:g))}
@@ -422,7 +430,7 @@ async function pass(){
     else if(JSON.stringify(d)===JSON.stringify(id===SET?e.data:norm(e.data)))e.dirty=false;
     else if(id===SET){e.data=mergeSet(e.data,d);took(id)}
     else if(!first||d.updated>e.data.updated){                                     // changed in two places: keep both
-      const cid=uid(),copy=structuredClone(e.data);const more=t=>(t||'Untitled')+' (other version)';if(copy.kind==='gig1')copy.venue=more(copy.venue);else if(copy.kind==='set4'||copy.kind==='set3')copy.title=more(copy.title);else for(const l of['ar','en'])if(inLang(copy,l))copy.title[l]=more(copy.title[l]);
+      const cid=uid(),copy=structuredClone(e.data);const more=t=>(t||'Untitled')+' (other version)';if(copy.kind==='gig2')copy.venue=more(copy.venue);else if(copy.kind==='set4'||copy.kind==='set3')copy.title=more(copy.title);else for(const l of['ar','en'])if(inLang(copy,l))copy.title[l]=more(copy.title[l]);
       const c={id:cid,data:copy,fileId:null,md5:null,dirty:true,deleted:false};
       entries.set(cid,c);await put(c);e.data=d;e.dirty=false;
       if(stack.some(v=>v.id===id)){for(const v of stack)if(v.id===id)v.id=cid;render()}
@@ -521,7 +529,7 @@ function render(){const t=stack.at(-1);
   if(!alive(t))return leave();
   for(const v of new Set(Object.values(VIEWS)))$(v).hidden=v!==VIEWS[t.v];
   ({start:drawStart,langs:drawLangs,gigs:drawGigs,gig:drawGig,hub:drawHub,list:drawList,joke:drawJoke,sub:drawEdit,item:drawEdit,set:drawSet,pick:drawPick,stage:drawStage})[t.v](t);
-  const l=['start','langs','gigs'].includes(t.v)?'':t.v==='joke'||t.v==='sub'?t.ver:t.id?get(t.id).lang:ui.lang;document.body.dataset.l=l;document.querySelectorAll('.ln').forEach(e=>e.textContent=SELF[l]||'');
+  const l=['start','langs'].includes(t.v)?'':t.v==='joke'||t.v==='sub'?t.ver:t.id?get(t.id).lang:ui.lang;document.body.dataset.l=l;document.querySelectorAll('.ln').forEach(e=>e.textContent=SELF[l]||'');
   document.querySelector('meta[name=theme-color]').content=l==='ar'?'#fbe9d9':l?'#dcebfa':'#2d5b87';
   if(t.id)status(!entries.has(t.id)?'':entries.get(t.id).dirty?'Saved on this device':'Saved to Drive')}
 function go(v,p={}){$('toast').hidden=true;stack.at(-1).y=scroller()?.scrollTop;stack.push({v,...p});history.pushState({d:stack.length-1},'');render();scroller().scrollTop=0}
@@ -533,7 +541,7 @@ addEventListener('popstate',e=>{const d=e.state?.d||0;if(d>=stack.length-1)retur
     if(t.v==='sub'){const j=get(t.id),s=j&&subOf(t);if(s&&!full(s)&&j.subs.length>1)edit(t.id,x=>x.subs=x.subs.filter(y=>y.id!==t.sub))}
     if(t.v==='set'){const s=get(t.id);if(s&&!s.title.trim()&&!s.items.length)entries.has(t.id)?queue(t.id,null):drafts.delete(t.id)}
     if(t.v==='joke'){const j=get(t.id);if(entries.has(t.id)&&j&&!hasJoke(j))queue(t.id,null);drafts.delete(t.id)}
-    if(t.v==='gig'){const g=get(t.id);if(g&&!g.venue.trim()&&!g.date&&!g.host.trim()&&!g.set&&!g.notes.trim()&&!g.mins&&!g.hosting)entries.has(t.id)?queue(t.id,null):drafts.delete(t.id)}
+    if(t.v==='gig'){const g=get(t.id);if(g&&!g.venue.trim()&&!g.date&&!g.host.trim()&&!g.set&&!g.notes.trim()&&!g.mins&&!g.type&&!g.rating)entries.has(t.id)?queue(t.id,null):drafts.delete(t.id)}
     if(t.v==='stage')lock?.release?.().catch(()=>{})}
   if([...entries.values()].some(e=>e.dirty))sync();
   render();scroller().scrollTop=stack.at(-1).y||0});
@@ -546,14 +554,14 @@ const empty=(b,p)=>el('div',{className:'empty'},el('b',{textContent:b}),el('p',{
 const SELF={ar:'عربي',en:'English'};
 const jokesIn=l=>all('joke3').filter(([,j])=>inLang(j,l)),setsIn=l=>all('set4').filter(([,s])=>s.lang===l);
 const gigDay=()=>today();
-function drawStart(){const G=all('gig1'),up=G.filter(([,g])=>!g.items&&(!g.date||g.date>=gigDay())),next=up.filter(([,g])=>g.date).sort((a,b)=>a[1].date.localeCompare(b[1].date))[0];
+function drawStart(){const G=all('gig2'),up=G.filter(([,g])=>!g.items&&(!g.date||g.date>=gigDay())),next=up.filter(([,g])=>g.date).sort((a,b)=>a[1].date.localeCompare(b[1].date))[0];
   const add=(t,l,f)=>el('button',{className:'go',textContent:t,'aria-label':l,onclick:f});
   $('doors').replaceChildren(
-    el('div',{className:'lang door g'},el('button',{onclick(){$('gq').value='';go('gigs')}},el('strong',{textContent:'Gigs'}),el('span',{textContent:!ready?'Loading…':next?`Next: ${next[1].venue.trim()||'Untitled gig'}, ${day(next[1].date)}`:count(G.length,'gig')})),el('div',{className:'adds'},add('+ Gig','New gig',()=>newGig()))),
-    el('div',{className:'lang door'},el('button',{onclick(){go('langs')}},el('strong',{textContent:'Sets and jokes'}),el('span',{textContent:ready?`${count(all('set4').length,'set')} · ${count(all('joke3').length,'joke')}`:'Loading…'})),el('div',{className:'adds'},...['ar','en'].map(l=>add(`+ ${LANG[l]} joke`,`New joke in ${LANG[l]}`,()=>{ui.lang=l;saveUi();newJoke()})))))}
-function drawLangs(){$('langs').replaceChildren(...['ar','en'].map(l=>{const n=jokesIn(l).length,m=setsIn(l).length;
-  return el('div',{className:'lang','data-l':l},el('button',{onclick(){ui.lang=l;saveUi();go('hub')}},el('strong',{lang:l,textContent:SELF[l]}),el('span',{textContent:ready?`${count(n,'joke')} · ${count(m,'set')}`:'Loading…'})),
-    el('button',{className:'go',textContent:'+ Joke','aria-label':`New joke in ${LANG[l]}`,onclick(){ui.lang=l;saveUi();newJoke()}}))}))}
+    el('div',{className:'lang door g'},el('button',{onclick(){go('langs',{to:'gigs'})}},el('strong',{textContent:'Gigs'}),el('span',{textContent:!ready?'Loading…':next?`Next: ${next[1].venue.trim()||'Untitled gig'}, ${day(next[1].date)}`:count(G.length,'gig')}))),
+    el('div',{className:'lang door'},el('button',{onclick(){go('langs',{to:'hub'})}},el('strong',{textContent:'Sets and jokes'}),el('span',{textContent:ready?`${count(all('set4').length,'set')} · ${count(all('joke3').length,'joke')}`:'Loading…'})),el('div',{className:'adds'},...['ar','en'].map(l=>add(`+ ${LANG[l]} joke`,`New joke in ${LANG[l]}`,()=>{ui.lang=l;saveUi();newJoke()})))))}
+function drawLangs(t){const gigs=t.to==='gigs';$('which').textContent=gigs?'Gigs':'Sets and jokes';$('langs').replaceChildren(...['ar','en'].map(l=>{const n=jokesIn(l).length,m=setsIn(l).length,k=all('gig2').filter(([,g])=>g.lang===l).length;
+  return el('div',{className:'lang','data-l':l},el('button',{onclick(){ui.lang=l;saveUi();if(gigs){$('gq').value='';gf.type=gf.city=''}go(t.to)}},el('strong',{lang:l,textContent:SELF[l]}),el('span',{textContent:!ready?'Loading…':gigs?count(k,'gig'):`${count(n,'joke')} · ${count(m,'set')}`})),
+    el('button',{className:'go',textContent:gigs?'+ Gig':'+ Joke','aria-label':`New ${gigs?'gig':'joke'} in ${LANG[l]}`,onclick(){ui.lang=l;saveUi();gigs?newGig():newJoke()}}))}))}
 function newJoke(topic){const id=uid(),s=blank(uid());drafts.set(id,{kind:'joke3',lang:ui.lang,title:{ar:'',en:''},desc:{ar:'',en:''},subs:[s],topics:topic?[topic]:[],status:'new',created:Date.now(),updated:Date.now()});
   go('joke',{id,ver:ui.lang});go('sub',{id,sub:s.id,ver:ui.lang});$('premise').focus();caret($('premise'))}
 function newSet(){const id=uid();drafts.set(id,{kind:'set4',title:'',lang:ui.lang,items:[],created:Date.now(),updated:Date.now()});go('set',{id});$('stitle').focus();return id}
@@ -572,14 +580,14 @@ const fits=(s,l,k)=>!k||(k==='~nop'?!plain(best(s,l).punch):s.status===k);
 function find(lang,q,f){q=fold(q.trim());
   return jokesIn(lang).filter(([,j])=>(!f.topic||j.topics.includes(f.topic))&&(!f.stat||(f.stat!=='~nop'&&j.status===f.stat||j.subs.some(s=>fits(s,lang,f.stat))))&&(!q||fold([j.title.ar,j.title.en,j.desc.ar,j.desc.en,...j.subs.flatMap(s=>[s.v.ar.title,words(s.v.ar),s.v.en.title,words(s.v.en)]),...j.topics.map(topicName)].join(' ')).includes(q))).sort((a,b)=>b[1].updated-a[1].updated)}
 const used=(i,id,sub)=>i.from===id&&(!sub||i.sub===sub);
-function past(id,sub){const r=[];for(const[gid,g]of all('gig1')){const items=(g.items||[]).filter(i=>used(i,id,sub));if(items.length)r.push({gid,g,items})}return r.sort((a,b)=>(b.g.date||'9').localeCompare(a.g.date||'9'))}
+function past(id,sub){const r=[];for(const[gid,g]of all('gig2')){const items=(g.items||[]).filter(i=>used(i,id,sub));if(items.length)r.push({gid,g,items})}return r.sort((a,b)=>(b.g.date||'9').localeCompare(a.g.date||'9'))}
 const tally=items=>Object.entries(MARK).reverse().map(([k,t])=>[items.filter(i=>i.mark===k).length,t]).filter(([n])=>n).map(([n,t])=>items.length===1?t:`${n} ${t.toLowerCase()}`).join(', ');
 const lately=(id,sub)=>{const m=past(id,sub).find(x=>x.items.some(i=>i.mark));return m?[tally(m.items),m.g.date&&day(m.g.date)].filter(Boolean).join(', '):''};
 function jokeCard(j,lang,extra=[]){const S=j.subs.filter(full),t=titleIn(j,lang),w=S.map(s=>label(best(s,lang))).filter(Boolean),name=t||w[0]||'Untitled',d=way(name,DIR[lang])||DIR[lang],sum=(descIn(j,lang)||(t?w:w.slice(1)).join(' / ')).slice(0,200),by=Object.entries(STAT).map(([k,x])=>[S.filter(s=>s.status===k).length,x.toLowerCase(),k]).filter(([n])=>n),mixed=by.length>1||by[0]&&by[0][2]!==j.status;
   return{r:d==='rtl',kids:[el('b',{dir:d,textContent:name}),...(sum?[el('span',{dir:way(sum,DIR[lang])||d,textContent:sum})]:[]),
     el('small',{},el('i',{className:'st '+j.status,textContent:STAT[j.status]}),...[mixed?by.map(([n,x])=>`${n} ${x}`).join(', '):S.length>1?count(S.length,'sub-joke'):'',j.lang==='both'?(S.some(s=>has(s.v[lang]))||!S.length?'Both languages':`Not in ${LANG[lang]} yet`):'',...extra].filter(Boolean).map(x=>' · '+x),...j.topics.map(topicOf).filter(Boolean).flatMap(x=>[' ',el('i',{className:'tp t'+hue(x),style:'font-style:normal',textContent:x.name})]))]}}
 const jokeRow=([id,j])=>{const c=jokeCard(j,ui.lang,[lately(id)]);return el('button',{className:'card'+(c.r?' r':''),onclick(){go('joke',{id,ver:ui.lang})}},...c.kids)};
-const shows=id=>all('gig1').filter(([,g])=>g.set===id).sort((a,b)=>(b[1].date||'9').localeCompare(a[1].date||'9'));
+const shows=id=>all('gig2').filter(([,g])=>g.set===id).sort((a,b)=>(b[1].date||'9').localeCompare(a[1].date||'9'));
 const setRow=([id,s])=>{const d=way(s.title,DIR[s.lang])||'ltr',P=shows(id).filter(([,g])=>g.items);return el('button',{className:'card'+(d==='rtl'?' r':''),onclick(){go('set',{id})}},el('b',{dir:d,textContent:nameOf(s)}),el('small',{textContent:[count(s.items.length,'sub-joke'),P.length?`Performed ${P.length===1?'once':P.length+' times'}${P[0][1].date?', last '+day(P[0][1].date):''}`:''].filter(Boolean).join(' · ')}))};
 function drawList(t){const J=t.kind==='jokes',q=$('q').value,o=[];$('list').dataset.k=t.kind;$('head').textContent=`${LANG[ui.lang]} ${t.kind}`;$('new').setAttribute('aria-label',J?'New joke':'New set');
   $('ftopic').hidden=$('fstat').hidden=!J;if(J)filters($('ftopic'),$('fstat'),filt);
@@ -649,7 +657,7 @@ const statusBar=(now,pick)=>el('div',{},el('p',{className:'lab',textContent:'Sta
 const setStatus=(i,k)=>edit(i.from,j=>{const s=j.subs.find(x=>x.id===i.sub);if(s)s.status=k});
 function versions(t){   // the wordings used on stage, newest first; gigs in a row with the same wording share one entry
   const l=tongue(t),cur=where(t),it=t.v==='item'?item(t):null,id=it?it.from:t.id,sub=it?it.sub:t.sub,V=[];
-  for(const[gid,g]of all('gig1').sort((a,b)=>(b[1].date||'9').localeCompare(a[1].date||'9')))if(g.lang===l)for(const i of g.items||[])if(id?used(i,id,sub):i.id===it.id){const k=sig(i),p=V.at(-1);p&&p.k===k?p.at.push([gid,g,i]):V.push({k,i,at:[[gid,g,i]]})}
+  for(const[gid,g]of all('gig2').sort((a,b)=>(b[1].date||'9').localeCompare(a[1].date||'9')))if(g.lang===l)for(const i of g.items||[])if(id?used(i,id,sub):i.id===it.id){const k=sig(i),p=V.at(-1);p&&p.k===k?p.at.push([gid,g,i]):V.push({k,i,at:[[gid,g,i]]})}
   if(!V.length)return[];
   return[el('div',{},el('p',{className:'lab',textContent:'Past versions'}),...V.map(v=>el('div',{className:'vers'},...v.at.map(([gid,g,i])=>el('p',{},el('b',{textContent:[g.date&&day(g.date),gigName(g)].filter(Boolean).join(', ')}),...(i.mark?[' · ',el('i',{className:'st '+i.mark,textContent:MARK[i.mark]})]:[]),i.note?' · '+i.note:'')),
     ...(v.i.title.trim()?[el('p',{dir:way(v.i.title,DIR[l])||DIR[l],textContent:v.i.title})]:[]),...spread(v.i,DIR[l]),
@@ -733,8 +741,8 @@ document.addEventListener('selectionchange',()=>{if(VIEWS[stack.at(-1).v]==='edi
 try{document.execCommand('defaultParagraphSeparator',false,'div')}catch{}
 
 /* ---------- a set ---------- */
-function drawSet(t){const s=get(t.id),b=DIR[s.lang];$('stitle').value=s.title;$('stitle').dir=way(s.title,b)||'ltr';$('onstage').disabled=$('scopy').disabled=!s.items.length;drawItems(t);const P=shows(t.id);
-  $('perf').replaceChildren(...(P.length?[el('p',{className:'lab',textContent:'Performed at'}),...P.map(([gid,g])=>el('button',{className:'hist',onclick(){go('gig',{id:gid})}},[gigName(g),g.date&&day(g.date),g.items?tally(g.items):'Coming up'].filter(Boolean).join(' · ')))]:[]),el('button',{className:'alt wide',textContent:'+ Gig with this set',onclick(){newGig({set:t.id,lang:get(t.id).lang})}}))}
+function drawSet(t){const s=get(t.id),b=DIR[s.lang];$('stitle').value=s.title;$('stitle').dir=way(s.title,b)||'ltr';$('onstage').disabled=$('scopy').disabled=!s.items.length;drawItems(t);const P=shows(t.id),R=P.map(([,g])=>g.rating).filter(Boolean);
+  $('perf').replaceChildren(...(P.length?[el('p',{className:'lab',textContent:'Performed at'+(R.length?`, average ${+(R.reduce((n,r)=>n+r,0)/R.length).toFixed(1)}/10`:'')}),...P.map(([gid,g])=>el('button',{className:'hist',onclick(){go('gig',{id:gid})}},[gigName(g),g.date&&day(g.date),g.rating?g.rating+'/10':'',g.items?tally(g.items):'Coming up'].filter(Boolean).join(' · ')))]:[]),el('button',{className:'alt wide',textContent:'+ Gig with this set',onclick(){newGig({set:t.id,lang:get(t.id).lang})}}))}
 const aboutOf=(s,i)=>{const m=i.from&&get(i.from);return m?descIn(m,s.lang):''};
 function drawItems(t){const s=get(t.id),base=DIR[s.lang],again=()=>drawItems(t),box=$('items');unfold($('sall'),s.items.filter(has).map(i=>i.id),again);
   if(!s.items.length)return box.replaceChildren(empty('Nothing in this set yet','Add jokes from your master list, or write something new.'));
@@ -742,11 +750,11 @@ function drawItems(t){const s=get(t.id),base=DIR[s.lang],again=()=>drawItems(t),
   const units={},reorder=ids=>{if(ids.join()!==get(t.id).items.map(i=>i.id).join())edit(t.id,y=>y.items=ids.map(q=>y.items.find(z=>z.id===q)).filter(Boolean));drawItems(t)};
   const byUnit=()=>reorder([...box.children].filter(e=>!e.classList.contains('child')).flatMap(e=>units[e.dataset.id])),byRow=()=>reorder([...box.children].filter(e=>!e.classList.contains('gh')).map(e=>e.dataset.id));
   const about=i=>{const a=aboutOf(s,i);return a?[el('div',{className:'about',dir:way(a,base)||base,textContent:a})]:[]};
-  box.replaceChildren(...groups.flatMap((g,n)=>{const many=g.length>1,name=headOf(s,g[0])||(many?'Untitled':''),o=[];
+  box.replaceChildren(...groups.flatMap((g,n)=>{const name=headOf(s,g[0])||(g.length>1?'Untitled':''),many=!!name,o=[];
     if(many){const id='g:'+g[0].id;units[id]=g.map(i=>i.id);o.push(line({n:n+1,id,what:'joke',box,cls:'gh',unit:1,done:byUnit},el('b',{style:'display:block',dir:way(name,base)||base,textContent:name}),...about(g[0])))}else units[g[0].id]=[g[0].id];
     return o.concat(g.map((i,m)=>{const own=i.title.trim(),l=label(i)||'Empty',op=opened.has(i.id)&&has(i),k=link(s,i),top=many?own||(op?'':l):name||own||(op?'':l),under=!many&&name&&own?own:'',x=op||(!own&&(many||!name))?'':words(i).slice(0,200),d=way(top||l,base)||base;
       const say=[!k.master?'Only in this set':k.newer?'Newer version in Jokes':k.edited?'Changed for this set':''].filter(Boolean).map(z=>' · '+z);
-      return line({n:many?'':n+1,id:i.id,what:'sub-joke',box,cls:many?'child'+(m===g.length-1?' last':''):'',tail:has(i)?more(i.id,again):'',done:byRow},
+      return line({n:many?'':n+1,id:i.id,what:'sub-joke',box,cls:many?'child'+(m===g.length-1?' last':'')+(g.length<2?' solo':''):'',tail:has(i)?more(i.id,again):'',done:byRow},
         el('button',{className:'card'+(d==='rtl'?' r':'')+(own?' t':''),onclick(){go('item',{id:t.id,item:i.id})}},...(top?[el('b',{dir:d,textContent:top})]:[]),...(many?[]:about(i)),...(under?[el('div',{dir:way(under,base)||base,textContent:under})]:[]),...(op?spread(i,base):x?[el('span',{dir:way(x,d)||d,textContent:x})]:[]),
           el('small',{},...(k.master?[el('i',{className:'st '+k.master.status,textContent:STAT[k.master.status]})]:[]),k.master?say.join(''):say.join('').slice(3))),
         '')}))}))}
@@ -773,36 +781,64 @@ $('dup').onclick=()=>{const t=stack.at(-1),s=structuredClone(get(t.id)),id=uid()
 $('sdel').onclick=()=>{const t=stack.at(-1),s=get(t.id);if(entries.has(t.id)){queue(t.id,null);toast('Set deleted. Your jokes are untouched.',()=>{queue(t.id,s);render()})}else drafts.delete(t.id);leave()};
 
 /* ---------- gigs ---------- */
-function newGig(p={}){const id=uid();drafts.set(id,{kind:'gig1',venue:'',date:'',host:'',mins:0,hosting:false,lang:ui.lang,set:'',notes:'',title:'',items:null,created:Date.now(),updated:Date.now(),...p});go('gig',{id});$('venue').focus()}
-const gigRow=([id,g])=>{const s=setOf(g);return el('button',{className:'card',onclick(){go('gig',{id})}},el('b',{dir:'auto',textContent:gigName(g)}),el('small',{textContent:[g.date?day(g.date):'No date yet',LANG[g.lang],g.hosting?'Hosting':g.mins?g.mins+' min':'',!g.hosting&&g.host.trim()?'Host: '+g.host.trim():''].filter(Boolean).join(' · ')}),...(g.items||s?[el('small',{textContent:[g.items?g.title.trim()||'Untitled set':nameOf(s),g.items?tally(g.items):''].filter(Boolean).join(' · ')})]:[]))};
-function drawGigs(){const f=fold($('gq').value.trim()),now=today(),G=all('gig1').filter(([,g])=>!f||fold([g.venue,g.host,g.notes,g.title,setOf(g)?.title,LANG[g.lang]].join(' ')).includes(f)),o=[];
-  if(!G.length)o.push(f?empty('No gigs match','Try another word.'):empty('No gigs yet','Tap + to log one, past or coming up.'));
+const gf={type:'',city:''};
+function newGig(p={}){const id=uid();drafts.set(id,norm({kind:'gig2',lang:ui.lang,type:p.type||(stack.at(-1).v==='gigs'&&gf.type!=='none'?gf.type:''),created:Date.now(),updated:Date.now(),...p}));go('gig',{id});go('gig',{id,edit:true});$('venue').focus()}
+const showing=g=>!!g.items||!!g.date&&g.date<=today();   // the night has come: rating, notes and marks can be filled in
+const typeTag=g=>el('i',{className:'tp t'+THUE[g.type],style:'font-style:normal',textContent:TYPES[g.type]});
+const facts=g=>[g.city,g.mins?g.mins+' min':''].filter(Boolean).join(' · ');
+const gigRow=([id,g])=>{const s=setOf(g),h=g.type!=='host'&&g.host.trim();return el('button',{className:'card',onclick(){go('gig',{id})}},el('b',{dir:'auto',textContent:gigName(g)}),
+  el('small',{textContent:[g.date?day(g.date):'No date yet',g.rating?g.rating+'/10':''].filter(Boolean).join(' · ')}),el('small',{},...(g.type?[typeTag(g),' ']:[]),facts(g)+(h?' · Host: '+h:'')),
+  ...(g.items||s?[el('small',{textContent:[g.items?g.title.trim()||'Untitled set':nameOf(s),g.items?tally(g.items):''].filter(Boolean).join(' · ')})]:[]))};
+function drawGigs(){const l=ui.lang,mine=all('gig2').filter(([,g])=>g.lang===l),towns=[...new Set(mine.map(([,g])=>g.city))].sort(),f=fold($('gq').value.trim()),now=today(),o=[];$('ghead').textContent=`${LANG[l]} gigs`;
+  if(gf.city&&!towns.includes(gf.city))gf.city='';
+  $('gcity').replaceChildren(new Option('Any location',''),...towns.map(x=>new Option(x,x)));$('gcity').value=gf.city;$('gcity').className=gf.city?'on':'';
+  const x=$('gtypes').scrollLeft,un=mine.some(([,g])=>!g.type);if(gf.type==='none'&&!un)gf.type='';
+  $('gtypes').replaceChildren(...[['','All'],...Object.entries(TYPES),...(un?[['none','No type']]:[])].map(([k,t])=>el('button',{className:'chip',textContent:t,'aria-pressed':gf.type===k,onclick(){gf.type=k;render()}})));$('gtypes').scrollLeft=x;
+  const G=mine.filter(([,g])=>(!gf.city||g.city===gf.city)&&(!gf.type||(gf.type==='none'?!g.type:g.type===gf.type))&&(!f||fold([g.venue,g.city,g.host,g.notes,g.title,setOf(g)?.title,TYPES[g.type]].join(' ')).includes(f)));
+  if(!G.length)o.push(f||gf.type||gf.city?empty('No gigs match','Try another word, type or location.'):empty('No gigs yet','Tap + to log one, past or coming up.'));
   for(const[t,g]of[['Upcoming',G.filter(([,g])=>g.date>=now&&g.date&&!g.items).sort((a,b)=>a[1].date.localeCompare(b[1].date))],['No date yet',G.filter(([,g])=>!g.date).sort((a,b)=>b[1].updated-a[1].updated)],['Past',G.filter(([,g])=>g.date&&(g.date<now||g.items)).sort((a,b)=>b[1].date.localeCompare(a[1].date))]])if(g.length)o.push(el('h2',{className:'grp',textContent:t}),...g.map(gigRow));
   $('grows').replaceChildren(...o)}
-$('gq').oninput=()=>render();$('gnew').onclick=()=>newGig();
+$('gq').oninput=()=>render();$('gcity').onchange=()=>{gf.city=$('gcity').value;render()};$('gnew').onclick=()=>newGig();
 const MINS=[5,7,10,15];
 const tall=e=>{e.style.height='auto';e.style.height=e.scrollHeight+'px'};
-function drawGig(t){if(building.delete(t.id))settle();const g=get(t.id);$('venue').value=g.venue;$('gdate').value=g.date;$('nodate').hidden=!g.date;$('host').value=g.host;$('hostrow').hidden=g.hosting;$('gnotes').value=g.notes;tall($('gnotes'));
-  const odd=!g.hosting&&(t.other||g.mins&&!MINS.includes(g.mins)),pick=(f,o)=>{t.other=o;edit(t.id,f);drawGig(t);if(o)$('other').focus()},chip=(x,on,f)=>el('button',{className:'chip',textContent:x,'aria-pressed':!!on,onclick:f});
-  $('mins').replaceChildren(...MINS.map(m=>chip(m,!g.hosting&&!odd&&g.mins===m,()=>pick(x=>{x.mins=x.mins===m&&!x.hosting?0:m;x.hosting=false}))),chip('Other',odd,()=>pick(x=>{x.hosting=false;x.mins=0},1)),chip('Hosting',g.hosting,()=>pick(x=>{x.hosting=!x.hosting;if(x.hosting)x.mins=0})));
-  $('other').hidden=!odd;if(document.activeElement!==$('other'))$('other').value=g.mins||'';
-  $('glang').replaceChildren(...seg(SELF,g.lang,k=>{if(k===g.lang)return;if(g.items)return toast('This gig already has its set saved in '+LANG[g.lang]+'.');const old=g;edit(t.id,x=>{x.lang=k;x.set=''});render();if(setOf(old))toast('Set removed, as it’s in the other language',()=>{queue(t.id,old);render()})}));
-  gigSet(t);drawShow(t)}
+function drawGig(t){if(building.delete(t.id))settle();const g=get(t.id),E=!!t.edit;$('gform').hidden=$('gdel').hidden=!E;$('gview').hidden=$('show').hidden=E;
+  if(E)gigForm(t,g);else gigPage(t,g);gigSet(t);if(!E)drawShow(t)}
+function gigPage(t,g){const h=g.type!=='host'&&g.host.trim(),on=showing(g),notes=()=>{
+    if(!on)return el('p',{className:'said'+(g.notes.trim()?'':' none'),dir:'auto',textContent:g.notes.trim()||'No notes have been added yet'});
+    const e=el('textarea',{id:'vnotes',rows:1,value:g.notes,placeholder:'No notes have been added yet','aria-label':'Notes',dir:'auto'});e.oninput=()=>{tall(e);edit(t.id,x=>x.notes=e.value)};return e};
+  $('gview').replaceChildren(el('h1',{dir:'auto',textContent:gigName(g)}),el('div',{className:'row'},el('b',{textContent:g.date?day(g.date):'No date yet'}),el('button',{className:'go',textContent:'Edit',onclick(){go('gig',{id:t.id,edit:true})}})),
+    el('p',{className:'facts'},...(g.type?[typeTag(g),' ']:[]),facts(g),...(h?[el('br'),'Host: '+h]:[])),
+    ...(on?[el('div',{className:'fld'},el('p',{className:'lab',textContent:`How did the set go? ${g.rating?g.rating+'/10':'Not rated yet'}`}),el('div',{className:'rate',role:'group','aria-label':'Rating out of 10'},...Array.from({length:10},(_,i)=>el('button',{textContent:i+1,'aria-pressed':g.rating===i+1,onclick(){perform(t,x=>x.rating=x.rating===i+1?0:i+1)}}))))]:[]),
+    el('div',{className:'fld'},el('p',{className:'lab',textContent:'Notes'}),notes()));
+  if($('vnotes'))tall($('vnotes'))}
+function gigForm(t,g){$('venue').value=g.venue;$('gdate').value=g.date;$('nodate').hidden=!g.date;$('host').value=g.host;$('hostrow').hidden=g.type==='host';$('gnotes').value=g.notes;tall($('gnotes'));
+  const known=Object.values(CITIES).flat(),extra=[...new Set(all('gig2').map(([,x])=>x.city).concat(g.city))].filter(x=>!known.includes(x)).sort(),grp=(n,L)=>{const o=el('optgroup',{label:n});o.append(...L.map(x=>new Option(x,x)));return o};
+  $('city').replaceChildren(...Object.entries(CITIES).map(([n,L])=>grp(n,L)),...(extra.length?[grp('Your other cities',extra)]:[]),new Option('Other…','~other'));$('city').value=t.town?'~other':g.city;$('othercity').hidden=!t.town;
+  const odd=!!(t.other||g.mins&&!MINS.includes(g.mins)),chip=(x,on,f)=>el('button',{className:'chip',textContent:x,'aria-pressed':!!on,onclick:f}),pick=(f,o)=>{t.other=o;edit(t.id,f);drawGig(t);if(o)$('other').focus()};
+  $('types').replaceChildren(...Object.entries(TYPES).map(([k,x])=>chip(x,g.type===k,()=>{edit(t.id,y=>y.type=y.type===k?'':k);drawGig(t)})));
+  $('mins').replaceChildren(...MINS.map(m=>chip(m,!odd&&g.mins===m,()=>pick(x=>x.mins=x.mins===m&&!odd?0:m))),chip('Other',odd,()=>pick(x=>x.mins=0,!odd)));
+  $('other').hidden=!odd;if(document.activeElement!==$('other'))$('other').value=g.mins||''}
+$('gdone').onclick=()=>leave();
+$('city').onchange=()=>{const t=stack.at(-1),v=$('city').value;t.town=v==='~other';if(t.town){$('othercity').value='';$('othercity').hidden=false;$('othercity').focus()}else{edit(t.id,g=>g.city=v);drawGig(t)}};
+$('othercity').oninput=()=>{const v=$('othercity').value.trim(),same=v&&[...Object.values(CITIES).flat(),...all('gig2').map(([id,g])=>id===stack.at(-1).id?'':g.city)].find(x=>x&&fold(x)===fold(v));edit(stack.at(-1).id,g=>g.city=same||v||'London')};
 function gigSet(t){const g=get(t.id),s=setOf(g),o=[];
+  if(!t.edit&&!g.items){o.push(el('p',{className:'tell'},'Set: ',s?el('b',{dir:'auto',textContent:nameOf(s)}):'none chosen yet'));
+    if(s)o.push(el('div',{className:'two'},el('button',{className:'alt',textContent:'Open set',onclick(){go('set',{id:g.set})}}),el('button',{className:'alt',textContent:'Stage view',onclick(){go('stage',{id:t.id})}})),el('p',{className:'lab',style:'margin-top:10px',textContent:g.date===today()?'Rate the set or mark a joke after you perform, and this version is saved to the gig.':'Follows the set until the gig, then keeps the version you performed.'}));
+    return $('gset').replaceChildren(...o)}
   if(g.items)o.push(el('p',{className:'tell'},el('b',{dir:'auto',textContent:g.title.trim()||'Untitled set'}),', saved as you performed it. Changing the set or its jokes won’t change this.'),
-    el('div',{className:'two'},el('button',{className:'alt',textContent:'Stage view',onclick(){go('stage',{id:t.id})}}),...(s?[el('button',{className:'alt',textContent:'Open the set now',onclick(){go('set',{id:g.set})}})]:[]),el('button',{className:'alt',textContent:'Choose another set',onclick(){edit(t.id,x=>{x.items=null;x.set='';x.title=''});render();toast('Saved set and marks removed',()=>{queue(t.id,g);render()})}})));
+    el('div',{className:'two'},el('button',{className:'alt',textContent:'Stage view',onclick(){go('stage',{id:t.id})}}),...(s?[el('button',{className:'alt',textContent:'Open the set now',onclick(){go('set',{id:g.set})}})]:[]),...(!t.edit?[]:[el('button',{className:'alt',textContent:'Choose another set',onclick(){edit(t.id,x=>{x.items=null;x.set='';x.title=''});render();toast('Saved set and marks removed',()=>{queue(t.id,g);render()})}})])));
   else{const pick=el('select',{id:'gpick','aria-label':'Set'},new Option('No set yet',''),...setsIn(g.lang).sort((a,b)=>b[1].updated-a[1].updated).map(([id,x])=>new Option(nameOf(x),id)),new Option('New set…','~new'));pick.value=s?g.set:'';
     pick.onchange=()=>{const v=pick.value;if(v==='~new'){pick.value='';ui.lang=g.lang;saveUi();const id=uid();drafts.set(id,{kind:'set4',title:g.venue.trim(),lang:g.lang,items:[],created:Date.now(),updated:Date.now()});building.add(t.id);edit(t.id,x=>x.set=id);if(g.venue.trim())edit(id,()=>{});return go('set',{id})}
       edit(t.id,x=>x.set=v);settle();render()};
     o.push(el('p',{className:'lab',textContent:'Set'}),pick);
-    if(s)o.push(el('div',{className:'two'},el('button',{className:'alt',textContent:'Open set',onclick(){go('set',{id:g.set})}}),el('button',{className:'alt',textContent:'Stage view',onclick(){go('stage',{id:t.id})}})),
-      el('p',{className:'lab',style:'margin-top:10px',textContent:g.date===today()?'Mark the first joke after you perform, and this version is saved to the gig.':'Follows the set until the gig, then keeps the version you performed.'}))}
+    if(s)o.push(el('div',{className:'two'},el('button',{className:'alt',textContent:'Open set',onclick(){go('set',{id:g.set})}})))}
   $('gset').replaceChildren(...o)}
-function onStage(t,id,f){const g=get(t.id);let first=false;edit(t.id,x=>{if(!x.items){const s=setOf(x);Object.assign(x,locked(x,s));first=true}const i=x.items.find(y=>y.id===id);if(i)f(i)});
-  if(first){render();toast('Set saved as you performed it',()=>{queue(t.id,g);render()})}else drawShow(t)}
-function drawShow(t){const g=get(t.id),p=part(g),base=DIR[p.lang],open=g.items||g.date&&g.date<=today(),o=[];if(!p.items.length)return $('show').replaceChildren();
+function perform(t,f){const g=get(t.id),s=setOf(g),first=!g.items&&s&&s.items.length,y=scroller().scrollTop;edit(t.id,x=>{if(!x.items&&first)Object.assign(x,locked(x,s));f(x)});
+  render();scroller().scrollTop=y;if(first)toast('Set saved as you performed it',()=>{queue(t.id,g);render()})}
+const onStage=(t,id,f)=>perform(t,x=>{const i=x.items?.find(y=>y.id===id);if(i)f(i)});
+function drawShow(t){const g=get(t.id),p=part(g),base=DIR[p.lang],open=showing(g),o=[];if(!p.items.length)return $('show').replaceChildren();
   const ids=p.items.filter(has).map(i=>i.id),b=el('button',{className:'plain'});unfold(b,ids,()=>drawShow(t));o.push(el('div',{className:'row'},el('p',{className:'lab',textContent:open?'How did each one land?':'What’s in it'}),b));
-  let n=0;p.items.forEach((i,k)=>{const cont=i.from&&p.items[k-1]?.from===i.from,more_=i.from&&p.items[k+1]?.from===i.from,many=cont||more_;if(!cont)n++;const name=p.head(i),about=p.about(i),A=about?[el('div',{className:'about',dir:way(about,base)||base,textContent:about})]:[];
+  let n=0;p.items.forEach((i,k)=>{const cont=i.from&&p.items[k-1]?.from===i.from,more_=i.from&&p.items[k+1]?.from===i.from;if(!cont)n++;const name=p.head(i),many=cont||more_||!!name,about=p.about(i),A=about?[el('div',{className:'about',dir:way(about,base)||base,textContent:about})]:[];
     if(many&&!cont)o.push(el('div',{className:'it gh'},el('div',{className:'main'},el('b',{style:'display:block',dir:way(name,base)||base,textContent:`${n}. ${name||'Untitled'}`}),...A)));
     const own=i.title.trim(),op=opened.has(i.id)&&has(i),l=label(i)||'Empty',top=many?own||(op?'':l):`${n}. ${name||own||(op?'':l)}`,x=op||!own&&(many||!name)?'':words(i).slice(0,200),d=way(top||l,base)||base,m=masterOf(i);
     const kids=[el('button',{className:'card'+(d==='rtl'?' r':'')+(own?' t':''),'aria-expanded':op,onclick(){op?opened.delete(i.id):opened.add(i.id);drawShow(t)}},...(top?[el('b',{dir:d,textContent:top})]:[]),...(many?[]:A),...(!many&&name&&own?[el('div',{dir:way(own,base)||base,textContent:own})]:[]),...(op?spread(i,base):x?[el('span',{dir:way(x,d)||d,textContent:x})]:[]))];
@@ -814,7 +850,7 @@ function drawShow(t){const g=get(t.id),p=part(g),base=DIR[p.lang],open=g.items||
 const field=(id,k)=>$(id).oninput=()=>{const e=$(id);if(e.tagName==='TEXTAREA')tall(e);edit(stack.at(-1).id,g=>g[k]=e.value)};
 field('venue','venue');field('host','host');field('gnotes','notes');
 $('other').oninput=()=>edit(stack.at(-1).id,g=>g.mins=Math.min(600,Math.max(0,Math.round(+$('other').value||0))));
-const setDate=v=>{const t=stack.at(-1);edit(t.id,g=>{g.date=v;if(g.items&&(!v||v>=today())&&setOf(g)&&!g.items.some(i=>i.mark||i.note)){g.items=null;g.title=''}});settle();drawGig(t)};
+const setDate=v=>{const t=stack.at(-1);edit(t.id,g=>{g.date=v;if(g.items&&(!v||v>=today())&&setOf(g)&&!g.rating&&!g.items.some(i=>i.mark||i.note)){g.items=null;g.title=''}});settle();drawGig(t)};
 $('gdate').onchange=()=>setDate($('gdate').value);$('nodate').onclick=()=>setDate('');
 $('gdel').onclick=()=>{const t=stack.at(-1),g=get(t.id);if(entries.has(t.id)){queue(t.id,null);toast('Gig deleted',()=>{queue(t.id,g);render()})}else drafts.delete(t.id);leave()};
 
@@ -835,7 +871,7 @@ $('addsel').onclick=()=>{const t=stack.at(-1);if(!t.sel.length)return;
 /* ---------- stage view ---------- */
 let lock;
 async function awake(){try{lock=await navigator.wakeLock?.request('screen')}catch{}}
-const part=d=>d.kind!=='gig1'?{items:d.items,lang:d.lang,head:i=>headOf(d,i),about:i=>aboutOf(d,i)}:d.items?{items:d.items,lang:d.lang,head:i=>i.joke,about:i=>i.desc}:setOf(d)?part(setOf(d)):{items:[],lang:d.lang};
+const part=d=>d.kind!=='gig2'?{items:d.items,lang:d.lang,head:i=>headOf(d,i),about:i=>aboutOf(d,i)}:d.items?{items:d.items,lang:d.lang,head:i=>i.joke,about:i=>i.desc}:setOf(d)?part(setOf(d)):{items:[],lang:d.lang};
 function drawStage(t){const s=part(get(t.id)),b=DIR[s.lang];saveUi();$('lines').style.setProperty('--fs',ui.fs);$('lines').className='wrap'+(ui.short?' short':'');$('mode').textContent=ui.short?'Full text':'Titles only';
   let g=0;const told=new Set();$('lines').replaceChildren(...s.items.map((i,n)=>{const cont=i.from&&s.items[n-1]?.from===i.from;if(!cont)g++;const head=cont?'':s.head(i),own=i.title.trim()||(ui.short||!head&&!cont?label(i):''),name=head||(cont?'':ui.short||i.title.trim()?own:''),d=way(name,b)||b,line=ui.short?(head||cont)&&own:(head||cont)&&i.title.trim();
     return el('section',{},...(name||!cont?[el('h2',{dir:d,textContent:`${g}. ${name}`})]:[]),...(!cont&&!ui.short&&s.about(i)&&!told.has(i.from)&&told.add(i.from)?[el('p',{dir:way(s.about(i),b)||b,textContent:s.about(i)})]:[]),...(line?[el('p',{dir:way(line,b)||b,textContent:line})]:[]),...(ui.short?[]:spread(i,b)))}));awake()}
