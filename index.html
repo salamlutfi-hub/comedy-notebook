@@ -106,7 +106,7 @@ textarea{font:inherit;color:inherit;width:100%;border:0;border-radius:12px;backg
 .ex{flex:none;width:44px;padding:0;color:var(--soft);display:grid;place-items:center;align-self:start;margin-top:6px}.ex[aria-expanded=true] svg{transform:rotate(180deg)}
 .it.drag{box-shadow:0 6px 20px #0003;outline:2px solid var(--acc)}
 #subs .it{background:var(--joke-l);border:1px solid #cfe6d0}#items .solo .h{visibility:hidden;width:20px!important;padding:0!important}#items .gh{border-radius:16px 16px 0 0;margin:0;min-height:54px}.gh .main{align-self:center;padding:8px 14px 8px 4px}.gh b{font-size:19px;line-height:1.4;overflow-wrap:anywhere}.about{color:var(--soft);font-size:16px;overflow-wrap:anywhere}
-#items .child{background:var(--set-l);border-radius:0;margin:0;border-top:1px solid #fff}#items .child .h{width:58px;padding-inline-start:18px}#items .child.last{border-radius:0 0 16px 16px;margin-bottom:10px}#items .child .card>b{font-size:17px;font-weight:400}#items .child .card.t>b{font-weight:700}
+.it.gh.shut{border-radius:16px!important;margin-bottom:10px!important}#items .child{background:var(--set-l);border-radius:0;margin:0;border-top:1px solid #fff}#items .child .h{width:58px;padding-inline-start:18px}#items .child.last{border-radius:0 0 16px 16px;margin-bottom:10px}#items .child .card>b{font-size:17px;font-weight:400}#items .child .card.t>b{font-weight:700}
 .units .child{display:none!important}#items.units .gh{border-radius:16px;margin-bottom:10px}
 .it .seg{margin:0 0 10px 4px;background:#ffffff80}.it .seg .st::before,#info .seg .st::before{display:none}
 .card .rich{color:var(--soft);font-size:16px;line-height:1.5;margin-top:3px}.card .rich h2{font-size:17px;margin:2px 0}
@@ -120,9 +120,22 @@ textarea{font:inherit;color:inherit;width:100%;border:0;border-radius:12px;backg
 #cmode{background:#ffffff80}
 #start .wrap{max-width:720px}#pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:2px 0 10px}#wxbox{display:grid}#today{position:relative;background:var(--en);border-radius:22px;padding:14px 14px 12px;margin-bottom:6px}#today .hd2{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}#today .hd2 .op{flex:1;text-align:start;padding:0;color:var(--en-i)}#today .op strong{display:block;font-size:21px;line-height:1.25}#today .op span{font-size:16px}#today .go{flex:none;width:44px;padding:0;border-radius:50%;background:#fff;display:grid;place-items:center}#today .go svg{width:22px;height:22px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}#today .ev.plan{--k:#fff}#today .free{color:var(--en-i)}
 .sec{color:#fff;font-size:19px;margin:14px 4px 8px;line-height:1.3}
-.wx{display:block;width:100%;text-align:start;background:#eaf2fa;border-radius:22px;padding:14px;font-size:16px}#wxmore:not(:empty){background:var(--bg);border-radius:22px;padding:12px 12px 6px;margin-bottom:10px}#wxmore .wx{margin-bottom:8px;border-radius:16px}
-.wx p{margin:0;color:var(--soft)}.wx small{color:var(--soft);font-size:14px}.wt{display:block}#wxmore .wt{display:flex;gap:14px;align-items:center}.wt strong{font-size:46px;line-height:1.1;font-weight:400;color:var(--en-i)}.wt span{display:block;line-height:1.35}.wf{display:block;margin-top:6px;line-height:1.45;color:var(--soft)}.wf span{display:block}#wxmore .wf{display:flex;flex-wrap:wrap;gap:4px 16px}.wf b{color:var(--ink)}
-.hrs{gap:4px;padding:2px 0 8px}.hrs div{background:var(--ground);border-radius:12px;padding:8px 10px;text-align:center;font-size:15px;line-height:1.35}.hrs span,.hrs b{display:block}.hrs b{font-size:18px}.days p{display:grid;grid-template-columns:1.1fr 1.2fr auto;gap:8px;margin:0;padding:6px 4px;border-bottom:1px solid var(--line);font-size:16px}.src{font-size:14px;color:var(--soft);margin:6px 4px}.src a{color:var(--acc)}
+.wx{--cl:#93a9bf;--cl2:#b9c8d6;--cl3:#6e8298;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:space-between;align-items:center;row-gap:4px;width:100%;text-align:start;background:#e4ebf3;border-radius:22px;padding:14px;font-size:16px}div.wx{align-content:start;display:block}
+.wx.k-clear,.wx.k-part{background:#fdeadb}.wx.k-light,.wx.k-rain{background:#d8e3ee}.wx.k-heavy{background:#ccd8e4}.wx.k-storm{background:#d3d6e4}.wx.k-snow{background:#eef6fc}.wx.k-fog{background:#e8eaec}
+.wx.night{background:#1c3353;color:#fff;--soft:#c9d5e4;--ink:#fff;--cl:#a9bbd0;--cl2:#6f86a3;--cl3:#8398b1}
+.wx p{margin:0;color:var(--soft)}.wx small{color:var(--soft);font-size:14px;display:block}.wx>strong{font-size:46px;line-height:1.1;font-weight:400;color:var(--en-i)}.wx.night>strong{color:#fff}.wx>.art{justify-self:end;width:100%;max-width:76px}
+.wt,.wf{grid-column:1/-1;line-height:1.4}.wt span,.wf span{display:block}.wf{color:var(--soft)}.wf b{color:var(--ink)}
+#wxmore:not(:empty){background:var(--bg);border-radius:22px;padding:12px 12px 6px;margin-bottom:10px}#wxmore .wx{grid-template-columns:auto 1fr auto;column-gap:14px;margin-bottom:8px;border-radius:16px}#wxmore .wx>.art{order:2;width:64px}#wxmore .wt{grid-column:auto}#wxmore .wf{order:3;display:flex;flex-wrap:wrap;gap:4px 16px}
+.art{display:block}.art svg{display:block;width:100%;height:auto;overflow:visible}.art path,.art circle{stroke-linecap:round;stroke-linejoin:round}.sun{fill:#f0a35c}.ray{stroke:#f0a35c;stroke-width:3;fill:none}.moon{fill:#f4e3c3}.star{fill:#fff}.c1{fill:var(--cl,#93a9bf)}.c2{fill:var(--cl2,#b9c8d6)}.c3{fill:var(--cl3,#6e8298)}.drop{stroke:#3f86c4;stroke-width:3;fill:none}.night .drop{stroke:#7db8ea}.flake{fill:#7fb2dd}.night .flake{fill:#fff}.bolt{fill:#f0a35c}.mist{stroke:var(--cl,#93a9bf);stroke-width:3.500;fill:none}
+.say .moon,.dayz .moon{fill:#7d8fb3}.say .star{fill:#7d8fb3}
+.wx .fall{animation:fall 1.500s linear infinite}.wx .fast{animation-duration:.9s}.wx .drift{animation:drift 4s ease-in-out infinite}.wx .glow{animation:glow 4s ease-in-out infinite}.wx .star{animation:glow 4s ease-in-out infinite}.wx .mist{animation:mist 6s ease-in-out infinite}
+@keyframes fall{from{transform:translate(1px,-5px);opacity:0}30%,75%{opacity:1}to{transform:translate(-2px,6px);opacity:0}}@keyframes drift{from{transform:translate(-2px,-5px);opacity:0}30%,75%{opacity:1}50%{transform:translate(2px,0)}to{transform:translate(-1px,6px);opacity:0}}@keyframes glow{50%{opacity:.35}}@keyframes mist{50%{transform:translateX(4px)}}
+.dayz{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px}.dayz button{padding:6px 0;border-radius:14px;font-size:15px;line-height:1.3;color:var(--soft);display:grid;justify-items:center;gap:2px}.dayz button b{color:var(--ink)}.dayz button[aria-pressed=true]{background:var(--en);color:var(--en-i)}.dayz button[aria-pressed=true]>span:first-child{font-weight:700}.dayz .art{width:34px}
+.say{display:flex;align-items:center;gap:10px;margin:12px 4px 4px;line-height:1.35;min-height:46px}.say .art{flex:none;width:40px}.say b,.say span span{display:block}.say b{font-size:19px}.say span span{color:var(--soft);font-size:16px}
+.plot{touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:crosshair;border-radius:8px}.plot svg{display:block;width:100%;height:auto}.plot text{font-size:13px;fill:var(--soft)}.plot .em{font-size:14px;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.plot .grid{stroke:#e8e7e3;stroke-width:1}.temp{fill:none;stroke:#c8622a;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.area{fill:#c8622a14}.dot{fill:#c8622a;stroke:#fff;stroke-width:2}.rain{fill:#2f7fc0}.now{stroke:#8b9096;stroke-width:1;stroke-dasharray:3 3}.cur path{stroke:var(--ink);stroke-width:1}.cur circle{fill:#c8622a;stroke:#fff;stroke-width:2}.cur[hidden]{display:none}
+.src{font-size:14px;color:var(--soft);margin:6px 4px}.src a{color:var(--acc)}
+.tile strong,#today .op strong{display:flex!important;align-items:center;gap:7px}.tile strong svg,#today .op svg{flex:none;width:24px;height:24px;stroke:currentColor;stroke-width:1.900;stroke-linecap:round;stroke-linejoin:round;fill:none}.tile strong .nm,#today .op .nm{font-size:21px;line-height:1.2;margin:0}
+.ghb{display:block;width:100%;text-align:start;padding:0;min-height:44px;border-radius:8px}.ghb b,.ghb small{display:block}.ghb small{font-size:14px;color:var(--soft);line-height:1.35}.ghb[dir=rtl] small{text-align:right}.pm{color:var(--acc)}.pm[aria-expanded=true] svg{transform:none!important}.pm svg{width:24px!important;height:24px!important;stroke-width:2.300!important}
 .ev{display:flex;gap:12px;width:100%;text-align:start;background:var(--k);border-radius:14px;padding:10px 14px;margin-bottom:6px;align-items:baseline}.ev time{flex:none;width:52px;font-size:15px;color:var(--soft)}.ev b{display:block;line-height:1.35;overflow-wrap:anywhere}.ev span{display:block;font-size:15px;color:var(--soft);line-height:1.35}.ev.plan{--k:#dcebfa}.ev.gig{--k:var(--gig)}.ev.todo{--k:#fbe5d2}
 .free{color:var(--soft);margin:4px 4px 8px}.nx{margin:0 4px 6px;font-weight:700}.late{color:var(--c1);font-weight:700;padding:0 4px}.grp.now{color:var(--acc);font-weight:700}
 .doors{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{position:relative;display:flex}.tile>button:first-child{flex:1;text-align:start;background:var(--b);color:var(--i);border-radius:20px;padding:14px;min-height:96px;display:flex;flex-direction:column;justify-content:flex-start}.tile strong{font-size:21px;line-height:1.2}.tile span{font-size:15px;line-height:1.3;margin-top:4px}.tile .go{position:absolute;right:10px;bottom:10px;width:44px;padding:0;border-radius:50%;background:#fff;color:var(--i);display:grid;place-items:center}.tile .go svg{width:22px;height:22px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
@@ -614,7 +627,7 @@ function render(){const t=stack.at(-1);
   document.body.dataset.s=t.v;const l=['start','langs','cal','rec','lists','tasks','notes','note'].includes(t.v)?'':t.v==='joke'||t.v==='sub'?t.ver:t.id?get(t.id).lang:ui.lang;document.body.dataset.l=l;document.querySelectorAll('.ln').forEach(e=>e.textContent=SELF[l]||'');
   document.querySelector('meta[name=theme-color]').content=l==='ar'?'#fbe9d9':l?'#dcebfa':'#2d5b87';
   if(t.id)status(!entries.has(t.id)?'':entries.get(t.id).dirty?'Saved on this device':'Saved to Drive')}
-function go(v,p={}){$('toast').hidden=true;stack.at(-1).y=scroller()?.scrollTop;stack.push({v,...p});history.pushState({d:stack.length-1},'');render();scroller().scrollTop=0}
+function go(v,p={}){if((v==='set'||v==='gig')&&!p.edit)startFolded(p.id);$('toast').hidden=true;stack.at(-1).y=scroller()?.scrollTop;stack.push({v,...p});history.pushState({d:stack.length-1},'');render();scroller().scrollTop=0}
 const scroller=()=>$(VIEWS[stack.at(-1).v]).querySelector('.scroller');
 const leave=()=>history.back();
 addEventListener('popstate',e=>{const d=e.state?.d||0;if(d>=stack.length-1)return;
@@ -685,7 +698,10 @@ function drawJoke(t){const j=get(t.id),b=DIR[t.ver];verBar($('jver'),t);$('jtitl
 const grow=()=>{const e=$('desc');e.style.height='auto';e.style.height=e.scrollHeight+'px'};
 const opened=new Set();   // which cards are unfolded, until the app is closed
 const more=(id,again)=>{const b=el('button',{className:'ex','aria-expanded':opened.has(id),'aria-label':opened.has(id)?'Collapse':'Expand',onclick(){opened.has(id)?opened.delete(id):opened.add(id);again()}});b.innerHTML=svg('M6 9l6 6 6-6');return b};
-function unfold(b,ids,again){b.hidden=!ids.length;const all=ids.every(i=>opened.has(i));b.textContent=all?'Collapse all':'Expand all';b.onclick=()=>{for(const i of ids)all?opened.delete(i):opened.add(i);again()}}
+const isOpen=(k,def=false)=>opened.has(k)!==def,turn=(k,def,on)=>{on!==def?opened.add(k):opened.delete(k)};   // def: whether it starts open
+function unfold(b,ids,again){const K=ids.map(i=>[].concat(i)).map(([k,def=false])=>[k,def]);b.hidden=!K.length;const all=K.every(([k,d])=>isOpen(k,d));b.textContent=all?'Collapse all':'Expand all';b.onclick=()=>{for(const[k,d]of K)turn(k,d,!all);again()}}
+const pm=(k,def,again,name)=>{const on=isOpen(k,def),b=el('button',{className:'ex pm','aria-expanded':on,'aria-label':`${on?'Collapse':'Expand'} ${name}`,onclick(){turn(k,def,!on);again()}});b.innerHTML=svg(on?'M5 12h14':'M12 5v14M5 12h14');return b};
+const groupKey=(id,i)=>`g:${id}:${i.from||i.id}`,startFolded=id=>{for(const k of[...opened])if(k.includes(`g:${id}:`))opened.delete(k);for(const i of get(id)?.items||[])opened.delete(i.id)};
 const spread=(v,base)=>pieces(v).map(h=>{const e=el('div',{className:'rich'});show(e,h,base);return e});
 function drawSubs(t){const j=get(t.id),base=DIR[t.ver],again=()=>drawSubs(t);unfold($('jall'),j.subs.filter(full).map(s=>s.id),again);
   $('subs').replaceChildren(...(j.subs.some(full)?j.subs:[]).map((s,n)=>{const v=best(s,t.ver),l=label(v),w=v.title.trim()?words(v).slice(0,200):'',d=way(l,base)||base,op=opened.has(s.id)&&full(s),extra=[j.lang==='both'&&full(s)&&!has(s.v[t.ver])?`Not in ${LANG[t.ver]} yet`:'',full(s)&&!plain(v.punch)?'No punchline yet':'',lately(t.id,s.id)].filter(Boolean).map(x=>' · '+x);
@@ -822,20 +838,21 @@ try{document.execCommand('defaultParagraphSeparator',false,'div')}catch{}
 function drawSet(t){const s=get(t.id),b=DIR[s.lang];$('stitle').value=s.title;$('stitle').dir=way(s.title,b)||'ltr';$('onstage').disabled=$('scopy').disabled=!s.items.length;drawItems(t);const P=shows(t.id),R=P.map(([,g])=>g.rating).filter(Boolean);
   $('perf').replaceChildren(...(P.length?[el('p',{className:'lab',textContent:'Performed at'+(R.length?`, average ${+(R.reduce((n,r)=>n+r,0)/R.length).toFixed(1)}/10`:'')}),...P.map(([gid,g])=>el('button',{className:'hist',onclick(){go('gig',{id:gid})}},[gigName(g),g.date&&day(g.date),g.rating?g.rating+'/10':'',g.items?tally(g.items):'Coming up'].filter(Boolean).join(' · ')))]:[]),el('button',{className:'alt wide',textContent:'+ Gig with this set',onclick(){newGig({set:t.id,lang:get(t.id).lang})}}))}
 const aboutOf=(s,i)=>{const m=i.from&&get(i.from);return m?descIn(m,s.lang):''};
-function drawItems(t){const s=get(t.id),base=DIR[s.lang],again=()=>drawItems(t),box=$('items');unfold($('sall'),s.items.filter(has).map(i=>i.id),again);
+function drawItems(t){const s=get(t.id),base=DIR[s.lang],again=()=>drawItems(t),box=$('items');if(!s.items.length)$('sall').hidden=true;
   if(!s.items.length)return box.replaceChildren(empty('Nothing in this set yet','Add jokes from your master list, or write something new.'));
   const groups=[];for(const i of s.items){const g=groups.at(-1);g&&i.from&&g[0].from===i.from?g.push(i):groups.push([i])}
   const units={},reorder=ids=>{if(ids.join()!==get(t.id).items.map(i=>i.id).join())edit(t.id,y=>y.items=ids.map(q=>y.items.find(z=>z.id===q)).filter(Boolean));drawItems(t)};
-  const byUnit=()=>reorder([...box.children].filter(e=>!e.classList.contains('child')).flatMap(e=>units[e.dataset.id])),byRow=()=>reorder([...box.children].filter(e=>!e.classList.contains('gh')).map(e=>e.dataset.id));
+  const byUnit=()=>reorder([...box.children].filter(e=>!e.classList.contains('child')).flatMap(e=>units[e.dataset.id])),byRow=()=>reorder([...box.children].flatMap(e=>!e.classList.contains('gh')?[e.dataset.id]:e.classList.contains('shut')?units[e.dataset.id]:[])),keys=[];
   const about=i=>{const a=aboutOf(s,i);return a?[el('div',{className:'about',dir:way(a,base)||base,textContent:a})]:[]};
   box.replaceChildren(...groups.flatMap((g,n)=>{const name=headOf(s,g[0])||(g.length>1?'Untitled':''),many=!!name,o=[];
-    if(many){const id='g:'+g[0].id;units[id]=g.map(i=>i.id);o.push(line({n:n+1,id,what:'joke',box,cls:'gh',unit:1,done:byUnit},el('b',{style:'display:block',dir:way(name,base)||base,textContent:name}),...about(g[0])))}else units[g[0].id]=[g[0].id];
-    return o.concat(g.map((i,m)=>{const own=i.title.trim(),l=label(i)||'Empty',op=opened.has(i.id)&&has(i),k=link(s,i),top=many?own||(op?'':l):name||own||(op?'':l),under=!many&&name&&own?own:'',x=op||(!own&&(many||!name))?'':words(i).slice(0,200),d=way(top||l,base)||base;
+    if(many){const id='g:'+g[0].id,k=groupKey(t.id,g[0]),on=isOpen(k);keys.push(k);units[id]=g.map(i=>i.id);o.push(line({n:n+1,id,what:'joke',box,cls:'gh'+(on?'':' shut'),unit:1,done:byUnit,tail:pm(k,false,again,name)},el('button',{className:'ghb',dir:way(name,base)||base,onclick(){turn(k,false,!on);again()}},el('b',{textContent:name}),el('small',{dir:'ltr',textContent:count(g.length,'sub-joke')})),...(on?about(g[0]):[])));if(!on)return o}else units[g[0].id]=[g[0].id];keys.push(...g.filter(has).map(i=>i.id));
+    return o.concat(g.map((i,m)=>{const own=i.title.trim(),l=label(i)||'Empty',op=opened.has(i.id)&&has(i),k=link(s,i),top=own||(op?'':l),x=op||!many||!own?'':words(i).slice(0,200),d=way(top||l,base)||base;
       const say=[!k.master?'Only in this set':k.newer?'Newer version in Jokes':k.edited?'Changed for this set':''].filter(Boolean).map(z=>' · '+z);
-      return line({n:many?'':n+1,id:i.id,what:'sub-joke',box,cls:many?'child'+(m===g.length-1?' last':'')+(g.length<2?' solo':''):'',tail:has(i)?more(i.id,again):'',done:byRow},
-        el('button',{className:'card'+(d==='rtl'?' r':'')+(own?' t':''),onclick(){go('item',{id:t.id,item:i.id})}},...(top?[el('b',{dir:d,textContent:top})]:[]),...(many?[]:about(i)),...(under?[el('div',{dir:way(under,base)||base,textContent:under})]:[]),...(op?spread(i,base):x?[el('span',{dir:way(x,d)||d,textContent:x})]:[]),
+      return line({n:many?'':n+1,id:i.id,what:'sub-joke',box,cls:many?'child'+(m===g.length-1?' last':'')+(g.length<2?' solo':''):'',tail:has(i)?(many?more(i.id,again):pm(i.id,false,again,l)):'',done:byRow},
+        el('button',{className:'card'+(d==='rtl'?' r':'')+(own?' t':''),onclick(){go('item',{id:t.id,item:i.id})}},...(top?[el('b',{dir:d,textContent:top})]:[]),...(many||!op?[]:about(i)),...(op?spread(i,base):x?[el('span',{dir:way(x,d)||d,textContent:x})]:[]),
           el('small',{},...(k.master?[el('i',{className:'st '+k.master.status,textContent:STAT[k.master.status]})]:[]),k.master?say.join(''):say.join('').slice(3))),
-        '')}))}))}
+        '')}))}));
+  unfold($('sall'),s.items.flatMap(i=>[...(keys.includes(groupKey(t.id,i))||headOf(s,i)?[groupKey(t.id,i)]:[]),...(has(i)?[i.id]:[])]),again)}
 
 /* ---------- rows you can drag into order ---------- */
 const ordered=b=>[...b.children].map(e=>e.dataset.id);
@@ -914,16 +931,19 @@ function gigSet(t){const g=get(t.id),s=setOf(g),o=[];
 function perform(t,f){const g=get(t.id),s=setOf(g),first=!g.items&&s&&s.items.length,y=scroller().scrollTop;edit(t.id,x=>{if(!x.items&&first)Object.assign(x,locked(x,s));f(x)});
   render();scroller().scrollTop=y;if(first)toast('Set saved as you performed it',()=>{queue(t.id,g);render()})}
 const onStage=(t,id,f)=>perform(t,x=>{const i=x.items?.find(y=>y.id===id);if(i)f(i)});
-function drawShow(t){const g=get(t.id),p=part(g),base=DIR[p.lang],open=showing(g),o=[];if(!p.items.length)return $('show').replaceChildren();
-  const ids=p.items.filter(has).map(i=>i.id),b=el('button',{className:'plain'});unfold(b,ids,()=>drawShow(t));o.push(el('div',{className:'row'},el('p',{className:'lab',textContent:open?'How did each one land?':'What’s in it'}),b));
-  let n=0;p.items.forEach((i,k)=>{const cont=i.from&&p.items[k-1]?.from===i.from,more_=i.from&&p.items[k+1]?.from===i.from;if(!cont)n++;const name=p.head(i),many=cont||more_||!!name,about=p.about(i),A=about?[el('div',{className:'about',dir:way(about,base)||base,textContent:about})]:[];
-    if(many&&!cont)o.push(el('div',{className:'it gh'},el('div',{className:'main'},el('b',{style:'display:block',dir:way(name,base)||base,textContent:`${n}. ${name||'Untitled'}`}),...A)));
-    const own=i.title.trim(),op=opened.has(i.id)&&has(i),l=label(i)||'Empty',top=many?own||(op?'':l):`${n}. ${name||own||(op?'':l)}`,x=op||!own&&(many||!name)?'':words(i).slice(0,200),d=way(top||l,base)||base,m=masterOf(i);
-    const kids=[el('button',{className:'card'+(d==='rtl'?' r':'')+(own?' t':''),'aria-expanded':op,onclick(){op?opened.delete(i.id):opened.add(i.id);drawShow(t)}},...(top?[el('b',{dir:d,textContent:top})]:[]),...(many?[]:A),...(!many&&name&&own?[el('div',{dir:way(own,base)||base,textContent:own})]:[]),...(op?spread(i,base):x?[el('span',{dir:way(x,d)||d,textContent:x})]:[]))];
-    if(open)kids.push(el('div',{className:'seg',role:'group','aria-label':'How did it land?'},...seg(MARK,i.mark||'',q=>onStage(t,i.id,y=>y.mark=y.mark===q?'':q),1)));
-    if(i.mark){if(m)kids.push(el('p',{className:'lab',style:'margin:0 0 4px 6px',textContent:'Status in Jokes'}),el('div',{className:'seg',role:'group','aria-label':'Status in Jokes'},...seg(STAT,m.status,q=>{setStatus(i,q);drawShow(t)},1)));
-      const e=el('input',{className:'note1',value:i.note,placeholder:'Note, e.g. pause longer','aria-label':'Note',dir:'auto'});e.oninput=()=>edit(t.id,z=>z.items.find(y=>y.id===i.id).note=e.value);kids.push(e)}
-    o.push(el('div',{className:'it '+(many?'child'+(more_?'':' last'):'')},el('div',{className:'main'},...kids)))});
+function drawShow(t){const g=get(t.id),p=part(g),base=DIR[p.lang],open=showing(g),o=[],again=()=>drawShow(t);if(!p.items.length)return $('show').replaceChildren();
+  const keyOf=i=>(open?'n':'')+groupKey(t.id,i),groups=[];for(const i of p.items){const q=groups.at(-1);q&&i.from&&q[0].from===i.from?q.push(i):groups.push([i])}   // once the night has come, jokes start open, ready to mark
+  const b=el('button',{className:'plain'}),keys=[];o.push(el('div',{className:'row'},el('p',{className:'lab',textContent:open?'How did each one land?':'What’s in it'}),b));
+  groups.forEach((q,n)=>{const name=p.head(q[0]),many=q.length>1||!!name,k=many||open?keyOf(q[0]):q[0].id,on=isOpen(k,many||open?open:false),about=p.about(q[0]),A=about?[el('div',{className:'about',dir:way(about,base)||base,textContent:about})]:[],def=many||open?open:false,flip=()=>{turn(k,def,!on);again()};
+    keys.push([k,def]);for(const i of q)if(has(i)&&i.id!==k)keys.push([i.id,false]);
+    if(many){const T=name||'Untitled';o.push(el('div',{className:'it gh'+(on?'':' shut')},el('div',{className:'main'},el('button',{className:'ghb',dir:way(T,base)||base,onclick:flip},el('b',{textContent:`${n+1}. ${T}`}),el('small',{dir:'ltr',textContent:[count(q.length,'sub-joke'),tally(q)].filter(Boolean).join(' · ')})),...(on?A:[])),pm(k,def,again,T)));if(!on)return}
+    q.forEach((i,z)=>{const own=i.title.trim(),op=many||open?isOpen(i.id)&&has(i):on&&has(i),l=label(i)||'Empty',top=many?own||(op?'':l):`${n+1}. ${own||(op?'':l)}`,x=op||!own||!on?'':words(i).slice(0,200),d=way(top||l,base)||base,m=masterOf(i);
+      const kids=[el('button',{className:'card'+(d==='rtl'?' r':'')+(own?' t':''),'aria-expanded':op,onclick(){if(!many&&!on)return flip();turn(i.id,false,!op);again()}},...(top?[el('b',{dir:d,textContent:top})]:[]),...(many||!on?[]:A),...(op?spread(i,base):x?[el('span',{dir:way(x,d)||d,textContent:x})]:[]))];
+      if(open&&on)kids.push(el('div',{className:'seg',role:'group','aria-label':'How did it land?'},...seg(MARK,i.mark||'',v=>onStage(t,i.id,y=>y.mark=y.mark===v?'':v),1)));
+      if(i.mark&&on){if(m)kids.push(el('p',{className:'lab',style:'margin:0 0 4px 6px',textContent:'Status in Jokes'}),el('div',{className:'seg',role:'group','aria-label':'Status in Jokes'},...seg(STAT,m.status,v=>{setStatus(i,v);again()},1)));
+        const e=el('input',{className:'note1',value:i.note,placeholder:'Note, e.g. pause longer','aria-label':'Note',dir:'auto'});e.oninput=()=>edit(t.id,y=>y.items.find(y=>y.id===i.id).note=e.value);kids.push(e)}
+      o.push(el('div',{className:'it '+(many?'child'+(z===q.length-1?' last':''):'')},el('div',{className:'main'},...kids),many||!has(i)&&!open?'':pm(k,def,again,l)))})});
+  unfold(b,keys,again);
   $('show').replaceChildren(...o)}
 const field=(id,k)=>$(id).oninput=()=>{const e=$(id);if(e.tagName==='TEXTAREA')tall(e);edit(stack.at(-1).id,g=>g[k]=e.value)};
 field('venue','venue');field('host','host');field('gnotes','notes');
@@ -974,13 +994,13 @@ const busyDays=()=>[...new Set([...all('plan1').map(([,p])=>p.date),...all('gig3
 /* weather: only the city's position is sent; the last answer is kept for when there's no signal */
 const AT={London:[51.507,-.128],Manchester:[53.483,-2.244],Birmingham:[52.481,-1.899],Leeds:[53.801,-1.549],Liverpool:[53.408,-2.991],Bristol:[51.455,-2.588],Brighton:[50.823,-.137],Edinburgh:[55.953,-3.188],Glasgow:[55.861,-4.250],Cardiff:[51.482,-3.179],Belfast:[54.597,-5.930],Paris:[48.857,2.352],Berlin:[52.520,13.405],Amsterdam:[52.368,4.904],Madrid:[40.417,-3.704],Barcelona:[41.387,2.170],Lisbon:[38.722,-9.139],Brussels:[50.850,4.352],Vienna:[48.208,16.373],Rome:[41.903,12.496],Milan:[45.464,9.190],Dublin:[53.350,-6.260],Stockholm:[59.329,18.069],Copenhagen:[55.676,12.568],Beirut:[33.894,35.502]};
 const SKY=c=>c===0?'Clear':c===1?'Mostly clear':c===2?'Partly cloudy':c===3?'Cloudy':c<50?'Fog':c<58?'Drizzle':c===61||c===80?'Light rain':c<68||c===81?'Rain':c===82?'Heavy rain':c<78||c===85||c===86?'Snow':c<95?'Showers':'Thunderstorm';
-let wx=store.get('cn-wx')||{};const asking=new Set();let wxOpen=false;
+let wx=store.get('cn-wx')||{};const asking=new Set();let wxOpen=false,wxSel={};
 const towns=()=>['London',...new Set(all('gig3').filter(([,g])=>g.date===today()&&g.city!=='London').map(([,g])=>g.city))];
 async function forecast(c){
   if(asking.has(c)||!navigator.onLine||wx[c]&&Date.now()-wx[c].at<1800000)return;asking.add(c);
   try{let p=AT[c]||wx[c]?.p;const ask=u=>fetch(u,{signal:AbortSignal.timeout(12000)}).then(r=>{if(!r.ok)throw 0;return r.json()});
     if(!p){const r=(await ask('https://geocoding-api.open-meteo.com/v1/search?count=1&language=en&name='+encodeURIComponent(c))).results?.[0];if(!r)throw 0;p=[r.latitude,r.longitude]}
-    const w=await ask(`https://api.open-meteo.com/v1/forecast?latitude=${p[0]}&longitude=${p[1]}&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&wind_speed_unit=mph&timezone=auto&forecast_days=5`);
+    const w=await ask(`https://api.open-meteo.com/v1/forecast?latitude=${p[0]}&longitude=${p[1]}&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m,is_day&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&wind_speed_unit=mph&timezone=auto&forecast_days=5`);
     if(!w.current||!w.daily||!w.hourly)throw 0;wx[c]={at:Date.now(),p,now:w.current,h:w.hourly,d:w.daily};
     for(const k of Object.keys(wx))if(Date.now()-wx[k].at>5*864e5)delete wx[k];store.set('cn-wx',wx)}
   catch{if(!wx[c])wx[c]={at:0,bad:true}}
@@ -988,26 +1008,70 @@ async function forecast(c){
   if(!wx[c]?.now||Date.now()-wx[c].at>1800000)setTimeout(()=>asking.delete(c),300000);else asking.delete(c);
   if(stack.at(-1).v==='start')drawToday()}
 const N=x=>Number.isFinite(+x)?Math.round(+x):'–';
+const KIND=c=>c<2?'clear':c===2?'part':c===3?'cloud':c<50?'fog':c<58||c===61||c===80?'light':c===65||c===82?'heavy':c<68||c===81?'rain':c<78||c===85||c===86?'snow':c<95?'rain':'storm';
+const isNight=(flag,time)=>flag==null?+time.slice(11,13)<7||+time.slice(11,13)>18:!flag;
+function skyArt(code,night){const k=KIND(code),cl=(c,t='')=>`<path class="${c}" ${t} d="M18 44a10 10 0 0 1 0-20 14 14 0 0 1 27-3 11.500 11.500 0 0 1 1 23z"/>`,up='transform="translate(0 -7)"',
+    sun=(x,y,r)=>`<g class="glow">${Array.from({length:8},(_,i)=>`<path class="ray" transform="rotate(${i*45} ${x} ${y})" d="M${x} ${y-r-5}v-${r*.45}"/>`).join('')}</g><circle class="sun" cx="${x}" cy="${y}" r="${r}"/>`,
+    star=(x,y,r,i)=>`<circle class="star" style="animation-delay:${-i*1.3}s" cx="${x}" cy="${y}" r="${r}"/>`,moon=(t='')=>`<path class="moon" ${t} d="M44 40A19 19 0 1 1 28 11a15 15 0 0 0 16 29z"/>`,
+    fall=(c,P,f)=>P.map(([x,y],i)=>`<g class="${c}" style="animation-delay:${-i*.37}s">${f(x,y)}</g>`).join(''),drop=(x,y)=>`<path class="drop" d="M${x} ${y}l-2.500 7"/>`,flake=(x,y)=>`<circle class="flake" cx="${x}" cy="${y}" r="2.500"/>`;
+  const inside={clear:()=>night?moon('transform="translate(3 5)"')+star(48,14,2,0)+star(56,28,1.500,1)+star(38,8,1.300,2):sun(32,32,12),
+    part:()=>(night?moon('transform="translate(26 0) scale(.72)"')+star(18,12,1.500,1):sun(43,22,9))+cl('c1','transform="translate(-2 14)scale(.92)"'),
+    cloud:()=>cl('c2','transform="translate(20 2)scale(.72)"')+cl('c1','transform="translate(-2 12)scale(.95)"'),
+    fog:()=>cl('c1','transform="translate(6 -4)scale(.82)"')+['M10 42h36','M18 49h38','M8 56h34'].map((d,i)=>`<path class="mist" style="animation-delay:${-i*1.5}s" d="${d}"/>`).join(''),
+    light:()=>cl('c1',up)+fall('fall',[[24,43],[40,43]],drop),rain:()=>cl('c1',up)+fall('fall',[[18,43],[28,46],[38,43],[48,46]],drop),
+    heavy:()=>cl('c3',up)+fall('fall fast',[[15,42],[23,46],[31,42],[39,46],[47,42],[27,53],[43,53]],drop),
+    snow:()=>cl('c1',up)+fall('drift',[[18,44],[31,47],[44,44],[25,54],[39,55]],flake),
+    storm:()=>cl('c3',up)+'<path class="bolt" d="M34 34l-9 13h7l-3 12 11-15h-7l4-10z"/>'+fall('fall',[[17,43],[48,43]],drop)}[k]();
+  const b=el('span',{className:'art'});b.innerHTML=`<svg viewBox="0 0 64 64" aria-hidden="true">${inside}</svg>`;return b}
 function weather(c,full_){const w=wx[c];forecast(c);
   if(!w?.now)return el('div',{className:'wx'},el('b',{textContent:c}),el('p',{textContent:w?.bad||!navigator.onLine?'No forecast right now':'Getting the forecast…'}));
   const T=today(),i=w.d.time.indexOf(T),old=Date.now()-w.at>5400000,hour=w.now.time.slice(0,13),from=Math.max(0,w.h.time.findIndex(x=>x.slice(0,13)>=(old?`${T}T${pad(new Date().getHours())}`:hour)));
   if(i<0)return el('div',{className:'wx'},el('b',{textContent:c}),el('p',{textContent:'No forecast right now'}));
-  const n=old?{temperature_2m:w.h.temperature_2m[from],weather_code:w.h.weather_code[from],wind_speed_10m:w.h.wind_speed_10m[from],relative_humidity_2m:null}:w.now;
-  const b=el('button',{className:'wx','aria-expanded':wxOpen,onclick(){wxOpen=!wxOpen;drawToday()}},
-    el('div',{className:'wt'},el('strong',{textContent:N(n.temperature_2m)+'°'}),el('div',{},el('b',{textContent:c}),el('span',{textContent:SKY(n.weather_code)}),el('span',{textContent:`High ${N(w.d.temperature_2m_max[i])}°, low ${N(w.d.temperature_2m_min[i])}°`}))),
-    el('div',{className:'wf'},...[['Rain',N(w.d.precipitation_probability_max[i])+'%'],['Wind',N(n.wind_speed_10m)+' mph'],['Humidity',n.relative_humidity_2m==null?'–':N(n.relative_humidity_2m)+'%']].map(([k,v])=>el('span',{},k+' ',el('b',{textContent:v})))),
-    ...(old?[el('small',{textContent:'Updated '+new Date(w.at).toLocaleString('en-GB',{weekday:'short',hour:'2-digit',minute:'2-digit'})})]:[]));
+  const n=old?{temperature_2m:w.h.temperature_2m[from],weather_code:w.h.weather_code[from],wind_speed_10m:w.h.wind_speed_10m[from],is_day:w.h.is_day?.[from],relative_humidity_2m:null,time:w.h.time[from]}:w.now,night=isNight(n.is_day,n.time);
+  const b=el('button',{className:`wx k-${KIND(n.weather_code)}${night?' night':''}`,'aria-expanded':wxOpen,onclick(){wxOpen=!wxOpen;wxSel={};drawToday()}},
+    el('strong',{textContent:N(n.temperature_2m)+'°'}),skyArt(n.weather_code,night),
+    el('div',{className:'wt'},el('b',{textContent:c}),el('span',{textContent:SKY(n.weather_code)}),el('span',{textContent:`High ${N(w.d.temperature_2m_max[i])}°, low ${N(w.d.temperature_2m_min[i])}°`})),
+    el('div',{className:'wf'},...[['Rain',N(w.d.precipitation_probability_max[i])+'%'],['Wind',N(n.wind_speed_10m)+' mph'],['Humidity',n.relative_humidity_2m==null?'–':N(n.relative_humidity_2m)+'%']].map(([k,v])=>el('span',{},k+' ',el('b',{textContent:v}))),
+      ...(old?[el('small',{textContent:'Updated '+new Date(w.at).toLocaleString('en-GB',{weekday:'short',hour:'2-digit',minute:'2-digit'})})]:[])));
   if(!full_)return b;
-  return el('div',{},...(c==='London'?[]:[b]),el('div',{className:'x hrs',tabIndex:0,role:'group','aria-label':'Hour by hour'},...w.h.time.slice(from,from+18).map((t,k)=>el('div',{},el('span',{textContent:t.slice(11,16)}),el('b',{textContent:N(w.h.temperature_2m[from+k])+'°'}),el('span',{textContent:N(w.h.precipitation_probability[from+k])+'% rain'})))),
-    el('div',{className:'days'},...w.d.time.map((t,k)=>t>T?el('p',{},el('b',{textContent:dateOf(t).toLocaleDateString('en-GB',{weekday:'long'})}),el('span',{textContent:SKY(w.d.weather_code[k])}),el('span',{textContent:`${N(w.d.temperature_2m_max[k])}° / ${N(w.d.temperature_2m_min[k])}°`})):'')),
+  const sel=wxSel[c]?.d>=T&&w.d.time.includes(wxSel[c].d)?wxSel[c]:wxSel[c]={d:T,h:null},name=t=>t===T?'Today':dateOf(t).toLocaleDateString('en-GB',{weekday:'short'});
+  return el('div',{},...(c==='London'?[]:[b]),
+    el('div',{className:'dayz',role:'group','aria-label':'Choose a day'},...w.d.time.map((t,k)=>t>=T?el('button',{'aria-pressed':t===sel.d,'aria-label':`${t===T?'Today':dateOf(t).toLocaleDateString('en-GB',{weekday:'long'})}, ${SKY(w.d.weather_code[k])}, high ${N(w.d.temperature_2m_max[k])}°, low ${N(w.d.temperature_2m_min[k])}°`,onclick(){wxSel[c]={d:t,h:null};drawToday()}},el('span',{textContent:name(t)}),skyArt(w.d.weather_code[k],false),el('span',{},el('b',{textContent:N(w.d.temperature_2m_max[k])+'°'}),` ${N(w.d.temperature_2m_min[k])}°`)):'')),
+    dayChart(w,sel,sel.d===T?n:null),
     el('p',{className:'src'},'Weather by ',el('a',{href:'https://open-meteo.com/',target:'_blank',rel:'noopener',textContent:'Open-Meteo'})))}
+/* one day: temperature as a line, chance of rain as bars below it, each on its own scale */
+function dayChart(w,sel,now){const ok=v=>typeof v==='number',s0=w.h.time.findIndex(x=>x.startsWith(sel.d)),H=w.h,P=[];
+  if(s0>=0)for(let h=0;h<=24;h++)if(ok(H.temperature_2m[s0+h]))P.push([h,H.temperature_2m[s0+h]]);
+  if(P.length<2)return el('p',{className:'free',textContent:'No hourly forecast for this day.'});
+  const W=Math.max(240,Math.min(innerWidth,720)-56),L=30,Rr=W-8,x=h=>L+(Rr-L)*h/24,V=P.map(p=>p[1]),hi=Math.max(...V),lo=Math.min(...V),mid=(hi+lo)/2,span=Math.max(hi-lo,5),top=36,bot=128,y=v=>bot-10-(v-(mid-span/2))/span*(bot-top-10),
+    day_=P.filter(p=>p[0]<24),at=v=>day_.find(p=>p[1]===v)||P.find(p=>p[1]===v),step=span>12?5:span>6?3:2,ticks=[];for(let v=Math.ceil((mid-span/2)/step)*step;v<=mid+span/2;v+=step)ticks.push(v);
+  const rt=164,rb=204,rain=h=>H.precipitation_probability[s0+h]??0,wet=Math.max(...Array.from({length:24},(_,h)=>rain(h))),wh=Array.from({length:24},(_,h)=>h).find(h=>rain(h)===wet),bw=(Rr-L)/24-2,
+    clamp=(v,m)=>Math.min(Rr-m,Math.max(L+m,v)),path=P.map(([h,v],i)=>(i?'L':'M')+x(h).toFixed(1)+' '+y(v).toFixed(1)).join(''),[hh]=at(hi),[lh]=at(lo),nh=now&&+now.time.slice(11,13)+now.time.slice(14,16)/60,flat=N(hi)===N(lo);
+  const txt=(X,Y,t,c='',a='middle')=>`<text x="${X.toFixed(1)}" y="${Y.toFixed(1)}" text-anchor="${a}" class="${c}">${t}</text>`;
+  const box=el('div',{className:'chart'}),say=el('p',{className:'say'}),plot=el('div',{className:'plot',tabIndex:0,role:'slider','aria-label':'Hour of the day','aria-valuemin':0,'aria-valuemax':23});
+  plot.innerHTML=`<svg viewBox="0 0 ${W} 226" aria-hidden="true">${ticks.map(v=>`<path class="grid" d="M${L} ${y(v).toFixed(1)}H${Rr}"/>${txt(L-6,y(v)+4,v+'°','ax','end')}`).join('')}
+    <path class="area" d="${path}L${x(P.at(-1)[0]).toFixed(1)} ${bot}L${x(P[0][0]).toFixed(1)} ${bot}Z"/>${now?`<path class="now" d="M${x(nh).toFixed(1)} 18V${rb}"/>${txt(clamp(x(nh),26),12,'Now '+N(now.temperature_2m)+'°','em')}`:''}<path class="temp" d="${path}"/>
+    ${flat?'':`<circle class="dot" cx="${x(hh)}" cy="${y(hi)}" r="4"/>${txt(clamp(x(hh),22),y(hi)-9,'High '+N(hi)+'°','em')}<circle class="dot" cx="${x(lh)}" cy="${y(lo)}" r="4"/>${txt(clamp(x(lh),22),y(lo)+18,'Low '+N(lo)+'°','em')}`}
+    ${txt(L,rt-8,wet<5?'No rain expected':'Chance of rain, up to '+N(wet)+'%','em','start')}<path class="grid" d="M${L} ${rb}H${Rr}"/>${Array.from({length:24},(_,h)=>{const q=rain(h)/100*(rb-rt),r=Math.min(3,q/2);return q<.5?'':`<path class="rain" d="M${(x(h)+1).toFixed(1)} ${rb}v${-(q-r)}q0 ${-r} ${r} ${-r}h${(bw-2*r).toFixed(1)}q${r} 0 ${r} ${r}v${q-r}z"/>`}).join('')}
+    ${[0,6,12,18,24].map(h=>txt(x(h),220,pad(h)+':00','ax',h?h===24?'end':'middle':'start')).join('')}<g class="cur" hidden><path d="M0 18V${rb}"/><circle r="5"/></g></svg>`;
+  const cur=plot.querySelector('.cur'),put=h=>{sel.h=h;const live=h==null&&now,k=h==null?now?Math.floor(nh):12:h,j=s0+k,sky=live?now.weather_code:H.weather_code[j],nt=isNight(live?now.is_day:H.is_day?.[j],H.time[j]);
+    const t=`${live?'Now':pad(k)+':00'}`,v=[N(live?now.temperature_2m:H.temperature_2m[j])+'°',SKY(sky),N(rain(k))+'% rain',N(live?now.wind_speed_10m:H.wind_speed_10m[j])+' mph wind'];
+    say.replaceChildren(skyArt(sky,nt),el('span',{},el('b',{textContent:`${t} · ${v[0]}`}),el('span',{textContent:v.slice(1).join(' · ')})));plot.setAttribute('aria-valuenow',k);plot.setAttribute('aria-valuetext',[t,...v].join(', '));
+    if(h==null||!ok(H.temperature_2m[j]))return cur.setAttribute('hidden','');cur.removeAttribute('hidden');cur.firstChild.setAttribute('transform',`translate(${x(k)} 0)`);cur.lastChild.setAttribute('cx',x(k));cur.lastChild.setAttribute('cy',y(H.temperature_2m[j]))};
+  const hit=e=>{const r=plot.getBoundingClientRect(),h=Math.min(23,Math.max(0,Math.round(((e.clientX-r.left)/r.width*W-L)/(Rr-L)*24)));if(h!==sel.h)put(h)};
+  plot.onpointerdown=e=>{hit(e);try{plot.setPointerCapture(e.pointerId)}catch{}};plot.onpointermove=e=>{if(e.pointerType==='mouse'||e.buttons)hit(e)};
+  plot.onkeydown=e=>{const d={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[e.key];if(!d)return;e.preventDefault();put(Math.min(23,Math.max(0,(sel.h??(now?Math.floor(nh):12))+d)))};
+  put(sel.h);box.append(say,plot);return box}
+let wide=innerWidth;addEventListener('resize',()=>{if(innerWidth!==wide){wide=innerWidth;if(wxOpen&&stack.at(-1).v==='start')drawToday()}});
+const titled=(t,d)=>{const b=el('strong',{});b.innerHTML=svg(d);b.append(el('span',{className:'nm',textContent:t}));return b};
+const ICON={lis:'M4 6.500l1.800 1.800L9 5M4 13l1.800 1.800L9 11.500M12.500 7H20M12.500 13.500H20M4.500 19.500h3M12.500 19.500H20',not:'M11 4.500H6A1.500 1.500 0 0 0 4.500 6v12.500A1.500 1.500 0 0 0 6 20h12a1.500 1.500 0 0 0 1.500-1.500V13M9.500 14.500l.8-3.300L18 3.500l2.500 2.500-7.700 7.700z',jok:'M12 7c-1.800-1.500-4.500-2-8-2v13c3.500 0 6.200.5 8 2 1.800-1.500 4.500-2 8-2V5c-3.500 0-6.200.5-8 2zM12 7v13',gig:'M12 3.500a3 3 0 0 0-3 3V11a3 3 0 0 0 6 0V6.500a3 3 0 0 0-3-3zM5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21M8.500 21h7'};
 function drawToday(){const T=today(),A=agenda(T),late=todos().filter(({i})=>i.due<T),next=!A.length&&busyDays().find(d=>d>T),C=towns(),add=el('button',{className:'go','aria-label':'New plan',onclick(){newRec('plan1',{date:today()})}});add.innerHTML=PLUS;
   $('wxbox').replaceChildren(weather('London'));$('wxmore').replaceChildren(...(wxOpen&&wx.London?.now?[weather('London',1)]:[]),...C.slice(1).map(c=>weather(c,wxOpen&&wx[c]?.now)));
-  $('today').replaceChildren(el('div',{className:'hd2'},el('button',{className:'op',onclick(){go('cal')}},el('strong',{textContent:'Calendar'}),el('span',{textContent:longDay(T)})),add),
+  $('today').replaceChildren(el('div',{className:'hd2'},el('button',{className:'op',onclick(){go('cal')}},titled('Calendar','M4 6.500h16v13H4zM4 10.500h16M8.500 4v4M15.500 4v4'),el('span',{textContent:longDay(T)})),add),
     ...(!ready?[]:A.length?A.map(agendaRow):[el('p',{className:'free',textContent:next?'Nothing planned today. Next up:':'Nothing planned today.'}),...(next?[el('p',{className:'nx',textContent:near(next)}),...agenda(next).slice(0,2).map(agendaRow)]:[])]),
     ...(late.length?[el('button',{className:'late',textContent:`${count(late.length,'to-do')} overdue`,onclick(){go('tasks',{id:late[0].id})}})]:[]))}
 function drawStart(){drawToday();const L=lists(),left=L.reduce((n,[,l])=>n+(l.type==='todo'||l.name==='To buy'?l.items.filter(i=>!i.done).length:0),0),G=all('gig3'),soon=G.filter(([,g])=>!g.items&&g.date>=today()).length;
-  const tile=(c,t,s,f)=>el('div',{className:'tile '+c},el('button',{onclick:f},el('strong',{textContent:t}),el('span',{textContent:ready?s:'Loading…'})));
+  const tile=(c,t,s,f)=>el('div',{className:'tile '+c},el('button',{onclick:f},titled(t,ICON[c]),el('span',{textContent:ready?s:'Loading…'})));
   $('d1').replaceChildren(tile('lis','Lists',left?`${left} to do or buy`:count(L.length,'list'),()=>go('lists')),tile('not','Quick notes',all('note1').length?count(all('note1').length,'note'):'Nothing waiting',()=>go('notes')));
   $('d2').replaceChildren(tile('jok','Notebook',`${count(all('set4').length,'set')} · ${count(all('joke3').length,'joke')}`,()=>go('langs',{to:'hub'})),tile('gig','Gigs',soon?`${soon} coming up`:count(G.length,'gig'),()=>go('langs',{to:'gigs'})))}
 
