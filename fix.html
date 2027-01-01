@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Repair Salam Hub</title>
+<style>body{max-width:34ch;margin:auto;padding:28px 18px;font:19px/1.5 Calibri,Carlito,sans-serif;color:#2a2d30;background:#f6f5f2}a,button{display:block;width:100%;box-sizing:border-box;text-align:center;font:700 19px Calibri,Carlito,sans-serif;background:#2d5b87;color:#fff;border:0;border-radius:12px;padding:14px;text-decoration:none}[hidden]{display:none}</style>
+<h1>Repair Salam Hub</h1><p id="t">This gets the newest version and clears the downloaded calendar and prices. Your notes, jokes, gigs and lessons are not touched.</p><button id="b">Repair</button><a id="a" href="./" hidden>Open Salam Hub</a>
+<script>b.onclick=async()=>{b.disabled=true;b.textContent='Repairing…';try{
+for(const k of['cn-gcal','cn-cf3','cn-hist','cn-mk','cn-boot','cn-cquiet'])localStorage.removeItem(k);
+const r=await fetch('./?ping='+Date.now(),{cache:'reload'});if(!r.ok)throw 0;const c=await caches.open('comedy-notebook-v1');await c.put('./',new Response(await r.blob(),{headers:{'Content-Type':'text/html; charset=utf-8',...(r.headers.get('etag')?{etag:r.headers.get('etag')}:{})}}));
+t.textContent='Done. You can open the app now.';b.hidden=true;a.hidden=false}catch{t.textContent='That didn\u2019t work. Check your internet and try again.';b.disabled=false;b.textContent='Try again'}}</script></html>

@@ -472,6 +472,8 @@ const CLIENT_ID='874598155836-obdguef9jdsunff0ocdrchvcqtr3lq5v.apps.googleuserco
 const G='https://www.googleapis.com/',SCOPE='https://www.googleapis.com/auth/drive.file',APP='comedy-notebook';
 const entries=new Map();                      // id -> {id,data,fileId,md5,dirty,deleted}
 let meta_=store.get('cn-meta')||{},tok=store.get('cn-token'),idb,bc,msg='',busy=false,again=false,syncT,installer,calNote=false;
+// if the app failed to stay open twice in a row, start with the extras switched off
+const boots=(+store.get('cn-boot')||0)+1,safe_=boots>2;store.set('cn-boot',boots);setTimeout(()=>store.set('cn-boot',0),6000);addEventListener('pagehide',()=>store.set('cn-boot',0));
 const saveMeta=()=>store.set('cn-meta',meta_);
 const client=()=>CLIENT_ID||meta_.clientId||'';
 const live=()=>!!tok&&tok.exp>Date.now()+30000;
@@ -1270,9 +1272,10 @@ const cal={mode:store.get('cn-cal')||'days',day:'',month:'',past:false};
 function drawCal(){const T=today();if(!cal.day)cal.day=T;if(!cal.month)cal.month=cal.day.slice(0,7);
   $('cmode').replaceChildren(...seg({days:'Day list',month:'Month'},cal.mode,k=>{cal.mode=k;store.set('cn-cal',k);if(k==='month')cal.month=cal.day.slice(0,7);render()}));
   const off=store.get('cn-calf')||[],seen=d=>agenda(d).filter(x=>!off.includes(x.k)),D=busyDays().filter(d=>!off.length||seen(d).length),set=new Set(D),o=[el('div',{className:'kinds',role:'group','aria-label':'Show or hide'},...Object.entries(CK).map(([k,n])=>el('button',{className:k,'aria-pressed':!off.includes(k),textContent:n,onclick(){store.set('cn-calf',off.includes(k)?off.filter(x=>x!==k):[...off,k]);render()}})))];
-  if(cal.mode==='days'){const before=D.filter(d=>d<T),show=[...(cal.past?before:[]),...new Set([T,...D.filter(d=>d>T)])];
+  if(cal.mode==='days'){const before=D.filter(d=>d<T),end=plus(T,cal.far||60),later=D.some(d=>d>end),show=[...(cal.past?before:[]),...new Set([T,...D.filter(d=>d>T&&d<=end)])];
     if(before.length)o.push(el('button',{className:'plain',textContent:cal.past?'Hide earlier days':'Show earlier days',onclick(){cal.past=!cal.past;render()}}));
-    for(const d of show){const A=seen(d);o.push(el('h2',{className:'grp'+(d===T?' now':''),textContent:d===T||d===plus(T,1)?`${near(d)}, ${day(d)}`:longDay(d)}),...(A.length?A.map(agendaRow):[el('p',{className:'free',textContent:'Nothing planned.'})]))}
+    for(const d of show){const A=seen(d).filter(x=>!x.on||d===T);if(!A.length&&d!==T)continue;o.push(el('h2',{className:'grp'+(d===T?' now':''),textContent:d===T||d===plus(T,1)?`${near(d)}, ${day(d)}`:longDay(d)}),...(A.length?A.map(agendaRow):[el('p',{className:'free',textContent:'Nothing planned.'})]))}
+    if(later)o.push(el('button',{className:'plain',textContent:'Show later days',onclick(){cal.far=(cal.far||60)+90;render()}}))
   }else{const[y,m]=cal.month.split('-').map(Number),first=new Date(y,m-1,1),n=new Date(y,m,0).getDate(),lead=(first.getDay()+6)%7,move=k=>{const d=new Date(y,m-1+k,1);cal.month=ymd(d).slice(0,7);cal.day=cal.month===T.slice(0,7)?T:cal.month+'-01';render()};
     o.push(el('div',{className:'mh'},el('button',{textContent:'‹','aria-label':'Previous month',onclick(){move(-1)}}),el('b',{textContent:first.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}),el('button',{textContent:'›','aria-label':'Next month',onclick(){move(1)}})),
       el('div',{className:'mg'},...['M','T','W','T','F','S','S'].map(x=>el('span',{textContent:x,'aria-hidden':'true'})),...Array.from({length:lead},()=>el('i')),...Array.from({length:n},(_,k)=>{const d=`${cal.month}-${pad(k+1)}`,kinds=set.has(d)?[...new Set(seen(d).map(x=>x.k))]:[];return el('button',{className:d===T?'now':'','aria-pressed':d===cal.day,'aria-label':longDay(d)+(kinds.length?', has plans':''),onclick(){cal.day=d;render()}},String(k+1),el('span',{className:'dots'},...kinds.map(x=>el('i',{className:x}))))})),
@@ -1461,7 +1464,7 @@ function connectCal(quiet){
   const p=new URLSearchParams({client_id:client(),redirect_uri:home(),response_type:'token',scope:CSCOPE,state,prompt:quiet?'none':'select_account'});if(quiet&&meta_.cal?.email)p.set('login_hint',meta_.cal.email);
   location.assign('https://accounts.google.com/o/oauth2/v2/auth?'+p)}
 function calQuiet(){   // a fresh pass for the calendar, at most every few hours and never in the middle of something
-  if(!meta_.cal?.on||meta_.cal.need||calLive()||!live()||stack.length>1||!navigator.onLine||$('dlg').open||$('set').open||$('sheet').open||$('qn').value||Date.now()-gc.at<108e5||Date.now()-(store.get('cn-cquiet')||0)<18e5||[...entries.values()].some(e=>e.dirty)||busy)return;
+  if(safe_||!meta_.cal?.on||meta_.cal.need||calLive()||!live()||stack.length>1||!navigator.onLine||$('dlg').open||$('set').open||$('sheet').open||$('qn').value||Date.now()-gc.at<108e5||Date.now()-(store.get('cn-cquiet')||0)<18e5||[...entries.values()].some(e=>e.dirty)||busy)return;
   store.set('cn-cquiet',Date.now());connectCal(true)}
 const hmOf=d=>pad(d.getHours())+':'+pad(d.getMinutes());
 function fromGoogle(x){   // one Google event becomes one row on each day it covers
@@ -1478,7 +1481,7 @@ async function googleCal(force){
       if(r.status===401){ctok=null;store.set('cn-ctok',null);return calChanged()}
       if(!r.ok){let m='';try{m=(await r.json()).error?.message||''}catch{}throw{code:r.status,m}}
       const d=await r.json();who=d.summary||who;for(const x of arr(d.items)){const e=fromGoogle(x);if(e)items.push(e)}pg=d.nextPageToken;if(!pg)break}
-    gc={at:Date.now(),items};store.set('cn-gcal',gc);gcMsg='';if(/@/.test(who)&&meta_.cal){meta_.cal.email=who;saveMeta()}}
+    gc={at:Date.now(),items:items.slice(0,2500)};store.set('cn-gcal',gc);gcMsg='';if(/@/.test(who)&&meta_.cal){meta_.cal.email=who;saveMeta()}}
   catch(e){gcMsg=e?.code===403?/not been used|disabled/i.test(e.m)?'The Google Calendar API isn’t switched on yet in your Google Cloud project.':'Google refused to share this calendar.':'Couldn’t reach Google Calendar. It will try again.'}
   calChanged()}
 const splitLink=s=>{try{const u=new URL(s.trim()),key=u.hash.slice(1);return u.protocol==='https:'&&key.length>=16?{url:u.origin+u.pathname,key}:null}catch{return null}};
@@ -1489,18 +1492,23 @@ async function cf3Cal(force){
     c3={at:Date.now(),items:d.events.map(x=>({id:str(x.id),from:date(x.date),name:str(x.title).trim()||'CF3 event',type:str(x.type),venue:str(x.venue),address:str(x.address),doors:hm(x.doors),show:hm(x.show),status:str(x.status),role:['host','act'].includes(x.role)?x.role:''})).filter(x=>x.from)};store.set('cn-cf3',c3);c3Msg=''}
   catch(e){c3Msg=e?.code===401||e?.code===403?'CF3 Hub didn’t accept this link. Ask for a new one.':'Couldn’t reach CF3 Hub. It will try again.'}
   calChanged()}
-const sources=force=>{googleCal(force);cf3Cal(force)};
+const sources=force=>{if(safe_&&!force)return;googleCal(force);cf3Cal(force)};
 function calChanged(){const v=stack.at(-1).v;if(v==='start')drawToday();else if(v==='cal')drawCal();if($('sheet').open&&$('sheet').dataset.k==='links')linksSheet()}
 const vwords=s=>fold(s).split(/[^\p{L}\d]+/u).filter(w=>w.length>3&&!['comedy','club','open','night','london','stand'].includes(w));
 const CK={cf3:'CF3',cfme:'CF3, I’m performing',mine:'Personal'};
+let ix=null;
+function byDay(){   // outside events sorted into days once, not once per day drawn
+  if(ix&&ix.g===gc.items&&ix.c===c3.items&&ix.h===settings.hide)return ix;const gone=new Set(settings.hide||[]),g=new Map(),c=new Map(),add=(m,d,x)=>{const a=m.get(d);a?a.push(x):m.set(d,[x])};
+  for(const x of c3.items)if(!gone.has('c'+x.id))add(c,x.from,x);
+  for(const x of gc.items)if(!gone.has('g'+x.id)){let d=x.from;for(let i=0;i<40&&d<=x.to;i++,d=x.from===x.to?'~':plus(d,1))add(g,d,x)}
+  return ix={g:gc.items,c:c3.items,h:settings.hide,G:g,C:c}}
 function outside(d,o){   // adds the day's CF3 and Google events, and folds a gig logged here into its CF3 event
-  const gone=settings.hide||[];
-  for(const x of c3.items)if(x.from===d&&!gone.includes('c'+x.id)){const t=x.doors||x.show,w=vwords(x.venue),i=o.findIndex(y=>y.gig&&(w.some(z=>vwords(y.gig.venue).includes(z))||y.t&&[x.doors,x.show].includes(y.t)));
+  const I=byDay();
+  for(const x of I.C.get(d)||[]){const t=x.doors||x.show,w=vwords(x.venue),i=o.findIndex(y=>y.gig&&(w.some(z=>vwords(y.gig.venue).includes(z))||y.t&&[x.doors,x.show].includes(y.t)));
     const own=i>=0?o.splice(i,1)[0]:null,me=x.role||own;
     o.push({t,name:x.name,k:me?'cfme':'cf3',tag:x.role==='host'?'CF3, you’re hosting':me?'CF3, you’re performing':'CF3',info:[x.status,x.venue].filter(Boolean).join(' · '),go(){cf3Sheet(x,own)}})}
-  for(const x of gc.items)if(x.from<=d&&x.to>=d&&!gone.includes('g'+x.id))o.push({t:x.from===d?x.t:'',name:x.name,k:'mine',info:x.place.split(',')[0].trim(),tag:x.from!==x.to?`Until ${day(x.to)}`:'',go(){googleSheet(x)}})}
-const outsideDays=()=>{const S=new Set(),gone=settings.hide||[];for(const x of c3.items)if(!gone.includes('c'+x.id))S.add(x.from);
-  for(const x of gc.items)if(!gone.includes('g'+x.id)){let d=x.from;for(let i=0;i<60&&d<=x.to;i++,d=plus(d,1))S.add(d)}return[...S]};
+  for(const x of I.G.get(d)||[])o.push({t:x.from===d?x.t:'',name:x.name,k:'mine',on:x.from!==d,info:x.place.split(',')[0].trim(),tag:x.from!==x.to?`Until ${day(x.to)}`:'',go(){googleSheet(x)}})}
+const outsideDays=()=>{const I=byDay();return[...I.C.keys(),...I.G.keys()]};
 const fact=(a,b)=>b?[el('p',{className:'kv'},el('span',{textContent:a}),el('b',{dir:'auto',textContent:b}))]:[];
 function infoSheet(k,name,rows,note,id,...more){const s=$('sheet');s.dataset.k='';s.replaceChildren(el('p',{className:'tagk '+k,textContent:CK[k]}),el('h2',{dir:'auto',textContent:name}),...rows.flat(),el('p',{className:'hint2',textContent:note}),...more,
   el('div',{className:'two'},el('button',{className:'alt',textContent:'Hide from calendar',onclick(){s.close();const was=settings.hide||[];saveSet({hide:[...was,id]});render();toast('Hidden',()=>{saveSet({hide:(settings.hide||[]).filter(x=>x!==id)});render()})}}),el('button',{className:'go',textContent:'Close',onclick(){s.close()}})));s.showModal()}
@@ -1557,7 +1565,7 @@ const PAST={BTC:{from:'March 2020',sig:13050,hold:7320,sf:44,hf:77,y:{2018:[-18,
 const LIVE0='2026-12-31',FEE=.0025;
 let hist=store.get('cn-hist')||{at:0},mood=store.get('cn-mood'),mine=store.get('cn-mine'),hTry=0,hN=0,xTry=0,an={};
 async function priceHist(){
-  if(document.hidden||!navigator.onLine)return;const now=Date.now(),T=new Date().toISOString().slice(0,10);
+  if(safe_||document.hidden||!navigator.onLine)return;const now=Date.now(),T=new Date().toISOString().slice(0,10);
   if(now-xTry>ten){xTry=now;const get_=u=>fetch(u,{signal:AbortSignal.timeout(15000)}).then(r=>r.ok?r.json():Promise.reject());
     if(!(now-mood?.at<36e5*3))get_('https://api.alternative.me/fng/?limit=1').then(d=>{const v=+d.data[0].value;if(v>=0&&v<=100){mood={at:Date.now(),v};store.set('cn-mood',mood);sigChanged()}}).catch(()=>{});
     if(!(now-mine?.at<36e5*8))get_('https://mempool.space/api/v1/mining/hashrate/3m').then(d=>{const h=d.hashrates.slice(0,-1).map(x=>+x.avgHashrate).filter(x=>x>0),m=n=>h.slice(-n).reduce((a,b)=>a+b,0)/n;if(h.length>=60){mine={at:Date.now(),r:m(30)/m(60)-1};store.set('cn-mine',mine);sigChanged()}}).catch(()=>{})}
@@ -1629,7 +1637,8 @@ navigator.serviceWorker?.addEventListener('message',e=>{if(e.data==='new-version
   if('serviceWorker'in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
   if(!meta_.account)migrate();else setTimeout(()=>{if(!live())migrate(),CALM.includes(stack.at(-1).v)&&render()},8000);
   if(calNote)toast('The calendar wasn’t connected. Try again and tick the box.');
-  if(live())sync().then(calQuiet);else if(!back)quietly();
+  if(safe_)toast('The app closed unexpectedly, so the calendar and signals are paused until you reopen it.');
+  if(live())sync().then(()=>setTimeout(calQuiet,4000));else if(!back&&!safe_)quietly();
 })();
 }
 
