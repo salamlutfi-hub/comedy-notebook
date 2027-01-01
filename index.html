@@ -153,18 +153,39 @@ dialog::backdrop{background:#2a2d3066}dialog h2{margin:0 0 12px;font-size:22px}d
 .sw8{width:44px;padding:0!important;display:grid;place-items:center}.sw8 i{width:26px;height:26px;border-radius:50%;background:var(--t);border:2px solid var(--ti)}.li{display:flex;gap:4px;margin-bottom:8px}.li button{padding:0 10px;font-size:16px;flex:none}
 .wide{width:100%}#set .two{margin:10px 0}#inst{grid-column:1/-1}#smsg:not(:empty){color:var(--ink);font-weight:700}
 #toast{position:fixed;inset-inline:16px;bottom:calc(146px + env(safe-area-inset-bottom,0px));max-width:420px;margin:auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:6px 6px 6px 16px;display:flex;align-items:center;justify-content:space-between;min-height:52px;z-index:9}#toast button{font-weight:700;flex:none}
+#pair{display:block!important;margin:2px 0 0!important}#wxbox{margin-bottom:10px}#wxmore:empty{display:none}
+button.wx{grid-template-columns:auto minmax(0,1fr) auto!important;column-gap:14px;padding:12px 16px}button.wx>.art{order:2;width:68px!important}button.wx .wt{grid-column:auto}button.wx .wf{order:3;display:flex;flex-wrap:wrap;gap:4px 18px}
+#quick{padding:4px;gap:0;margin-bottom:10px;border-radius:18px}#quick label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#quick textarea{display:block;width:100%;flex:none;background:none;min-height:44px;height:44px;padding:9px 12px;font-size:17px;border-radius:14px}#quick .bs{display:none;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:4px}#quick.on .bs{display:grid}
+#mk{background:var(--bg);border-radius:22px;padding:4px 14px 8px;margin-bottom:10px}#mk header{display:flex;width:100%;justify-content:space-between;align-items:center;padding:0;min-height:44px}#mk header strong{display:flex;gap:7px;align-items:center;font-size:19px}#mk header svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}#mk header button{padding:0;font-size:14px;color:var(--soft);text-align:end}#mk header u{text-decoration:none;color:var(--acc);margin-inline-start:8px;font-size:15px}
+.mgr{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}.mc{padding:6px 0;border-top:1px solid #e8e7e3;line-height:1.3}.mc span{font-size:15px;color:var(--soft);display:block;white-space:nowrap}.mc div{display:flex;justify-content:space-between;align-items:baseline;gap:2px 6px;flex-wrap:wrap}.mc b{font-size:18px}.mc i{font-style:normal;font-size:15px;font-weight:700;white-space:nowrap;color:var(--soft)}.mc i.up{color:#2f673c}.mc i.dn{color:#a83a32}#mk p{margin:0 0 8px;color:var(--soft);font-size:16px}
+.mrow{display:flex;align-items:center;gap:6px;min-height:48px;border-bottom:1px solid var(--line)}.mrow label{flex:1;display:flex;align-items:center;gap:12px;min-height:44px}.mrow input{width:24px!important;height:24px!important;-webkit-appearance:auto;appearance:auto;accent-color:#235a87;flex:none;padding:0}
+#lifebox{display:flex;width:100%;align-items:center;gap:12px;text-align:start;background:#d3ece9;color:#14514c;border-radius:22px;padding:12px 14px;min-height:72px;margin:10px 0 0}#lifebox svg{flex:none;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}#lifebox>span{flex:1;font-size:16px;line-height:1.3}#lifebox strong{display:block;font-size:21px;line-height:1.25}#lifebox em{flex:none;min-width:40px;height:40px;padding:0 8px;border-radius:20px;background:#14514c;color:#fff;font-style:normal;font-weight:700;font-size:18px;display:grid;place-items:center}
+#life .lh{background:#d3ece9;padding-bottom:12px}#lifesub{margin:0;color:#14514c}#liferows{padding-top:14px;padding-bottom:60px}#liferows .wide{margin-bottom:10px;min-height:52px}#liferows .go,#strows .go{background:#14514c;color:#fff}#liferows .alt{background:var(--bg)}.pbar{height:10px;border-radius:5px;background:#dfe5e3;overflow:hidden;margin:2px 0 6px}.pbar i{display:block;height:100%;background:#2f857c;border-radius:5px}.hint{color:var(--soft);font-size:15px;margin:0 0 14px}#liferows h2{font-size:18px;margin:22px 0 6px}.lrow{display:block;width:100%;text-align:start;background:var(--bg);border-radius:12px;margin-bottom:6px;padding:8px 14px}.lrow small{color:var(--soft);display:block;font-size:14px}
+#strows{padding-top:18px;padding-bottom:70px;max-width:680px}#strows h1{font-size:28px;margin:2px 0 12px}#strows .ch{color:#14514c;font-weight:700;font-size:15px;margin:0}#strows .body{font-size:20px;line-height:1.55;background:var(--bg);border-radius:18px;padding:16px 18px;margin:0 0 12px}#strows .body.small{font-size:17px}#strows .q{font-size:21px;line-height:1.4;font-weight:700;margin:6px 0 14px}.opt{display:flex;gap:10px;justify-content:space-between;align-items:center;width:100%;text-align:start;background:var(--bg);border:2px solid transparent;border-radius:14px;padding:11px 14px;min-height:54px;margin-bottom:8px;font-size:18px;line-height:1.35;color:var(--ink)}.opt:disabled{color:var(--ink);opacity:1}.opt[aria-pressed=true]{border-color:#2f857c;background:#eaf6f4}.opt.yes{border-color:#3d8350;background:#e6f3e6}.opt.no{border-color:#b5483f;background:#fbe9e6}.opt em{flex:none;font-style:normal;font-weight:700;font-size:15px}.verdict{font-size:19px;margin:14px 0 4px}.verdict.yes{color:#2f673c}.verdict.no{color:#a83a32}.why{margin:0 0 14px;color:var(--ink)}#strows .wide{min-height:52px;margin-top:6px}
 </style>
 </head>
 <body>
 <div class="view" id="start">
   <header><div class="wrap hd"><h1>Salam Hub</h1><button id="gear" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button></div></header>
   <div class="warn" role="status" hidden><div class="wrap"><span></span><button></button></div></div>
-  <main class="scroller"><div class="wrap"><div id="pair"><div id="wxbox"></div>
-    <section id="quick"><label for="qn">Quick note</label><textarea id="qn" placeholder="Any thought…" dir="auto"></textarea><button id="qsave" class="go">Save</button><button id="qar" aria-label="Save as Arabic joke">+ عربي</button><button id="qen" aria-label="Save as English joke">+ English</button></section></div>
-    <div id="wxmore"></div>
+  <main class="scroller"><div class="wrap"><div id="pair"><div id="wxbox"></div><div id="wxmore"></div>
+    <section id="quick"><label for="qn">Quick note</label><textarea id="qn" placeholder="Quick note…" dir="auto" rows="1"></textarea><div class="bs"><button id="qsave" class="go">Save</button><button id="qar" aria-label="Save as Arabic joke">+ عربي</button><button id="qen" aria-label="Save as English joke">+ English</button></div></section></div>
+    <section id="mk" aria-label="Markets"></section>
     <section id="today" aria-label="Calendar"></section>
+    <button id="lifebox"></button>
     <h2 class="sec">Notes</h2><div class="doors" id="d1"></div>
     <h2 class="sec">Comedy</h2><div class="doors" id="d2"></div></div></main>
+</div>
+
+<div class="view" id="life" hidden>
+  <header class="bar"><button class="back">‹ Back</button></header>
+  <div class="lh"><div class="wrap"><h1>Life in the UK</h1><p id="lifesub"></p></div></div>
+  <main class="scroller"><div class="wrap" id="liferows"></div></main>
+</div>
+
+<div class="view" id="study" hidden>
+  <header class="bar"><button class="back">‹ Back</button><div class="mid"><strong id="stmid"></strong></div><button id="streport">Report</button></header>
+  <main class="scroller"><div class="wrap" id="strows" aria-live="polite"></div></main>
 </div>
 
 <div class="view" id="cal" hidden>
@@ -356,6 +377,8 @@ function norm(d){
     return{kind:'set4',title:str(d.title),lang:d.lang==='en'?'en':'ar',items,...(legacy?{legacy}:{}),...t}}
   const hm=x=>/^([01]\d|2[0-3]):[0-5]\d$/.test(x)?x:'';
   if(d.kind==='plan1')return{kind:'plan1',title:str(d.title),date:date(d.date),time:hm(d.time),place:str(d.place),notes:str(d.notes),...t};
+  if(d.kind==='life1'){const obj=(o,f)=>Object.fromEntries(Object.entries(o||{}).filter(([k,v])=>/^\w{1,12}$/.test(k)&&v&&+v.t>0).map(([k,v])=>[k,f(v)]));
+    return{kind:'life1',start:date(d.start),done:obj(d.done,v=>({t:+v.t,ok:!!v.ok})),redo:obj(d.redo,v=>({t:+v.t,s:Math.min(2,Math.max(0,+v.s||0)),due:date(v.due)})),mocks:arr(d.mocks).filter(m=>m&&+m.t>0).map(m=>({t:+m.t,n:+m.n||0,of:+m.of||24,mins:+m.mins||0})),...t}}
   if(d.kind==='note1')return{kind:'note1',text:str(d.text),...t};
   if(d.kind==='place1')return{kind:'place1',name:str(d.name),type:str(d.type),area:str(d.area),city:str(d.city).trim()||'London',link:str(d.link),notes:str(d.notes),been:!!d.been,beenOn:date(d.beenOn),rating:Math.min(10,Math.max(0,Math.round(+d.rating||0))),comment:str(d.comment),...t};
   if(d.kind==='list1'){const gone={};for(const[k,v]of Object.entries(d.gone||{}))if(+v>0)gone[k]=+v;
@@ -376,6 +399,9 @@ const blank=(id,status='new')=>({id,status,v:{ar:text(),en:text()}});
 function mergeList(a,b){const new_=a.moved>=b.moved?a:b,old=new_===a?b:a,gone={...old.gone};for(const[k,v]of Object.entries(new_.gone))gone[k]=Math.max(v,gone[k]||0);
   const m=new Map();for(const i of[...new_.items,...old.items]){const x=m.get(i.id);if(!x||i.u>x.u)m.set(i.id,i)}
   return{...new_,gone,items:[...m.values()].filter(i=>!(gone[i.id]>=i.u)),created:Math.min(a.created,b.created),updated:Math.max(a.updated,b.updated)}}
+// study progress made on two devices is added together
+function mergeLife(a,b){const pick=(x,y,f)=>{const o={...x};for(const[k,v]of Object.entries(y))if(!o[k]||f(v,o[k]))o[k]=v;return o};
+  return{...a,start:[a.start,b.start].filter(Boolean).sort()[0]||'',done:pick(a.done,b.done,(v,w)=>v.t<w.t),redo:pick(a.redo,b.redo,(v,w)=>v.t>w.t),mocks:[...a.mocks,...b.mocks.filter(m=>!a.mocks.some(x=>x.t===m.t))].sort((x,y)=>x.t-y.t),created:Math.min(a.created,b.created),updated:Math.max(a.updated,b.updated)}}
 const LISTS=[['list-todo',{name:'To do',type:'todo'}],['list-buy',{name:'To buy',cats:['Groceries','Clothes','Books','Home','Gifts']}],['list-watch',{name:'To watch',cats:['Films','Series','Comedy specials']}],['list-read',{name:'To read',cats:['Books','Articles']}],['list-listen',{name:'To listen to',cats:['Albums','Podcasts','Artists']}],['list-go',{name:'To go',cats:['Restaurants','Coffee shops','Bars','Bakeries','Other']}],['list-pack',{name:'Packing'}]].map(([id,d],n)=>[id,norm({kind:'list1',pos:n,...d})]);
 const drafts=new Map();   // new and still empty: not saved until something is written
 const get=id=>{const e=entries.get(id);return e&&!e.deleted?e.data:drafts.get(id)};
@@ -394,7 +420,7 @@ const label=v=>v.title.trim()||words(v).slice(0,70);
 const titleIn=(j,l)=>j.title[l].trim()||(j.lang==='both'||j.lang!==l?j.title[other(l)].trim():'');
 const descIn=(j,l)=>j.desc[l].trim()||j.desc[other(l)].trim();
 const jokeName=(j,l)=>titleIn(j,l)||label(best(j.subs.find(full)||j.subs[0],l))||'Untitled';
-const nameOf=d=>d.kind==='plan1'?[d.title.trim()||'Untitled plan',d.date].filter(Boolean).join(' '):d.kind==='place1'?d.name.trim()||'Untitled place':d.kind==='list1'?'List '+d.name:d.kind==='note1'?'Note '+d.text.trim().slice(0,40):d.kind==='gig3'?[d.venue.trim()||'Untitled gig',d.date].filter(Boolean).join(' '):d.kind==='set4'?d.title.trim()||'Untitled set':jokeName(d,d.lang==='en'?'en':'ar');
+const nameOf=d=>d.kind==='life1'?'Life in the UK progress':d.kind==='plan1'?[d.title.trim()||'Untitled plan',d.date].filter(Boolean).join(' '):d.kind==='place1'?d.name.trim()||'Untitled place':d.kind==='list1'?'List '+d.name:d.kind==='note1'?'Note '+d.text.trim().slice(0,40):d.kind==='gig3'?[d.venue.trim()||'Untitled gig',d.date].filter(Boolean).join(' '):d.kind==='set4'?d.title.trim()||'Untitled set':jokeName(d,d.lang==='en'?'en':'ar');
 const sig=v=>{const s=[v.title.trim(),...[...PARTS.map(p=>str(v[p])),...v.tags].map(x=>x.replace(/ (dir|data-b)="[^"]*"/g,'').replace(/;?\s*"/g,'"'))].join('\u0001');let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}return(a>>>0).toString(36)+(b>>>0).toString(36)};
 const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const day=s=>{const[y,m,d]=s.split('-').map(Number),o={weekday:'short',day:'numeric',month:'short'};if(y!==new Date().getFullYear())o.year='numeric';return new Date(y,m-1,d).toLocaleDateString('en-GB',o)};
@@ -524,6 +550,7 @@ async function pass(){
     else if(JSON.stringify(d)===JSON.stringify(id===SET?e.data:norm(e.data)))e.dirty=false;
     else if(id===SET){e.data=mergeSet(e.data,d);took(id)}
     else if(d.kind==='list1'&&e.data.kind==='list1'){e.data=mergeList(e.data,d);e.deleted=false;took(id)}
+    else if(d.kind==='life1'&&e.data.kind==='life1'){e.data=mergeLife(e.data,d);e.deleted=false;took(id)}
     else if(!first||d.updated>e.data.updated){                                     // changed in two places: keep both
       const cid=uid(),copy=structuredClone(e.data);const more=t=>(t||'Untitled')+' (other version)';if(copy.kind==='gig3')copy.venue=more(copy.venue);else if(copy.kind==='plan1')copy.title=more(copy.title);else if(copy.kind==='place1')copy.name=more(copy.name);else if(copy.kind==='note1')copy.text+='\n(other version)';else if(copy.kind==='set4'||copy.kind==='set3')copy.title=more(copy.title);else for(const l of['ar','en'])if(inLang(copy,l))copy.title[l]=more(copy.title[l]);
       const c={id:cid,data:copy,fileId:null,md5:null,dirty:true,deleted:false};
@@ -587,6 +614,134 @@ $('file').onchange=async()=>{const f=$('file').files[0];$('file').value='';if(!f
     $('smsg').textContent=c?`${c} ${c===1?'item':'items'} brought in.`:'Those are already here.';render()}
   catch{$('smsg').textContent='That file isn’t a Salam Hub backup.'}};
 
+/* ---------- Life in the UK: lessons ----------
+   Written for this app in its own words, following the chapters of the official handbook (Life in the United Kingdom: A Guide for New Residents).
+   Each: [id, chapter, title, text, [question, right answer(s), wrong answers, why], [second question…], source name, source link]
+   Ids never change, because progress is saved against them. Add new lessons at the end. */
+const CHAPS=['Values and principles','What is the UK?','Early Britain','The Middle Ages','The Tudors'];
+const EH='https://www.english-heritage.org.uk/',RU='https://www.royal.uk/',NA='https://www.nationalarchives.gov.uk/';
+const LESSONS=[
+['v1',0,'The five values','British life rests on five main principles. They are democracy, the rule of law, individual liberty, tolerance of people with different faiths and beliefs, and taking part in community life. Everyone who lives here is expected to respect them. There is no place for extremism or intolerance.',
+ ['Which of these is a fundamental principle of British life?','The rule of law',['Following one religion','Serving in the army','Owning a home'],'The five are democracy, the rule of law, individual liberty, tolerance, and taking part in community life.'],
+ ['Which TWO of these are fundamental principles of British life?',['Democracy','Individual liberty'],['Extremism','Loyalty to one political party'],'Extremism and intolerance have no place in British society.'],
+ 'GOV.UK','https://www.gov.uk/government/news/guidance-on-promoting-british-values-in-schools-published'],
+['v2',0,'What you give and what you get','Living in the UK comes with responsibilities and freedoms. You should obey the law, respect other people’s rights and opinions, treat others fairly, and look after yourself, your family, your area and the environment. In return you have freedom of belief and of speech, protection from unfair discrimination, a right to a fair trial, and a right to help elect a government.',
+ ['Which of these is a freedom or right the UK offers its residents?','A right to a fair trial',['Free housing for life','A right to ignore laws you disagree with','A guaranteed job'],'A fair trial is a right. Obeying the law is a responsibility.'],
+ ['Looking after the area you live in and the environment is a responsibility of people living in the UK.','True',['False'],'It is one of the shared responsibilities, along with obeying the law and treating others fairly.'],
+ 'Official handbook, chapter 1','https://officiallifeintheuk.co.uk/shop'],
+['v3',0,'Becoming a citizen','New citizens go to a citizenship ceremony. There they swear an oath of allegiance to the King, or make an affirmation if they would rather not swear by God. They also make a pledge: to be loyal to the United Kingdom, respect its rights and freedoms, uphold its democratic values and obey its laws.',
+ ['At a citizenship ceremony, what can you do if you do not want to swear by God?','Make an affirmation instead',['Leave out the promise altogether','Ask a friend to swear for you','Write a letter to the King'],'An affirmation makes the same promise without mentioning God.'],
+ ['What do new citizens pledge to uphold?','The UK’s democratic values',['The teachings of the Church of England','The policies of the government of the day','The rules of their local council only'],'The pledge covers loyalty, rights and freedoms, democratic values and the law.'],
+ 'GOV.UK','https://www.gov.uk/citizenship-ceremonies'],
+['u1',1,'Four nations','The UK is made up of England, Scotland, Wales and Northern Ireland. Its full name is the United Kingdom of Great Britain and Northern Ireland. “Great Britain” means only England, Scotland and Wales. The rest of Ireland is a separate, independent country.',
+ ['Which countries make up Great Britain?','England, Scotland and Wales',['England and Scotland only','England, Scotland, Wales and Northern Ireland','England, Wales and the whole of Ireland'],'Add Northern Ireland to Great Britain and you have the United Kingdom.'],
+ ['Northern Ireland is part of Great Britain.','False',['True'],'It is part of the United Kingdom, but not of Great Britain.'],
+ 'GOV.UK','https://www.gov.uk/government/publications/toponymic-guidelines/toponymic-guidelines-for-map-and-other-editors-united-kingdom-of-great-britain-and-northern-ireland--2'],
+['u2',1,'Linked, but not part of the UK','The Channel Islands and the Isle of Man are called Crown dependencies. They have close links with the UK but are not part of it, and they have their own governments. British overseas territories, such as St Helena and the Falkland Islands, are also linked to the UK without being part of it.',
+ ['Which of these is a Crown dependency?','The Isle of Man',['The Isle of Wight','The Falkland Islands','Northern Ireland'],'The Crown dependencies are the Isle of Man and the Channel Islands.'],
+ ['Which TWO of these are British overseas territories?',['St Helena','The Falkland Islands'],['The Channel Islands','Wales'],'The Channel Islands are Crown dependencies, and Wales is part of the UK.'],
+ 'GOV.UK','https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man'],
+['u3',1,'Capitals and parliaments','London is the capital of the UK and of England. Edinburgh is the capital of Scotland, Cardiff of Wales, and Belfast of Northern Ireland. The UK is governed by the Parliament at Westminster. Scotland, Wales and Northern Ireland also have a parliament or assembly of their own, which makes decisions in certain areas.',
+ ['What is the capital city of Wales?','Cardiff',['Swansea','Newport','Belfast'],'Swansea and Newport are Welsh cities too, but Cardiff is the capital.'],
+ ['Where does the UK Parliament sit?','Westminster',['Edinburgh','Windsor','Cardiff Bay'],'Westminster is in London. Scotland, Wales and Northern Ireland also have their own parliament or assembly.'],
+ 'UK Parliament','https://assets-learning.parliament.uk/uploads/2021/03/Teacher-Network-Briefing-Paper-Introduction-to-Devolution-in-the-UK-pdf.pdf'],
+['u4',1,'The Union Flag','The UK’s flag, often called the Union Jack, combines three crosses. St George’s, for England, is red on white. St Andrew’s, for Scotland, is a diagonal white cross on blue. St Patrick’s, for Ireland, is a diagonal red cross on white. The Welsh dragon is missing because Wales was already united with England when the first version was made in 1606. Today’s version dates from 1801.',
+ ['Why is there no Welsh dragon on the Union Flag?','Wales was already united with England when it was first made',['Wales asked to be left out','Wales had no flag of its own','The dragon was removed in 1801'],'The first Union Flag was created in 1606, from the flags of Scotland and England.'],
+ ['What does the cross of St Andrew look like?','A diagonal white cross on a blue background',['A red cross on a white background','A diagonal red cross on a white background','A white cross on a red background'],'St Andrew is the patron saint of Scotland.'],
+ 'The Royal Family','https://www.royal.uk/union-jack'],
+['u5',1,'Patron saints’ days','Each nation has a patron saint with a special day. St David’s Day is 1 March in Wales. St Patrick’s Day is 17 March in Northern Ireland. St George’s Day is 23 April in England. St Andrew’s Day is 30 November in Scotland. Only St Patrick’s Day and St Andrew’s Day are official holidays, each in its own nation.',
+ ['When is St David’s Day?','1 March',['17 March','23 April','30 November'],'Going through the year: David, Patrick, George, Andrew.'],
+ ['Which TWO nations have an official holiday for their patron saint?',['Scotland','Northern Ireland'],['England','Wales'],'England and Wales celebrate their saints, but without a public holiday.'],
+ 'GOV.UK','https://www.gov.uk/bank-holidays'],
+['h1',2,'The first people','The first people in Britain were hunter-gatherers in the Stone Age. For much of that time Britain was joined to the continent by land, and people followed the herds of deer and horses they hunted. The Channel cut Britain off for good about 10,000 years ago. The first farmers arrived about 6,000 years ago, probably descended from people in south-east Europe.',
+ ['How did the first people in Britain live?','By hunting and gathering food',['By farming wheat','By trading wool','By making iron tools'],'Farming arrived much later, about 6,000 years ago.'],
+ ['About how long ago did Britain become permanently separated from the continent?','10,000 years',['2,000 years','4,000 years','6,000 years'],'The first farmers came after that, about 6,000 years ago.'],
+ 'English Heritage',EH+'learn/story-of-england/prehistory/'],
+['h2',2,'Stonehenge and Skara Brae','Two famous Stone Age sites still survive. Stonehenge, in the English county of Wiltshire, was probably a gathering place for ceremonies at certain times of the year. Skara Brae, on Orkney off the north coast of Scotland, is the best-preserved prehistoric village in northern Europe. It shows how people lived near the end of the Stone Age.',
+ ['Where is Stonehenge?','Wiltshire',['Dorset','Orkney','Suffolk'],'Dorset has Maiden Castle, Orkney has Skara Brae, and Suffolk has Sutton Hoo.'],
+ ['What is Skara Brae?','A prehistoric village on Orkney',['A Roman fort in northern England','A Viking burial ship','An Iron Age hill fort in Dorset'],'It is the best-preserved prehistoric village in northern Europe.'],
+ 'Historic Environment Scotland','https://www.historicenvironment.scot/visit/all/skara-brae/'],
+['h3',2,'Bronze, then iron','About 4,000 years ago people learned to make bronze. Bronze Age people lived in roundhouses and buried their dead in tombs called round barrows. In the Iron Age that followed, people made tools and weapons from iron, spoke Celtic languages, and sometimes defended hill forts such as Maiden Castle in Dorset. They also made the first coins minted in Britain.',
+ ['What was made in Britain for the first time in the Iron Age?','Coins',['Stained glass','Printed books','Bronze'],'Some of the coins carried the names of Iron Age kings.'],
+ ['What is Maiden Castle in Dorset?','An Iron Age hill fort',['A Norman castle','A Stone Age village','A Roman palace'],'Hill forts were settlements that could be defended.'],
+ 'English Heritage',EH+'visit/places/maiden-castle/history/'],
+['h4',2,'The Romans arrive','Julius Caesar invaded Britain in 55 BC but did not succeed. Nearly 100 years later, in AD 43, the Emperor Claudius sent the Roman army again, and this time it took almost all of Britain. Some tribes fought back. The best known of their leaders is Boudicca, queen of the Iceni in eastern England, who has a statue on Westminster Bridge in London.',
+ ['Which Roman emperor was behind the successful invasion of Britain in AD 43?','Claudius',['Julius Caesar','Hadrian','Augustus'],'Julius Caesar’s invasion in 55 BC was unsuccessful.'],
+ ['Who was Boudicca?','A queen who fought against the Romans',['A Roman emperor’s wife','A Christian missionary','An Anglo-Saxon queen'],'She was queen of the Iceni, a tribe in what is now eastern England.'],
+ 'English Heritage',EH+'learn/story-of-england/romans/introduction/'],
+['h5',2,'Hadrian’s Wall','The Romans never conquered all of what is now Scotland. The Emperor Hadrian had a wall built across the north of England to keep out the Picts, the ancestors of the Scottish people. Parts of it still stand, including the forts of Housesteads and Vindolanda, and it is a UNESCO World Heritage Site. The Romans stayed about 400 years, leaving roads, public buildings and laws.',
+ ['Why was Hadrian’s Wall built?','To keep out the Picts',['To keep out the Vikings','To mark the border with Wales','To protect London'],'The Picts were the ancestors of the Scottish people.'],
+ ['Which TWO of these are forts on Hadrian’s Wall?',['Housesteads','Vindolanda'],['Skara Brae','Sutton Hoo'],'Parts of both forts can still be seen today.'],
+ 'English Heritage',EH+'visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/'],
+['h6',2,'The Anglo-Saxons','The Roman army left Britain in AD 410 and never came back. Tribes from northern Europe then invaded: the Jutes, the Angles and the Saxons. Their languages are the basis of modern English. By about AD 600 they had set up kingdoms, mainly in what is now England. One king was buried with treasure and armour in a ship at Sutton Hoo in Suffolk.',
+ ['When did the Roman army leave Britain?','AD 410',['AD 43','AD 789','1066'],'They left to defend other parts of their empire.'],
+ ['Which tribes invaded Britain after the Romans left?','Jutes, Angles and Saxons',['Picts, Celts and Iceni','Normans, Danes and Franks','Huguenots, Danes and Celts'],'The languages these tribes spoke became the basis of today’s English.'],
+ 'National Trust','https://www.nationaltrust.org.uk/visit/suffolk/sutton-hoo/history-of-sutton-hoo'],
+['h7',2,'How Christianity spread','The Anglo-Saxons were not Christians when they arrived. Missionaries from Ireland spread the religion in the north. The best known are St Patrick, who became the patron saint of Ireland, and St Columba, who founded a monastery on the Scottish island of Iona. St Augustine came from Rome, spread Christianity in the south, and became the first Archbishop of Canterbury.',
+ ['Who was the first Archbishop of Canterbury?','St Augustine',['St Columba','St Patrick','St David'],'He led missionaries from Rome, who worked in the south.'],
+ ['Where did St Columba found a monastery?','On the island of Iona',['In Canterbury','On Orkney','In Dublin'],'Iona is an island off the coast of Scotland.'],
+ 'Historic Environment Scotland','https://www.historicenvironment.scot/visit/all/iona-abbey-and-nunnery/history-and-stories/'],
+['h8',2,'The Vikings','The Vikings came from Denmark and Norway. They first raided Britain in AD 789, then began to settle in the east and north of England, in an area called the Danelaw. King Alfred the Great united the Anglo-Saxon kingdoms and defeated them, but many stayed. Later England had Danish kings for a short time, including Cnut, or Canute. In the north, people united under one king, Kenneth MacAlpin.',
+ ['Who united the Anglo-Saxon kingdoms and defeated the Vikings?','King Alfred the Great',['King Cnut','King Harold','Kenneth MacAlpin'],'Cnut was himself a Danish king. Kenneth MacAlpin ruled in the north.'],
+ ['Where did the Vikings come from?','Denmark and Norway',['Germany and France','Ireland and Scotland','Italy and Spain'],'Place names such as Grimsby and Scunthorpe come from their languages.'],
+ 'The Royal Family',RU+'alfred-great-r-871-899'],
+['h9',2,'1066','In 1066 William, Duke of Normandy, invaded England and defeated King Harold at the Battle of Hastings. Harold was killed, and William became king. He is known as William the Conqueror. The battle is shown in the Bayeux Tapestry, a huge piece of embroidery kept in France. It was the last successful foreign invasion of England.',
+ ['Who was killed at the Battle of Hastings in 1066?','King Harold',['William the Conqueror','King Alfred','King Cnut'],'Harold was the Saxon king of England.'],
+ ['What does the Bayeux Tapestry show?','The Norman Conquest',['The Battle of Bannockburn','The Black Death','The Spanish Armada'],'It commemorates the Battle of Hastings in 1066.'],
+ 'English Heritage',EH+'learn/histories/1066-and-the-norman-conquest/'],
+['h10',2,'The Domesday Book','William the Conqueror sent people all over England to make lists of its towns and villages: who lived there, who owned the land, and what animals they had. The result was the Domesday Book, which still exists. Norman French, the language of the new rulers, also changed English as we know it. The Normans took some land near the border but did not invade Scotland.',
+ ['What was the Domesday Book?','A record of England’s land, people and animals',['A book of Christian prayers','A list of laws the king had to obey','A collection of poems about a pilgrimage'],'It gives us a picture of England just after the Norman Conquest.'],
+ ['Who ordered the Domesday Book to be made?','William the Conqueror',['King John','Henry VIII','King Alfred the Great'],'He wanted to know what was in his new kingdom.'],
+ 'The National Archives',NA+'help-with-your-research/research-guides/domesday-book/'],
+['m1',3,'England takes Wales','The Middle Ages run from the Norman Conquest to about 1485, and war was almost constant. In 1284 King Edward I of England brought in the Statute of Rhuddlan, which joined Wales to the English Crown. Huge castles such as Conwy and Caernarfon were built to keep control. The last Welsh rebellions were defeated by the middle of the 15th century.',
+ ['What did the Statute of Rhuddlan do in 1284?','It joined Wales to the English Crown',['It united England and Scotland','It gave the vote to knights','It ended the Hundred Years War'],'It was brought in by King Edward I.'],
+ ['Why did the English build castles such as Conwy and Caernarfon?','To keep control of Wales',['To defend against the Romans','To hold meetings of Parliament','To store grain during the Black Death'],'Both are still standing in north Wales.'],
+ 'Cadw','https://cadw.gov.wales/more-about-castell-rhuddlan'],
+['m2',3,'Scotland and Ireland resist','England had less success in Scotland. In 1314 Robert the Bruce led the Scots to victory over the English at the Battle of Bannockburn, and Scotland stayed unconquered. In Ireland, English troops first came to help an Irish king, then stayed and built settlements. By 1200 the English ruled an area around Dublin known as the Pale.',
+ ['Who led the Scots at the Battle of Bannockburn in 1314?','Robert the Bruce',['Kenneth MacAlpin','Bonnie Prince Charlie','James VI'],'His victory meant Scotland stayed unconquered by the English.'],
+ ['What was the Pale?','An area around Dublin ruled by the English',['A wall in northern England','A disease in the Middle Ages','A royal court in Scotland'],'The English ruled it by 1200.'],
+ 'National Trust for Scotland','https://www.nts.org.uk/visit/places/bannockburn/robert-the-bruce'],
+['m3',3,'Wars abroad','English kings also fought overseas. Many knights joined the Crusades, in which European Christians fought for control of the Holy Land. England’s long war with France is called the Hundred Years War, although it lasted 116 years. Its most famous battle was Agincourt in 1415, where King Henry V’s much smaller army beat the French. The English left France in the 1450s.',
+ ['Which king won the Battle of Agincourt in 1415?','Henry V',['Henry VII','Richard III','Edward I'],'His army was greatly outnumbered by the French.'],
+ ['How long did the Hundred Years War last?','116 years',['30 years','99 years','100 years'],'Its name is not exact. It was fought between England and France.'],
+ 'The Royal Family',RU+'henry-v'],
+['m4',3,'The Black Death','Under the Norman system called feudalism, the king gave land to his lords in return for help in war, and most peasants were serfs who could not leave their lord’s land. In 1348 a plague, the Black Death, killed about a third of the population of England, with similar losses in Scotland and Wales. With fewer workers, peasants could ask for higher wages, and new social classes appeared, including the gentry.',
+ ['About how much of England’s population died in the Black Death?','One third',['One tenth','Half','Three quarters'],'It arrived in 1348. Scotland and Wales lost similar numbers.'],
+ ['What happened to peasants’ wages after the Black Death?','Peasants began to demand higher pay',['They stopped being paid at all','Their pay was fixed for ever by Magna Carta','They were paid by Parliament'],'There were not enough workers, so labour was worth more.'],
+ 'The National Archives',NA+'currency-converter/living-in-the-14th-century/'],
+['m5',3,'Magna Carta','In 1215 King John’s noblemen forced him to agree to a charter of rights called Magna Carta, which means “Great Charter”. It set down the idea that even the king must obey the law. It protected the rights of the nobles and limited the king’s power to collect taxes or to make and change laws without involving them.',
+ ['Which king was forced to agree to Magna Carta?','King John',['King Harold','Henry VIII','Edward I'],'His noblemen made him agree to it in 1215.'],
+ ['What important idea did Magna Carta establish?','Even the king must obey the law',['Everyone should have a vote','The king was chosen by God','England and Wales were one country'],'It also limited the king’s power to raise taxes.'],
+ 'UK Parliament','https://www.parliament.uk/magnacarta/'],
+['m6',3,'Parliament takes shape','Parliament grew out of the king’s council of advisers. In England it became two Houses. Nobles, great landowners and bishops sat in the House of Lords. Knights and wealthy townspeople were elected to the House of Commons, though few people could vote. Scotland’s Parliament had three groups, called Estates: the lords, the commons and the clergy. Judges were also becoming independent of the government.',
+ ['In the Middle Ages, who sat in the House of Lords?','Nobles, great landowners and bishops',['Knights and wealthy townspeople','Peasants and serfs','Only members of the king’s family'],'Knights and wealthy townspeople were in the House of Commons.'],
+ ['How many Estates did the medieval Scottish Parliament have?','Three',['One','Two','Five'],'They were the lords, the commons and the clergy.'],
+ 'UK Parliament','https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/keydates/1215to1399/'],
+['m7',3,'One English language','After 1066 the king and his nobles spoke Norman French, while peasants went on speaking Anglo-Saxon. Over time the two joined to become English. “Beauty” comes from Norman French, and “apple” from Anglo-Saxon. By 1400 English was the preferred language of the royal court and Parliament, and official documents were written in it.',
+ ['Which two languages combined to become English?','Norman French and Anglo-Saxon',['Latin and Gaelic','Welsh and Norman French','Danish and Latin'],'The rulers spoke one, and the peasants spoke the other.'],
+ ['By 1400, which language did the royal court and Parliament in England prefer?','English',['Norman French','Latin','Gaelic'],'By then, official documents were being written in it too.'],
+ 'English Heritage',EH+'learn/story-of-england/medieval/introduction/'],
+['m8',3,'Chaucer and Caxton','Shortly before 1400 Geoffrey Chaucer wrote The Canterbury Tales, poems about people telling each other stories on a pilgrimage to Canterbury. It was one of the first books printed by William Caxton, the first person in England to use a printing press. In Scotland, John Barbour wrote The Bruce, about the Battle of Bannockburn, in the Scots language.',
+ ['Who was the first person in England to print books with a printing press?','William Caxton',['Geoffrey Chaucer','John Barbour','William Shakespeare'],'One of the first books he printed was The Canterbury Tales.'],
+ ['What are the people in The Canterbury Tales doing?','Travelling on a pilgrimage',['Fighting at Bannockburn','Escaping the Black Death','Building a cathedral'],'They tell each other stories on the way to Canterbury.'],
+ 'Merton College, Oxford','https://www.merton.ox.ac.uk/library-and-archives/exhibitions/caxtons-first-edition-of-canterbury-tales'],
+['m9',3,'Castles, cathedrals and trade','Many castles were built in the Middle Ages. Some are ruins, but Windsor and Edinburgh are still in use. Great cathedrals were built too, such as Lincoln, and York Minster is famous for its stained glass. England was a trading nation, and wool was a very important export. Skilled people came to work here, including weavers from France and glass makers from Italy.',
+ ['Which product was a very important English export in the Middle Ages?','Wool',['Cotton','Coal','Tea'],'Cotton and coal became important much later, in the Industrial Revolution.'],
+ ['What is York Minster famous for?','Its stained glass',['Its moat','Being the tomb of Henry VIII','Its Roman baths'],'Medieval windows told stories from the Bible and about saints.'],
+ 'English Heritage',EH+'learn/story-of-england/medieval/'],
+['m10',3,'The Wars of the Roses','In 1455 a civil war began over who should be king. The House of Lancaster had a red rose as its symbol, and the House of York a white one. It ended in 1485 at the Battle of Bosworth Field, where Richard III of York was killed. Henry Tudor of Lancaster became Henry VII and married Elizabeth of York. The Tudor rose, red with a white rose inside, shows the two families joined.',
+ ['Which battle ended the Wars of the Roses in 1485?','Bosworth Field',['Hastings','Agincourt','Bannockburn'],'King Richard III was killed there.'],
+ ['What was the symbol of the House of Lancaster?','A red rose',['A white rose','A red dragon','A white horse'],'York had the white rose. The Tudor rose combines both.'],
+ 'The Royal Family',RU+'henry-vii'],
+['t1',4,'Henry VIII and the Church','Henry VII, the first Tudor king, made the monarchy richer and reduced the power of the nobles. His son Henry VIII wanted to divorce his first wife, but the Pope refused. So Henry broke away from the Church of Rome and set up the Church of England, in which the king, not the Pope, could appoint bishops. During his reign Wales was formally united with England.',
+ ['Why did Henry VIII break away from the Church of Rome?','The Pope refused to let him divorce',['The Pope had closed all of England’s churches','Parliament ordered him to','He had become a Puritan'],'He set up the Church of England, with the king in charge.'],
+ ['Which country was formally united with England during Henry VIII’s reign?','Wales',['Scotland','Ireland','France'],'Scotland was not united with England until much later, in 1707.'],
+ 'The Royal Family',RU+'henry-viii'],
+['t2',4,'The six wives','Henry VIII married six times. Catherine of Aragon, a Spanish princess, was the mother of Mary. Anne Boleyn, the mother of Elizabeth, was executed. Jane Seymour gave him a son, Edward, and died soon after. Anne of Cleves, a German princess, was soon divorced. Catherine Howard was executed. Catherine Parr, his last wife, survived him. To remember it: divorced, executed, died, divorced, executed, survived.',
+ ['Which of Henry VIII’s wives was the mother of Elizabeth I?','Anne Boleyn',['Catherine of Aragon','Jane Seymour','Catherine Parr'],'Catherine of Aragon was Mary’s mother, and Jane Seymour was Edward’s.'],
+ ['Who was Henry VIII’s sixth and last wife?','Catherine Parr',['Catherine Howard','Anne of Cleves','Jane Seymour'],'She was a widow who married Henry late in his life, and she survived him.'],
+ 'The Royal Family',RU+'henry-viii']
+].map(([id,ch,title,text,a,b,src,url])=>({id,ch,title,text,src,url,qs:[a,b].map(([q,r,w,why])=>({q,r:[].concat(r),w,why}))}));
 /* ---------- cleaning ---------- */
 const TAGS=['b','strong','i','em','u','s','strike','del','font','span','div','p','br','ul','ol','li','h2','blockquote'];
 DOMPurify.addHook('uponSanitizeAttribute',(n,d)=>{if(d.attrName==='style'){const c=n.style.backgroundColor,a=n.style.textAlign,k=[HRGB.includes(c)&&'background-color: '+c,/^(left|center|right)$/.test(a)&&'text-align: '+a].filter(Boolean).join('; ');k?d.attrValue=k:d.keepAttr=false}
@@ -617,14 +772,14 @@ function show(T,html,base){T.innerHTML=clean(html);blocks(T);lines(T,base)}
 function out(T){if(!T.textContent&&!T.querySelector('li'))return'';const c=T.cloneNode(true);c.querySelectorAll('[dir],[data-b]').forEach(e=>{e.removeAttribute('dir');e.removeAttribute('data-b')});return c.innerHTML}
 
 /* ---------- moving between screens; Android's back button works too ---------- */
-const VIEWS={start:'start',cal:'cal',rec:'rec',lists:'lists',tasks:'tasks',notes:'notes',note:'note',langs:'tongues',gigs:'gigs',gig:'gigv',hub:'hub',list:'list',joke:'jokev',sub:'edit',item:'edit',set:'setv',pick:'pick',stage:'stage'},CALM=['start','cal','lists','notes','langs','gigs','hub','list'];
+const VIEWS={start:'start',cal:'cal',rec:'rec',lists:'lists',tasks:'tasks',notes:'notes',note:'note',langs:'tongues',gigs:'gigs',gig:'gigv',hub:'hub',list:'list',joke:'jokev',sub:'edit',item:'edit',set:'setv',pick:'pick',stage:'stage',life:'life',study:'study'},CALM=['start','life','cal','lists','notes','langs','gigs','hub','list'];
 const stack=[{v:'start'}];
-const alive=t=>CALM.includes(t.v)||(get(t.id)&&(t.v!=='item'||item(t))&&(t.v!=='sub'||subOf(t)));
+const alive=t=>CALM.includes(t.v)||t.v==='study'||(get(t.id)&&(t.v!=='item'||item(t))&&(t.v!=='sub'||subOf(t)));
 function render(){const t=stack.at(-1);
   if(!alive(t))return leave();
   for(const v of new Set(Object.values(VIEWS)))$(v).hidden=v!==VIEWS[t.v];
-  ({start:drawStart,cal:drawCal,rec:drawRec,lists:drawLists,tasks:drawTasks,notes:drawNotes,note:drawNote,langs:drawLangs,gigs:drawGigs,gig:drawGig,hub:drawHub,list:drawList,joke:drawJoke,sub:drawEdit,item:drawEdit,set:drawSet,pick:drawPick,stage:drawStage})[t.v](t);
-  document.body.dataset.s=t.v;const l=['start','langs','cal','rec','lists','tasks','notes','note'].includes(t.v)?'':t.v==='joke'||t.v==='sub'?t.ver:t.id?get(t.id).lang:ui.lang;document.body.dataset.l=l;document.querySelectorAll('.ln').forEach(e=>e.textContent=SELF[l]||'');
+  ({start:drawStart,cal:drawCal,rec:drawRec,lists:drawLists,tasks:drawTasks,notes:drawNotes,note:drawNote,langs:drawLangs,gigs:drawGigs,gig:drawGig,hub:drawHub,list:drawList,joke:drawJoke,sub:drawEdit,item:drawEdit,set:drawSet,pick:drawPick,stage:drawStage,life:drawLife,study:drawStudy})[t.v](t);
+  document.body.dataset.s=t.v;const l=['start','langs','cal','rec','lists','tasks','notes','note','life','study'].includes(t.v)?'':t.v==='joke'||t.v==='sub'?t.ver:t.id?get(t.id).lang:ui.lang;document.body.dataset.l=l;document.querySelectorAll('.ln').forEach(e=>e.textContent=SELF[l]||'');
   document.querySelector('meta[name=theme-color]').content=l==='ar'?'#fbe9d9':l?'#dcebfa':'#2d5b87';
   if(t.id)status(!entries.has(t.id)?'':entries.get(t.id).dirty?'Saved on this device':'Saved to Drive')}
 function go(v,p={}){if((v==='set'||v==='gig')&&!p.edit)startFolded(p.id);$('toast').hidden=true;stack.at(-1).y=scroller()?.scrollTop;stack.push({v,...p});history.pushState({d:stack.length-1},'');render();scroller().scrollTop=0}
@@ -1066,23 +1221,26 @@ let wide=innerWidth;addEventListener('resize',()=>{if(innerWidth!==wide){wide=in
 const titled=(t,d)=>{const b=el('strong',{});b.innerHTML=svg(d);b.append(el('span',{className:'nm',textContent:t}));return b};
 const ICON={lis:'M4 6.500l1.800 1.800L9 5M4 13l1.800 1.800L9 11.500M12.500 7H20M12.500 13.500H20M4.500 19.500h3M12.500 19.500H20',not:'M11 4.500H6A1.500 1.500 0 0 0 4.500 6v12.500A1.500 1.500 0 0 0 6 20h12a1.500 1.500 0 0 0 1.500-1.500V13M9.500 14.500l.8-3.300L18 3.500l2.500 2.500-7.700 7.700z',jok:'M12 7c-1.800-1.500-4.500-2-8-2v13c3.500 0 6.200.5 8 2 1.800-1.500 4.500-2 8-2V5c-3.500 0-6.200.5-8 2zM12 7v13',gig:'M12 3.500a3 3 0 0 0-3 3V11a3 3 0 0 0 6 0V6.500a3 3 0 0 0-3-3zM5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21M8.500 21h7'};
 function drawToday(){const T=today(),A=agenda(T),late=todos().filter(({i})=>i.due<T),next=!A.length&&busyDays().find(d=>d>T),C=towns(),add=el('button',{className:'go','aria-label':'New plan',onclick(){newRec('plan1',{date:today()})}});add.innerHTML=PLUS;
-  $('wxbox').replaceChildren(weather('London'));$('wxmore').replaceChildren(...(wxOpen&&wx.London?.now?[weather('London',1)]:[]),...C.slice(1).map(c=>weather(c,wxOpen&&wx[c]?.now)));
+  drawMarkets();prices();$('wxbox').replaceChildren(weather('London'));$('wxmore').replaceChildren(...(wxOpen&&wx.London?.now?[weather('London',1)]:[]),...C.slice(1).map(c=>weather(c,wxOpen&&wx[c]?.now)));
   $('today').replaceChildren(el('div',{className:'hd2'},el('button',{className:'op',onclick(){go('cal')}},titled('Calendar','M4 6.500h16v13H4zM4 10.500h16M8.500 4v4M15.500 4v4'),el('span',{textContent:longDay(T)})),add),
     ...(!ready?[]:A.length?A.map(agendaRow):[el('p',{className:'free',textContent:next?'Nothing planned today. Next up:':'Nothing planned today.'}),...(next?[el('p',{className:'nx',textContent:near(next)}),...agenda(next).slice(0,2).map(agendaRow)]:[])]),
     ...(late.length?[el('button',{className:'late',textContent:`${count(late.length,'to-do')} overdue`,onclick(){go('tasks',{id:late[0].id})}})]:[]))}
-function drawStart(){drawToday();const L=lists(),left=L.reduce((n,[,l])=>n+(l.type==='todo'||l.name==='To buy'?l.items.filter(i=>!i.done).length:0),0),G=all('gig3'),soon=G.filter(([,g])=>!g.items&&g.date>=today()).length;
+function drawStart(){drawToday();lifeTile();qsize();const L=lists(),left=L.reduce((n,[,l])=>n+(l.type==='todo'||l.name==='To buy'?l.items.filter(i=>!i.done).length:0),0),G=all('gig3'),soon=G.filter(([,g])=>!g.items&&g.date>=today()).length;
   const tile=(c,t,s,f)=>el('div',{className:'tile '+c},el('button',{onclick:f},titled(t,ICON[c]),el('span',{textContent:ready?s:'Loading…'})));
   $('d1').replaceChildren(tile('lis','Lists',left?`${left} to do or buy`:count(L.length,'list'),()=>go('lists')),tile('not','Quick notes',all('note1').length?count(all('note1').length,'note'):'Nothing waiting',()=>go('notes')));
   $('d2').replaceChildren(tile('jok','Notebook',`${count(all('set4').length,'set')} · ${count(all('joke3').length,'joke')}`,()=>go('langs',{to:'hub'})),tile('gig','Gigs',soon?`${soon} coming up`:count(G.length,'gig'),()=>go('langs',{to:'gigs'})))}
 
 /* quick note */
 $('qn').value=store.get('cn-quick')||'';
-$('qn').oninput=()=>{store.set('cn-quick',$('qn').value)};
-const taken=()=>{const v=$('qn').value.trim();$('qn').value='';store.set('cn-quick','');return v};
+const qsize=()=>{const e=$('qn'),on=!!e.value||document.activeElement===e||$('quick').classList.contains('on');$('quick').classList.toggle('on',on);e.style.height='auto';e.style.height=Math.min(220,Math.max(on&&e.value?48:44,e.scrollHeight))+'px'};
+const qfold=()=>{if($('qn').value)return;$('quick').classList.remove('on');$('qn').blur();qsize()};
+$('qn').oninput=()=>{store.set('cn-quick',$('qn').value);qsize()};$('qn').onfocus=()=>{$('quick').classList.add('on');qsize()};
+document.addEventListener('pointerdown',e=>{if(!$('quick').contains(e.target))qfold()});
+const taken=()=>{const v=$('qn').value.trim();$('qn').value='';store.set('cn-quick','');qfold();return v};
 const asHtml=v=>v.split('\n').map(x=>{const d=el('div',{textContent:x});if(!x)d.append(el('br'));return d.outerHTML}).join('');
 const stamp=()=>({created:Date.now(),updated:Date.now()});
 function jokeFrom(v,l){const id=uid(),s=blank(uid());s.v[l].premise=asHtml(v);queue(id,{kind:'joke3',lang:l,title:{ar:'',en:''},desc:{ar:'',en:''},subs:[s],topics:[],status:'new',...stamp()});return id}
-$('qsave').onclick=()=>{const v=taken();if(!v)return $('qn').focus();const id=uid();queue(id,{kind:'note1',text:v,...stamp()});drawStart();toast('Note saved')};
+$('qsave').onclick=()=>{if(!$('qn').value.trim())return $('qn').focus();const v=taken(),id=uid();queue(id,{kind:'note1',text:v,...stamp()});drawStart();toast('Note saved')};
 for(const l of['ar','en'])$('q'+l).onclick=()=>{ui.lang=l;saveUi();if(!$('qn').value.trim())return newJoke();const v=taken(),id=jokeFrom(v,l);drawStart();toast(`Saved in your ${LANG[l]} jokes`,()=>go('joke',{id,ver:l}),'Open')};
 
 /* ---------- calendar ---------- */
@@ -1174,6 +1332,95 @@ $('add').onsubmit=e=>{e.preventDefault();const v=$('addname').value.trim();if(!v
   $('addname').value='';$('addname').focus()};
 $('done').onclick=()=>{if($('addname').value.trim())$('add').requestSubmit();$('dlg').close()};
 $('dlg').onclose=()=>{const t=stack.at(-1);t.v==='joke'?jokeInfo(t):render()};
+
+/* ---------- markets: Google Finance prices, read from a small sheet this app keeps in Drive ---------- */
+const MK={spx:['S&P 500','',0],ndx:['Nasdaq 100','',0],ftse:['FTSE 100','',0],oil:['Brent oil fund','$',2],gold:['Gold','$',0],btc:['Bitcoin','$',0],gbp:['GBP / USD','',4],eur:['EUR / USD','',4]};
+const MSHEET=(()=>{const g=(s,x)=>`GOOGLEFINANCE("${s}"${x?`,${x}`:''})`,t=f=>`=TO_TEXT(ROUND(${f}))`,row=(k,s,chg)=>[k,t(`${g(s)}*10000`),t(chg)],
+    own=(k,s)=>row(k,s,`${g(s,'"changepct"')}*10000`),fx=(k,s)=>{const back=n=>`INDEX(${g(s,`"price",TODAY()-${n}`)},2,2)`;return row(k,s,`(${g(s)}/IFERROR(${back(1)},${back(2)})-1)*1000000`)};
+  return[['Prices for Salam Hub. Please leave this sheet as it is.','',''],own('spx','INDEXSP:.INX'),own('ndx','INDEXNASDAQ:NDX'),own('ftse','INDEXFTSE:UKX'),own('oil','NYSEARCA:BNO'),own('gld','NYSEARCA:GLD'),fx('btc','CURRENCY:BTCUSD'),fx('gbp','CURRENCY:GBPUSD'),fx('eur','CURRENCY:EURUSD')].map(r=>r.map(x=>`"${x.replace(/"/g,'""')}"`).join(',')).join('\r\n')})();
+let mk=store.get('cn-mk')||{v:{}},mkp=store.get('cn-mkp')||{order:[],off:[]},asked=0,askedGold=0,tries=0;
+const five=300000;
+async function sheetId(){
+  const known=store.get('cn-mks');if(known)return known;
+  const q=encodeURIComponent(`appProperties has { key='app' and value='${APP}-markets1' } and trashed=false`),l=await J(`drive/v3/files?q=${q}&fields=files(id)&orderBy=createdTime`);let id=l.files[0]?.id;
+  if(!id){const b='cn'+uid(),m={name:'Market prices',mimeType:'application/vnd.google-apps.spreadsheet',parents:[meta_.folder],appProperties:{app:APP+'-markets1'}};
+    id=(await J('upload/drive/v3/files?uploadType=multipart&fields=id',{method:'POST',headers:{'Content-Type':'multipart/related; boundary='+b},body:`--${b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(m)}\r\n--${b}\r\nContent-Type: text/csv\r\n\r\n${MSHEET}\r\n--${b}--`})).id}
+  store.set('cn-mks',id);return id}
+async function prices(){
+  if(document.hidden||!navigator.onLine)return;const now=Date.now();
+  if(now-askedGold>five&&!(now-(mk.gat||0)<five)){askedGold=now;
+    fetch('https://xaus.com/api/v1/spot',{signal:AbortSignal.timeout(12000)}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{const p=+d.spot_usd_oz;if(p>0){mk.gold=p;mk.gat=Date.now();store.set('cn-mk',mk);drawMarkets()}}).catch(()=>{})}
+  if(!live()||!meta_.folder||now-asked<five||now-(mk.at||0)<five)return;asked=now;
+  try{const id=await sheetId(),t=await(await api(`drive/v3/files/${id}/export?mimeType=text%2Fcsv`)).text();let n=0;
+    for(const r of t.split(/\r?\n/)){const[k,p,c]=r.split(',').map(x=>x.replace(/^"|"$/g,'').trim());if(!/^-?\d+$/.test(p||'')||!(+p>0))continue;mk.v[k]=[+p/10000,/^-?\d+$/.test(c)?+c/10000:null];n++}
+    if(n){mk.at=Date.now();store.set('cn-mk',mk)}
+    if(n<6&&tries++<5){mk.at=0;setTimeout(()=>{asked=0;prices()},6000*tries)}else if(n>=6)tries=0;   // a new sheet takes a few seconds to fill in
+    drawMarkets()}
+  catch(e){if(e?.code===404)store.set('cn-mks',null);if(e?.auth)banner()}}
+const money=(k,x)=>{const[,s,d]=MK[k];return s+x.toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d})};
+const mOrder=()=>[...mkp.order.filter(k=>MK[k]),...Object.keys(MK).filter(k=>!mkp.order.includes(k))];
+const quote=k=>k!=='gold'?mk.v[k]:mk.gold?[mk.gold,mk.v.gld?.[1]??null]:null;
+function drawMarkets(){const T=Date.now(),at=mk.at||mk.gat,when=at?new Date(at):null,head=el('strong',{});head.innerHTML=svg('M4 17l5-5 4 3 7-8M15.500 7H20v4.500');head.append(el('span',{textContent:'Markets'}));
+  const show_=mOrder().filter(k=>!mkp.off.includes(k)),got=show_.some(quote);
+  $('mk').replaceChildren(el('header',{},head,el('button',{onclick:marketSheet,'aria-label':'Choose which prices to show'},when?(T-at>432e5?when.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}):'Updated '+when.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})):'',el('u',{textContent:'Edit'}))),
+    ...(got?[el('div',{className:'mgr'},...show_.map(k=>{const q=quote(k),c=q?.[1],r=c==null?null:Math.round(c*100)/100;return el('div',{className:'mc'},el('span',{textContent:MK[k][0]}),el('div',{},el('b',{textContent:q?money(k,q[0]):'–'}),r==null?'':el('i',{className:r>0?'up':r<0?'dn':'','aria-label':`${r>0?'up':r<0?'down':'no change'} ${Math.abs(r).toFixed(2)}%`,textContent:`${r>0?'▲ ':r<0?'▼ ':''}${Math.abs(r).toFixed(2)}%`})))}))]
+      :[el('p',{textContent:!show_.length?'No prices chosen. Tap Edit to add some.':!meta_.account?'Connect Google Drive to see prices.':!navigator.onLine?'Prices will show when you’re online.':live()?'Getting prices…':'Reconnect Google Drive to see prices.'})]))}
+function marketSheet(){const save=()=>{store.set('cn-mkp',mkp);paint();drawMarkets()},rows=el('div'),paint=()=>{const O=mOrder();rows.replaceChildren(...O.map((k,i)=>el('div',{className:'mrow'},el('label',{},el('input',{type:'checkbox',checked:!mkp.off.includes(k),onchange(e){mkp.off=e.target.checked?mkp.off.filter(x=>x!==k):[...mkp.off,k];save()}}),MK[k][0]),el('button',{textContent:'↑','aria-label':`Move ${MK[k][0]} up`,disabled:!i,onclick(){[O[i-1],O[i]]=[O[i],O[i-1]];mkp.order=O;save()}}))))};paint();
+  const link=(t,href)=>el('a',{href,target:'_blank',rel:'noopener',textContent:t,style:'color:var(--acc)'});
+  $('sheet').replaceChildren(el('h2',{textContent:'Markets'}),rows,el('p',{style:'margin-top:14px'},'In dollars, except the three indexes, which are in points. Prices are from ',link('Google Finance','https://www.google.com/finance/'),' and can be 20 minutes late or more, so don’t trade on them. Gold is per ounce, from ',link('xaus.com','https://xaus.com/'),', and its daily change is that of a gold fund. Oil is the price of a fund that follows Brent, not of a barrel.'),el('button',{className:'go wide',textContent:'Done',onclick(){$('sheet').close()}}));$('sheet').showModal()}
+
+/* ---------- Life in the UK: a lesson a day, and missed days add up ---------- */
+const LIFE='life-uk',lesson=id=>LESSONS.find(l=>l.id===id),shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const daysApart=(a,b)=>Math.round((dateOf(b)-dateOf(a))/864e5);
+function lifeNow(){const d=get(LIFE);if(!d?.start)return null;const left=LESSONS.filter(l=>!d.done[l.id]),n=LESSONS.length-left.length,days=Math.max(1,daysApart(d.start,today())+1);
+  return{d,left,n,days,due:left.slice(0,Math.max(0,days-n)),again:Object.entries(d.redo).filter(([id,r])=>r.s<2&&r.due<=today()&&lesson(id)).map(([id])=>id)}}
+function lifeTile(){const s=ready&&lifeNow(),b=$('lifebox');b.innerHTML=svg('M12 4L2.500 8.500 12 13l9.500-4.500zM6 10.500V16c1.600 1.500 3.700 2.200 6 2.200s4.400-.7 6-2.200v-5.500M21.500 8.500V14');
+  b.append(el('span',{},el('strong',{textContent:'Life in the UK'}),!ready?'Loading…':!s?'Start one short lesson a day':s.due.length?`${count(s.due.length,'lesson')} to do`:s.again.length?`Done for today. ${count(s.again.length,'question')} to review`:!s.left.length?'All lessons done':'Done for today'),s&&s.due.length?el('em',{textContent:s.due.length}):'');b.onclick=()=>go('life')}
+function startLife(){queue(LIFE,norm({kind:'life1',start:today(),...stamp()}));
+  if(today()<'2027-04-05'&&!get('life-book'))queue('life-book',norm({kind:'plan1',title:'Life in the UK test: check GOV.UK for changes, then book',date:'2027-04-05',notes:'Take it in May if you can, so there is time for a second try. Check which ID you need to bring.',...stamp()}));
+  study('daily')}
+const ask=(id,q)=>{const x=lesson(id).qs[q],tf=x.r[0]==='True'||x.r[0]==='False';return{id,q,opts:tf?['True','False']:shuffle([...x.r,...x.w]),pick:[],shown:false}};
+function study(mode,only){const s=lifeNow();let Q=mode==='daily'?s.due.map(l=>l.id):mode==='extra'?s.left.slice(0,1).map(l=>l.id):mode==='review'?s.again:[];
+  const go_=(x)=>go('study',{mode,at:0,began:Date.now(),...x});
+  if(mode==='read')return go_({Q:[{id:only}]});
+  if(mode==='mock')return go_({Q:shuffle(LESSONS.filter(l=>s.d.done[l.id]).flatMap(l=>[[l.id,0],[l.id,1]])).slice(0,24).map(([i,q])=>ask(i,q))});
+  if(Q.length)go_({Q:Q.map(id=>ask(id,mode==='review'?s.d.redo[id].s:0)),reading:mode!=='review'})}
+const soon_=n=>plus(today(),n);
+function mark_(id,ok,first){edit(LIFE,d=>{const t=Date.now(),r=d.redo[id];if(first&&!d.done[id])d.done[id]={t,ok};
+  if(!ok)d.redo[id]={t,s:0,due:soon_(3)};else if(!first&&r&&r.s<2)d.redo[id]={t,s:r.s+1,due:soon_(10)}})}   // wrong: back in 3 days, then once more 10 days later
+function drawLife(){const s=lifeNow(),o=[],btn=(t,f,c='alt')=>el('button',{className:c+' wide',textContent:t,onclick:f});
+  if(!s){$('lifesub').textContent='For your test in May or June';o.push(el('p',{className:'body',style:'margin:0 0 14px'},'One short paragraph and one question a day. If you miss days, the lessons wait for you and add up. Questions you get wrong come back later.'),btn('Start today',startLife,'go'),el('p',{className:'hint',textContent:`${LESSONS.length} lessons are ready. Starting also adds a reminder to your calendar for 5 April, to check GOV.UK and book the test.`}))}
+  else{const M=s.d.mocks,last=M.at(-1),can=s.n>=12;$('lifesub').textContent=`Day ${s.days} · ${s.n} of ${LESSONS.length} lessons done`;
+    o.push(el('div',{className:'pbar',role:'img','aria-label':`${s.n} of ${LESSONS.length} lessons done`},el('i',{style:`width:${100*s.n/LESSONS.length}%`})),
+      el('p',{className:'hint',textContent:s.due.length>1?`${s.due.length} lessons are waiting. Do as many as you like, the rest will stay.`:s.due.length?'Today’s lesson is ready.':s.left.length?'You’re up to date.':'You’ve done every lesson in the app.'}),
+      ...(s.due.length?[btn(s.due.length>1?`Do ${s.due.length} lessons`:'Do today’s lesson',()=>study('daily'),'go')]:s.left.length?[btn('Do another lesson',()=>study('extra'))]:[]),
+      ...(s.again.length?[btn(`Review ${count(s.again.length,'question')}`,()=>study('review'),s.due.length?'alt':'go')]:[]),
+      el('button',{className:'alt wide',disabled:!can,style:can?'':'opacity:.6',textContent:can?'Take a mock test':`Mock tests open after 12 lessons`,onclick(){study('mock')}}),
+      ...(last?[el('p',{className:'hint',textContent:`Last mock test: ${last.n} out of ${last.of}${last.n>=18?', a pass':', the pass mark is 18'}. Taken ${count(M.length,'time')}.`})]:[]),
+      ...(s.left.length<=7?[el('p',{className:'hint',textContent:s.left.length?`Only ${count(s.left.length,'new lesson')} left here. Ask Claude to add the next ones.`:'Ask Claude to add the next lessons.'})]:[]));
+    CHAPS.forEach((c,i)=>{const D=LESSONS.filter(l=>l.ch===i&&s.d.done[l.id]);if(D.length)o.push(el('h2',{textContent:c}),...D.map(l=>el('button',{className:'lrow',onclick(){study('read',l.id)}},l.title,s.d.redo[l.id]?.s<2?el('small',{textContent:'To review again'}):'')))})}
+  const A=(t,href)=>el('a',{href,target:'_blank',rel:'noopener',textContent:t,style:'color:var(--acc)'});
+  o.push(el('p',{className:'hint',style:'margin-top:22px'},'Not an official course. The test is based only on the ',A('official handbook','https://officiallifeintheuk.co.uk/shop'),', so if it disagrees with a lesson, trust the handbook. Topics were checked against ',A('Britizen’s revision notes','https://britizen.uk/revision-notes'),'.'));
+  $('liferows').replaceChildren(...o)}
+function drawStudy(t){const o=[],c=t.Q[t.at],L=c&&lesson(c.id),mock=t.mode==='mock',btn=(x,f,k='go')=>el('button',{className:k+' wide',textContent:x,onclick:f}),top=()=>{drawStudy(t);scroller().scrollTop=0};
+  const src=l=>el('p',{className:'hint'},'Source: ',el('a',{href:l.url,target:'_blank',rel:'noopener',textContent:l.src,style:'color:var(--acc)'}));
+  $('streport').hidden=!c||mock;$('streport').onclick=()=>{navigator.clipboard.writeText(`Life in the UK lesson ${L.id}, “${L.title}”: something looks wrong. `).then(()=>toast('Copied. Paste it to Claude and say what’s wrong.'),()=>toast(`Tell Claude it’s lesson ${L.id}.`))};
+  if(!c){$('stmid').textContent=mock?'Mock test':'Done';
+    if(mock){const right=t.Q.filter(x=>x.ok).length,bad=t.Q.filter(x=>!x.ok),pass=right>=18;o.push(el('h1',{textContent:`${right} out of ${t.Q.length}`}),el('p',{className:'verdict '+(pass?'yes':'no'),textContent:pass?'That’s a pass':'Not a pass yet'}),el('p',{className:'why',textContent:`The pass mark is 18. You took ${count(Math.max(1,t.mins),'minute')} of the 45 allowed.${bad.length?' The ones you missed will come back for review.':''}`}),
+        ...bad.map(x=>{const q=lesson(x.id).qs[x.q];return el('div',{className:'body small'},el('b',{textContent:q.q}),el('br'),'Answer: '+q.r.join(' and '))}))}
+    else{const s=lifeNow();o.push(el('h1',{textContent:'Well done'}),el('p',{className:'why',textContent:`You got ${t.Q.filter(x=>x.ok).length} of ${t.Q.length} right.${s.due.length?` ${count(s.due.length,'lesson')} still waiting.`:' You’re up to date.'}`}))}
+    o.push(btn('Finish',leave));return $('strows').replaceChildren(...o)}
+  $('stmid').textContent=t.mode==='read'?'Lesson':mock?`Question ${t.at+1} of ${t.Q.length}`:t.mode==='review'?`Review ${t.at+1} of ${t.Q.length}`:t.Q.length>1?`Lesson ${t.at+1} of ${t.Q.length}`:'Today’s lesson';
+  if(!mock)o.push(el('p',{className:'ch',textContent:CHAPS[L.ch]}),el('h1',{textContent:L.title}));
+  if(t.mode==='read'){o.push(el('p',{className:'body',textContent:L.text}),src(L),btn('Done',leave,'alt'));return $('strows').replaceChildren(...o)}
+  if(t.reading){o.push(el('p',{className:'body',textContent:L.text}),btn('Show me the question',()=>{t.reading=false;top()}));return $('strows').replaceChildren(...o)}
+  const q=L.qs[c.q],two=q.r.length>1,right=()=>c.pick.length===q.r.length&&c.pick.every(x=>q.r.includes(x));
+  const next=()=>{t.at++;t.reading=t.mode==='daily'||t.mode==='extra';if(mock&&!t.Q[t.at]&&!t.saved){t.saved=true;t.mins=Math.round((Date.now()-t.began)/60000);const n=t.Q.filter(x=>x.ok).length;edit(LIFE,d=>{const w=Date.now();d.mocks.push({t:w,n,of:t.Q.length,mins:t.mins});for(const x of t.Q)if(!x.ok)d.redo[x.id]={t:w,s:0,due:soon_(3)}})}top()};
+  const settle_=()=>{if(c.shown)return;c.shown=true;c.ok=right();if(mock)return next();mark_(c.id,c.ok,t.mode!=='review');drawStudy(t);$('strows').querySelector('.verdict').scrollIntoView({block:'nearest'})};
+  o.push(el('p',{className:'q',textContent:q.q+(two&&!/two/i.test(q.q)?' Choose two.':'')}),...c.opts.map(x=>{const on=c.pick.includes(x),ok=q.r.includes(x);return el('button',{className:'opt'+(c.shown?ok?' yes':on?' no':'':''),disabled:c.shown,'aria-pressed':on,onclick(){if(two){c.pick=on?c.pick.filter(y=>y!==x):[...c.pick,x].slice(-2);drawStudy(t)}else{c.pick=[x];settle_()}}},x,c.shown&&ok?el('em',{textContent:'✓ Right answer'}):c.shown&&on?el('em',{textContent:'Your answer'}):'')}));
+  if(two&&!c.shown)o.push(el('button',{className:'go wide',disabled:c.pick.length<2,style:c.pick.length<2?'opacity:.5':'',textContent:mock?'Next':'Check',onclick:settle_}));
+  if(c.shown)o.push(el('p',{className:'verdict '+(c.ok?'yes':'no'),textContent:c.ok?'That’s right':'Not quite'}),el('p',{className:'why',textContent:q.why+(c.ok?'':' This one will come back in 3 days.')}),el('p',{className:'body small',textContent:L.text}),src(L),btn(t.at+1<t.Q.length?'Next':'Finish',next));
+  $('strows').replaceChildren(...o)}
 
 /* ---------- start ---------- */
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if([...entries.values()].some(e=>e.dirty))sync()}else{if(stack.at(-1).v==='stage')awake();if(stack.at(-1).v==='start')drawStart();if(live())sync();else{banner();quietly()}}});
