@@ -162,25 +162,43 @@ button.wx{grid-template-columns:auto minmax(0,1fr) auto!important;column-gap:14p
 #lifebox{display:flex;width:100%;align-items:center;gap:12px;text-align:start;background:#d3ece9;color:#14514c;border-radius:22px;padding:12px 14px;min-height:72px;margin:10px 0 0}#lifebox svg{flex:none;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}#lifebox>span{flex:1;font-size:16px;line-height:1.3}#lifebox strong{display:block;font-size:21px;line-height:1.25}#lifebox em{flex:none;min-width:40px;height:40px;padding:0 8px;border-radius:20px;background:#14514c;color:#fff;font-style:normal;font-weight:700;font-size:18px;display:grid;place-items:center}
 #life .lh{background:#d3ece9;padding-bottom:12px}#lifesub{margin:0;color:#14514c}#liferows{padding-top:14px;padding-bottom:60px}#liferows .wide{margin-bottom:10px;min-height:52px}#liferows .go,#strows .go{background:#14514c;color:#fff}#liferows .alt{background:var(--bg)}.pbar{height:10px;border-radius:5px;background:#dfe5e3;overflow:hidden;margin:2px 0 6px}.pbar i{display:block;height:100%;background:#2f857c;border-radius:5px}.hint{color:var(--soft);font-size:15px;margin:0 0 14px}#liferows h2{font-size:18px;margin:22px 0 6px}.lrow{display:block;width:100%;text-align:start;background:var(--bg);border-radius:12px;margin-bottom:6px;padding:8px 14px}.lrow small{color:var(--soft);display:block;font-size:14px}
 #strows{padding-top:18px;padding-bottom:70px;max-width:680px}#strows h1{font-size:28px;margin:2px 0 12px}#strows .ch{color:#14514c;font-weight:700;font-size:15px;margin:0}#strows .body{font-size:20px;line-height:1.55;background:var(--bg);border-radius:18px;padding:16px 18px;margin:0 0 12px}#strows .body.small{font-size:17px}#strows .q{font-size:21px;line-height:1.4;font-weight:700;margin:6px 0 14px}.opt{display:flex;gap:10px;justify-content:space-between;align-items:center;width:100%;text-align:start;background:var(--bg);border:2px solid transparent;border-radius:14px;padding:11px 14px;min-height:54px;margin-bottom:8px;font-size:18px;line-height:1.35;color:var(--ink)}.opt:disabled{color:var(--ink);opacity:1}.opt[aria-pressed=true]{border-color:#2f857c;background:#eaf6f4}.opt.yes{border-color:#3d8350;background:#e6f3e6}.opt.no{border-color:#b5483f;background:#fbe9e6}.opt em{flex:none;font-style:normal;font-weight:700;font-size:15px}.verdict{font-size:19px;margin:14px 0 4px}.verdict.yes{color:#2f673c}.verdict.no{color:#a83a32}.why{margin:0 0 14px;color:var(--ink)}#strows .wide{min-height:52px;margin-top:6px}
+#start .scroller{overflow-anchor:none}#home{padding-bottom:90px}.blk{margin-bottom:10px;border-radius:22px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}.blk textarea{-webkit-user-select:text;user-select:text}.blk>section,.blk>#wxbox,.blk>#wxmore,.blk>#lifebox{margin:0!important}.blk>#wxmore:not(:empty){margin-top:10px!important}.blk .sec{margin:4px 4px 8px}.blk.lift{position:relative;z-index:5;background:var(--hero,#2d5b87);box-shadow:0 14px 34px #0007,0 0 0 3px #ffffffb0;cursor:grabbing}#home.moving .blk:not(.lift){opacity:.8}#home.moving *{cursor:grabbing!important}.doors.flip .tile:first-child{order:2}
+#sig{background:var(--bg);border-radius:22px;padding:4px 14px 8px}#sig header{display:flex;width:100%;justify-content:space-between;align-items:center;padding:0;min-height:44px}#sig header strong{display:flex;gap:7px;align-items:center;font-size:19px}#sig header svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}#sig header>span{font-size:14px;color:var(--soft)}#sig p{margin:0 0 8px;color:var(--soft);font-size:16px}.sg{display:grid;grid-template-columns:1fr auto 92px;gap:10px;align-items:center;width:100%;padding:0;min-height:46px;text-align:start;border-top:1px solid #e8e7e3;border-radius:0;color:var(--ink)}.sg b{font-size:18px}.sg span{font-size:17px}
+.pill{font-style:normal;font-weight:700;font-size:15px;border-radius:16px;padding:3px 11px;text-align:center;white-space:nowrap;background:#e9e8e4;color:#44484c;justify-self:end}.pill.up{background:#dff0e1;color:#24582f}.pill.dn{background:#fbe2df;color:#932f27}
+#sigv .lh{background:#dcebfa;padding-bottom:12px}#sgsub{margin:0;display:flex;gap:12px;align-items:center;font-size:20px}#sgrows{padding-top:14px;padding-bottom:70px;max-width:720px}#sgrows h2{font-size:21px;margin:26px 0 4px}#sgrows .lead{font-size:19px;line-height:1.45;margin:0 0 8px}.hint2{color:var(--soft);font-size:16px;line-height:1.4;margin:0 0 12px}#sgrows a,#sheet .golink{color:var(--acc)}.bg{background:var(--bg);border-radius:14px;padding:10px 14px;margin-bottom:6px}.bg>div{display:flex;justify-content:space-between;align-items:center;gap:8px}.bg p{margin:3px 0 0;color:var(--soft);font-size:16px;line-height:1.35}
+#sgrows .chart{background:var(--bg);border-radius:18px;padding:10px 12px;margin:12px 0 0}.legend{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:2px 8px;font-size:15px;color:var(--soft);margin:10px 0 2px}.legend .dt{grid-column:1/-1;color:var(--ink);font-weight:700}.legend b{color:var(--ink);display:block}.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-inline-end:5px}.k0{background:#1f6fb5}.k1{background:#c2571a}.k2{background:#7a4fb5}.l0,.l1,.l2{fill:none;stroke-width:2;stroke-linejoin:round}.l0{stroke:#1f6fb5}.l1{stroke:#c2571a}.l2{stroke:#7a4fb5}#sgrows .cur circle{fill:#1f6fb5}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}.duo>div{background:var(--bg);border-radius:14px;padding:10px 14px}.duo span{display:block;color:var(--soft);font-size:15px}.duo b{font-size:24px;line-height:1.3}#sgrows table{width:100%;border-collapse:collapse;background:var(--bg);border-radius:14px;overflow:hidden;margin-bottom:10px;font-variant-numeric:tabular-nums}#sgrows th,#sgrows td{padding:7px 14px;text-align:end;border-top:1px solid #eeede9;font-weight:400}#sgrows th:first-child{text-align:start}#sgrows thead th{border:0;color:var(--soft);font-size:15px}#sgrows td.win{font-weight:700}
+.ev.mine{--k:#dcebfa}.ev.cf3{--k:#e6e1f4}.ev.cfme{--k:#f9d5de}#today .ev.mine{--k:#fff}.dots i.mine{background:#3f7cb4}.dots i.cf3{background:#7a63b8}.dots i.cfme{background:#c2416a}
+.kinds{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.kinds button{border-radius:22px;font-size:16px;min-height:40px;background:#eceae6;color:var(--soft);text-decoration:line-through}.kinds button[aria-pressed=true]{color:var(--ink);font-weight:700;text-decoration:none}.kinds .mine[aria-pressed=true]{background:#dcebfa}.kinds .cf3[aria-pressed=true]{background:#e6e1f4}.kinds .cfme[aria-pressed=true]{background:#f9d5de}.srcs{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}
+#sheet h3{font-size:18px;margin:16px 0 4px}#sheet .tagk{display:inline-block;margin:0 0 6px;border-radius:16px;padding:2px 12px;font-size:15px;font-weight:700}.tagk.mine{background:#dcebfa}.tagk.cf3{background:#e6e1f4}.tagk.cfme{background:#f9d5de}.kv{display:grid;grid-template-columns:76px 1fr;gap:8px;margin:0;padding:7px 0;border-bottom:1px solid var(--line)}.kv span{color:var(--soft)}.kv b{font-weight:400;overflow-wrap:anywhere}.kv+.hint2{margin-top:12px}.golink{display:inline-block;padding:4px 0 14px}
+#lifebox small{font-size:14px;font-weight:700;display:block}#lifebox>span>span{display:block}#lifebox .st8{font-weight:700;font-size:15px;margin-top:3px}#lifebox strong{font-size:20px}#lifebox.red{background:#fbdad5;color:#86231b}#lifebox.red em{background:#a32f26}
 </style>
 </head>
 <body>
 <div class="view" id="start">
   <header><div class="wrap hd"><h1>Salam Hub</h1><button id="gear" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button></div></header>
   <div class="warn" role="status" hidden><div class="wrap"><span></span><button></button></div></div>
-  <main class="scroller"><div class="wrap"><div id="pair"><div id="wxbox"></div><div id="wxmore"></div>
-    <section id="quick"><label for="qn">Quick note</label><textarea id="qn" placeholder="Quick note…" dir="auto" rows="1"></textarea><div class="bs"><button id="qsave" class="go">Save</button><button id="qar" aria-label="Save as Arabic joke">+ عربي</button><button id="qen" aria-label="Save as English joke">+ English</button></div></section></div>
-    <section id="mk" aria-label="Markets"></section>
-    <section id="today" aria-label="Calendar"></section>
-    <button id="lifebox"></button>
-    <h2 class="sec">Notes</h2><div class="doors" id="d1"></div>
-    <h2 class="sec">Comedy</h2><div class="doors" id="d2"></div></div></main>
+  <main class="scroller"><div class="wrap" id="home">
+    <div class="blk" data-b="wx"><div id="wxbox"></div><div id="wxmore"></div></div>
+    <div class="blk" data-b="quick"><section id="quick"><label for="qn">Quick note</label><textarea id="qn" placeholder="Quick note…" dir="auto" rows="1"></textarea><div class="bs"><button id="qsave" class="go">Save</button><button id="qar" aria-label="Save as Arabic joke">+ عربي</button><button id="qen" aria-label="Save as English joke">+ English</button></div></section></div>
+    <div class="blk" data-b="mk"><section id="mk" aria-label="Markets"></section></div>
+    <div class="blk" data-b="sig"><section id="sig" aria-label="Crypto signals"></section></div>
+    <div class="blk" data-b="today"><section id="today" aria-label="Calendar"></section></div>
+    <div class="blk" data-b="life"><button id="lifebox"></button></div>
+    <div class="blk" data-b="notes"><h2 class="sec">Notes</h2><div class="doors" id="d1"></div></div>
+    <div class="blk" data-b="comedy"><h2 class="sec">Comedy</h2><div class="doors" id="d2"></div></div></div></main>
 </div>
 
 <div class="view" id="life" hidden>
   <header class="bar"><button class="back">‹ Back</button></header>
   <div class="lh"><div class="wrap"><h1>Life in the UK</h1><p id="lifesub"></p></div></div>
   <main class="scroller"><div class="wrap" id="liferows"></div></main>
+</div>
+
+<div class="view" id="sigv" hidden>
+  <header class="bar"><button class="back">‹ Back</button></header>
+  <div class="lh"><div class="wrap"><h1 id="sgname"></h1><p id="sgsub"></p></div></div>
+  <main class="scroller"><div class="wrap" id="sgrows"></div></main>
 </div>
 
 <div class="view" id="study" hidden>
@@ -324,6 +342,7 @@ button.wx{grid-template-columns:auto minmax(0,1fr) auto!important;column-gap:14p
   <div id="idrow"><input id="cid" aria-label="Google client ID" placeholder="Google client ID" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
   <button id="go" class="go wide"></button>
   <div class="two"><button id="imp" class="alt">Import</button><button id="exp" class="alt">Download backup</button><button id="inst" class="alt" hidden>Install on this device</button></div>
+  <div class="two"><button id="links" class="alt">Calendar connections</button><button id="arr" class="alt">Arrange main page</button></div>
   <p id="smsg" role="status"></p><input id="file" type="file" accept=".json,application/json,text/plain" hidden>
   <button id="sdone" class="wide">Close</button></dialog>
 <dialog id="sheet" aria-label="Details"></dialog>
@@ -452,7 +471,7 @@ function edit(id,f){moveOut(id);settle();const d=structuredClone(get(id));if(!d)
 const CLIENT_ID='874598155836-obdguef9jdsunff0ocdrchvcqtr3lq5v.apps.googleusercontent.com';   // public identifier, not a secret
 const G='https://www.googleapis.com/',SCOPE='https://www.googleapis.com/auth/drive.file',APP='comedy-notebook';
 const entries=new Map();                      // id -> {id,data,fileId,md5,dirty,deleted}
-let meta_=store.get('cn-meta')||{},tok=store.get('cn-token'),idb,bc,msg='',busy=false,again=false,syncT,installer;
+let meta_=store.get('cn-meta')||{},tok=store.get('cn-token'),idb,bc,msg='',busy=false,again=false,syncT,installer,calNote=false;
 const saveMeta=()=>store.set('cn-meta',meta_);
 const client=()=>CLIENT_ID||meta_.clientId||'';
 const live=()=>!!tok&&tok.exp>Date.now()+30000;
@@ -484,6 +503,8 @@ function connect(quiet){
 function returned(){
   const h=new URLSearchParams(location.hash.slice(1));if(!h.has('state')&&!h.has('error'))return false;
   history.replaceState(null,'',home());const ok=h.get('state')===store.get('cn-state');store.set('cn-state',null);
+  if((h.get('state')||'').startsWith('cal-')){if(!ok)return true;if(h.get('error')||!(h.get('scope')||'').includes('calendar')){if(meta_.cal){meta_.cal.need=true;saveMeta()}else calNote=true;return true}
+    ctok={t:h.get('access_token'),exp:Date.now()+(+h.get('expires_in')||3600)*1000};store.set('cn-ctok',ctok);gc.at=0;meta_.cal={...meta_.cal,on:true,need:false};saveMeta();return true}
   if(h.get('error'))msg=/required/.test(h.get('error'))?'':'Google sign-in didn’t finish. Try again.';
   else if(!ok)msg='Google sign-in didn’t finish. Try again.';
   else if(!(h.get('scope')||'').includes('drive.file'))msg='Drive access wasn’t ticked. Connect again and tick the box.';
@@ -530,7 +551,7 @@ async function upload(e,dir){
   return make();
 }
 const union=(a=[],b=[])=>[...a,...b.filter(x=>!a.some(y=>y.id===x.id))];
-const mergeSet=(mine,theirs)=>({sections:union(mine.sections,theirs.sections),topics:union(mine.topics,theirs.topics)});
+const mergeSet=(mine,theirs)=>({...theirs,...mine,...((theirs.homeAt||0)>(mine.homeAt||0)?{home:theirs.home,flip:theirs.flip,homeAt:theirs.homeAt}:{}),cf3:mine.cf3??theirs.cf3??'',hide:[...new Set([...arr(mine.hide),...arr(theirs.hide)])],sections:union(mine.sections,theirs.sections),topics:union(mine.topics,theirs.topics)});
 const took=id=>{if(id===SET)readSettings();if(stack.at(-1).id===id)render()};
 
 async function pass(){
@@ -604,7 +625,7 @@ $('go').onclick=()=>{if(live())return sync();
 $('inst').onclick=async()=>{const p=installer;installer=null;await p.prompt();sheet()};
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();installer=e;if($('set').open)sheet()});
 $('exp').onclick=()=>{const d=new Date(),n=`comedy-notebook-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}.json`;
-  const u=URL.createObjectURL(new Blob([JSON.stringify({app:APP,settings,notes:Object.fromEntries(notes())})],{type:'application/json'}));
+  const u=URL.createObjectURL(new Blob([JSON.stringify({app:APP,settings:{...settings,cf3:undefined},notes:Object.fromEntries(notes())})],{type:'application/json'}));
   el('a',{href:u,download:n}).click();setTimeout(()=>URL.revokeObjectURL(u),60000);$('smsg').textContent='Saved to your Downloads.'};
 $('imp').onclick=()=>$('file').click();
 $('file').onchange=async()=>{const f=$('file').files[0];$('file').value='';if(!f)return;
@@ -742,6 +763,7 @@ const LESSONS=[
  ['Who was Henry VIII’s sixth and last wife?','Catherine Parr',['Catherine Howard','Anne of Cleves','Jane Seymour'],'She was a widow who married Henry late in his life, and she survived him.'],
  'The Royal Family',RU+'henry-viii']
 ].map(([id,ch,title,text,a,b,src,url])=>({id,ch,title,text,src,url,qs:[a,b].map(([q,r,w,why])=>({q,r:[].concat(r),w,why}))}));
+const FACTS={"v1": "Everyone who lives here is expected to respect the same five principles.", "v2": "Looking after your area and the environment is part of living in the UK.", "v3": "New citizens promise loyalty to the King at a special ceremony.", "u1": "Most of the island of Ireland is a separate, independent country.", "u2": "Some places have close links with the UK without being part of it.", "u3": "Scotland, Wales and Northern Ireland each have their own parliament or assembly.", "u4": "Today’s version of the UK flag dates from 1801.", "u5": "Each of the four nations has its own patron saint.", "h1": "Britain was once joined to the continent by land.", "h2": "Skara Brae is the best-preserved prehistoric village in northern Europe.", "h3": "Bronze Age people lived in roundhouses and buried their dead in round barrows.", "h4": "Boudicca, queen of the Iceni, fought the Romans and has a statue in London.", "h5": "Parts of the wall still stand, and it is a World Heritage Site.", "h6": "The languages of the Anglo-Saxons are the basis of modern English.", "h7": "Missionaries from Ireland spread Christianity in the north of Britain.", "h8": "The Vikings first raided Britain in AD 789.", "h9": "It was the last successful foreign invasion of England.", "h10": "The Domesday Book still exists today.", "m1": "Huge castles such as Conwy and Caernarfon were built in Wales.", "m2": "By 1200 the English ruled an area around Dublin known as the Pale.", "m3": "The Hundred Years War actually lasted 116 years.", "m4": "The Black Death arrived in 1348.", "m5": "Magna Carta means “Great Charter”.", "m6": "Scotland’s medieval Parliament had three groups, called Estates.", "m7": "By 1400, official documents in England were written in English.", "m8": "The Canterbury Tales is about people telling stories on a pilgrimage.", "m9": "York Minster is famous for its stained glass.", "m10": "The Tudor rose is red with a white rose inside.", "t1": "Henry VII was the first Tudor king.", "t2": "Henry VIII married six times."};
 /* ---------- cleaning ---------- */
 const TAGS=['b','strong','i','em','u','s','strike','del','font','span','div','p','br','ul','ol','li','h2','blockquote'];
 DOMPurify.addHook('uponSanitizeAttribute',(n,d)=>{if(d.attrName==='style'){const c=n.style.backgroundColor,a=n.style.textAlign,k=[HRGB.includes(c)&&'background-color: '+c,/^(left|center|right)$/.test(a)&&'text-align: '+a].filter(Boolean).join('; ');k?d.attrValue=k:d.keepAttr=false}
@@ -772,14 +794,14 @@ function show(T,html,base){T.innerHTML=clean(html);blocks(T);lines(T,base)}
 function out(T){if(!T.textContent&&!T.querySelector('li'))return'';const c=T.cloneNode(true);c.querySelectorAll('[dir],[data-b]').forEach(e=>{e.removeAttribute('dir');e.removeAttribute('data-b')});return c.innerHTML}
 
 /* ---------- moving between screens; Android's back button works too ---------- */
-const VIEWS={start:'start',cal:'cal',rec:'rec',lists:'lists',tasks:'tasks',notes:'notes',note:'note',langs:'tongues',gigs:'gigs',gig:'gigv',hub:'hub',list:'list',joke:'jokev',sub:'edit',item:'edit',set:'setv',pick:'pick',stage:'stage',life:'life',study:'study'},CALM=['start','life','cal','lists','notes','langs','gigs','hub','list'];
+const VIEWS={start:'start',cal:'cal',rec:'rec',lists:'lists',tasks:'tasks',notes:'notes',note:'note',langs:'tongues',gigs:'gigs',gig:'gigv',hub:'hub',list:'list',joke:'jokev',sub:'edit',item:'edit',set:'setv',pick:'pick',stage:'stage',life:'life',study:'study',sig:'sigv'},CALM=['start','life','sig','cal','lists','notes','langs','gigs','hub','list'];
 const stack=[{v:'start'}];
 const alive=t=>CALM.includes(t.v)||t.v==='study'||(get(t.id)&&(t.v!=='item'||item(t))&&(t.v!=='sub'||subOf(t)));
 function render(){const t=stack.at(-1);
   if(!alive(t))return leave();
   for(const v of new Set(Object.values(VIEWS)))$(v).hidden=v!==VIEWS[t.v];
-  ({start:drawStart,cal:drawCal,rec:drawRec,lists:drawLists,tasks:drawTasks,notes:drawNotes,note:drawNote,langs:drawLangs,gigs:drawGigs,gig:drawGig,hub:drawHub,list:drawList,joke:drawJoke,sub:drawEdit,item:drawEdit,set:drawSet,pick:drawPick,stage:drawStage,life:drawLife,study:drawStudy})[t.v](t);
-  document.body.dataset.s=t.v;const l=['start','langs','cal','rec','lists','tasks','notes','note','life','study'].includes(t.v)?'':t.v==='joke'||t.v==='sub'?t.ver:t.id?get(t.id).lang:ui.lang;document.body.dataset.l=l;document.querySelectorAll('.ln').forEach(e=>e.textContent=SELF[l]||'');
+  ({start:drawStart,cal:drawCal,rec:drawRec,lists:drawLists,tasks:drawTasks,notes:drawNotes,note:drawNote,langs:drawLangs,gigs:drawGigs,gig:drawGig,hub:drawHub,list:drawList,joke:drawJoke,sub:drawEdit,item:drawEdit,set:drawSet,pick:drawPick,stage:drawStage,life:drawLife,study:drawStudy,sig:drawSignal})[t.v](t);
+  document.body.dataset.s=t.v;const l=['start','langs','cal','rec','lists','tasks','notes','note','life','study','sig'].includes(t.v)?'':t.v==='joke'||t.v==='sub'?t.ver:t.id?get(t.id).lang:ui.lang;document.body.dataset.l=l;document.querySelectorAll('.ln').forEach(e=>e.textContent=SELF[l]||'');
   document.querySelector('meta[name=theme-color]').content=l==='ar'?'#fbe9d9':l?'#dcebfa':'#2d5b87';
   if(t.id)status(!entries.has(t.id)?'':entries.get(t.id).dirty?'Saved on this device':'Saved to Drive')}
 function go(v,p={}){if((v==='set'||v==='gig')&&!p.edit)startFolded(p.id);$('toast').hidden=true;stack.at(-1).y=scroller()?.scrollTop;stack.push({v,...p});history.pushState({d:stack.length-1},'');render();scroller().scrollTop=0}
@@ -1139,12 +1161,12 @@ const near=s=>s===today()?'Today':s===plus(today(),1)?'Tomorrow':s===plus(today(
 const lists=()=>{const m=new Map(LISTS.map(([id,d])=>[id,get(id)||d]));for(const[id,l]of all('list1'))m.set(id,l);return[...m].filter(([,l])=>!l.hidden).sort((a,b)=>(a[1].pos??50)-(b[1].pos??50)||a[1].created-b[1].created)};
 const todos=()=>lists().flatMap(([id,l])=>l.type==='todo'?l.items.filter(i=>i.due&&!i.done).map(i=>({id,i,l})):[]);
 function agenda(d){   // everything on one day, in time order
-  const o=[];for(const[id,p]of all('plan1'))if(p.date===d)o.push({t:p.time,name:p.title.trim()||'Untitled plan',info:p.place.trim(),k:'plan',go(){go('rec',{id})}});
-  for(const[id,g]of all('gig3'))if(g.date===d)o.push({t:g.time,name:gigName(g),info:[g.type&&TYPES[g.type],LANG[g.lang],g.city!=='London'&&g.city,g.mins&&g.mins+' min'].filter(Boolean).join(' · '),k:'gig',tag:'Gig',go(){ui.lang=g.lang;go('gig',{id})}});
-  for(const{id,i,l}of todos())if(i.due===d)o.push({t:'',name:i.text,info:l.name,k:'todo',tag:'To do',go(){go('tasks',{id})}});
-  return o.sort((a,b)=>(a.t||'~').localeCompare(b.t||'~'))}
-const agendaRow=x=>el('button',{className:'ev '+x.k,onclick:x.go},el('time',{textContent:x.t||(x.k==='todo'?'Due':x.k==='gig'?'No time':'All day')}),el('div',{},el('b',{dir:'auto',textContent:x.name}),...(x.info||x.tag?[el('span',{dir:'auto',textContent:[x.tag,x.info].filter(Boolean).join(' · ')})]:[])));
-const busyDays=()=>[...new Set([...all('plan1').map(([,p])=>p.date),...all('gig3').map(([,g])=>g.date),...todos().map(({i})=>i.due)].filter(Boolean))].sort();
+  const o=[];for(const[id,p]of all('plan1'))if(p.date===d)o.push({t:p.time,name:p.title.trim()||'Untitled plan',info:p.place.trim(),k:'mine',go(){go('rec',{id})}});
+  for(const[id,g]of all('gig3'))if(g.date===d)o.push({t:g.time,name:gigName(g),info:[g.type&&TYPES[g.type],LANG[g.lang],g.city!=='London'&&g.city,g.mins&&g.mins+' min'].filter(Boolean).join(' · '),k:'mine',gig:g,tag:'Gig',go(){ui.lang=g.lang;go('gig',{id})}});
+  for(const{id,i,l}of todos())if(i.due===d)o.push({t:'',name:i.text,info:l.name,k:'mine',todo:true,tag:'To do',go(){go('tasks',{id})}});
+  outside(d,o);return o.sort((a,b)=>(a.t||'~').localeCompare(b.t||'~'))}
+const agendaRow=x=>el('button',{className:'ev '+x.k,onclick:x.go},el('time',{textContent:x.t||(x.todo?'Due':x.gig||x.k!=='mine'?'No time':'All day')}),el('div',{},el('b',{dir:'auto',textContent:x.name}),...(x.info||x.tag?[el('span',{dir:'auto',textContent:[x.tag,x.info].filter(Boolean).join(' · ')})]:[])));
+const busyDays=()=>[...new Set([...all('plan1').map(([,p])=>p.date),...all('gig3').map(([,g])=>g.date),...todos().map(({i})=>i.due),...outsideDays()].filter(Boolean))].sort();
 
 /* weather: only the city's position is sent; the last answer is kept for when there's no signal */
 const AT={London:[51.507,-.128],Manchester:[53.483,-2.244],Birmingham:[52.481,-1.899],Leeds:[53.801,-1.549],Liverpool:[53.408,-2.991],Bristol:[51.455,-2.588],Brighton:[50.823,-.137],Edinburgh:[55.953,-3.188],Glasgow:[55.861,-4.250],Cardiff:[51.482,-3.179],Belfast:[54.597,-5.930],Paris:[48.857,2.352],Berlin:[52.520,13.405],Amsterdam:[52.368,4.904],Madrid:[40.417,-3.704],Barcelona:[41.387,2.170],Lisbon:[38.722,-9.139],Brussels:[50.850,4.352],Vienna:[48.208,16.373],Rome:[41.903,12.496],Milan:[45.464,9.190],Dublin:[53.350,-6.260],Stockholm:[59.329,18.069],Copenhagen:[55.676,12.568],Beirut:[33.894,35.502]};
@@ -1221,11 +1243,11 @@ let wide=innerWidth;addEventListener('resize',()=>{if(innerWidth!==wide){wide=in
 const titled=(t,d)=>{const b=el('strong',{});b.innerHTML=svg(d);b.append(el('span',{className:'nm',textContent:t}));return b};
 const ICON={lis:'M4 6.500l1.800 1.800L9 5M4 13l1.800 1.800L9 11.500M12.500 7H20M12.500 13.500H20M4.500 19.500h3M12.500 19.500H20',not:'M11 4.500H6A1.500 1.500 0 0 0 4.500 6v12.500A1.500 1.500 0 0 0 6 20h12a1.500 1.500 0 0 0 1.500-1.500V13M9.500 14.500l.8-3.300L18 3.500l2.500 2.500-7.700 7.700z',jok:'M12 7c-1.800-1.500-4.500-2-8-2v13c3.500 0 6.200.5 8 2 1.800-1.500 4.500-2 8-2V5c-3.500 0-6.200.5-8 2zM12 7v13',gig:'M12 3.500a3 3 0 0 0-3 3V11a3 3 0 0 0 6 0V6.500a3 3 0 0 0-3-3zM5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21M8.500 21h7'};
 function drawToday(){const T=today(),A=agenda(T),late=todos().filter(({i})=>i.due<T),next=!A.length&&busyDays().find(d=>d>T),C=towns(),add=el('button',{className:'go','aria-label':'New plan',onclick(){newRec('plan1',{date:today()})}});add.innerHTML=PLUS;
-  drawMarkets();prices();$('wxbox').replaceChildren(weather('London'));$('wxmore').replaceChildren(...(wxOpen&&wx.London?.now?[weather('London',1)]:[]),...C.slice(1).map(c=>weather(c,wxOpen&&wx[c]?.now)));
+  drawMarkets();prices();sources();$('wxbox').replaceChildren(weather('London'));$('wxmore').replaceChildren(...(wxOpen&&wx.London?.now?[weather('London',1)]:[]),...C.slice(1).map(c=>weather(c,wxOpen&&wx[c]?.now)));
   $('today').replaceChildren(el('div',{className:'hd2'},el('button',{className:'op',onclick(){go('cal')}},titled('Calendar','M4 6.500h16v13H4zM4 10.500h16M8.500 4v4M15.500 4v4'),el('span',{textContent:longDay(T)})),add),
     ...(!ready?[]:A.length?A.map(agendaRow):[el('p',{className:'free',textContent:next?'Nothing planned today. Next up:':'Nothing planned today.'}),...(next?[el('p',{className:'nx',textContent:near(next)}),...agenda(next).slice(0,2).map(agendaRow)]:[])]),
     ...(late.length?[el('button',{className:'late',textContent:`${count(late.length,'to-do')} overdue`,onclick(){go('tasks',{id:late[0].id})}})]:[]))}
-function drawStart(){drawToday();lifeTile();qsize();const L=lists(),left=L.reduce((n,[,l])=>n+(l.type==='todo'||l.name==='To buy'?l.items.filter(i=>!i.done).length:0),0),G=all('gig3'),soon=G.filter(([,g])=>!g.items&&g.date>=today()).length;
+function drawStart(){arrange();drawSig();priceHist();drawToday();lifeTile();qsize();const L=lists(),left=L.reduce((n,[,l])=>n+(l.type==='todo'||l.name==='To buy'?l.items.filter(i=>!i.done).length:0),0),G=all('gig3'),soon=G.filter(([,g])=>!g.items&&g.date>=today()).length;
   const tile=(c,t,s,f)=>el('div',{className:'tile '+c},el('button',{onclick:f},titled(t,ICON[c]),el('span',{textContent:ready?s:'Loading…'})));
   $('d1').replaceChildren(tile('lis','Lists',left?`${left} to do or buy`:count(L.length,'list'),()=>go('lists')),tile('not','Quick notes',all('note1').length?count(all('note1').length,'note'):'Nothing waiting',()=>go('notes')));
   $('d2').replaceChildren(tile('jok','Notebook',`${count(all('set4').length,'set')} · ${count(all('joke3').length,'joke')}`,()=>go('langs',{to:'hub'})),tile('gig','Gigs',soon?`${soon} coming up`:count(G.length,'gig'),()=>go('langs',{to:'gigs'})))}
@@ -1247,14 +1269,16 @@ for(const l of['ar','en'])$('q'+l).onclick=()=>{ui.lang=l;saveUi();if(!$('qn').v
 const cal={mode:store.get('cn-cal')||'days',day:'',month:'',past:false};
 function drawCal(){const T=today();if(!cal.day)cal.day=T;if(!cal.month)cal.month=cal.day.slice(0,7);
   $('cmode').replaceChildren(...seg({days:'Day list',month:'Month'},cal.mode,k=>{cal.mode=k;store.set('cn-cal',k);if(k==='month')cal.month=cal.day.slice(0,7);render()}));
-  const D=busyDays(),set=new Set(D),o=[];
+  const off=store.get('cn-calf')||[],seen=d=>agenda(d).filter(x=>!off.includes(x.k)),D=busyDays().filter(d=>!off.length||seen(d).length),set=new Set(D),o=[el('div',{className:'kinds',role:'group','aria-label':'Show or hide'},...Object.entries(CK).map(([k,n])=>el('button',{className:k,'aria-pressed':!off.includes(k),textContent:n,onclick(){store.set('cn-calf',off.includes(k)?off.filter(x=>x!==k):[...off,k]);render()}})))];
   if(cal.mode==='days'){const before=D.filter(d=>d<T),show=[...(cal.past?before:[]),...new Set([T,...D.filter(d=>d>T)])];
     if(before.length)o.push(el('button',{className:'plain',textContent:cal.past?'Hide earlier days':'Show earlier days',onclick(){cal.past=!cal.past;render()}}));
-    for(const d of show){const A=agenda(d);o.push(el('h2',{className:'grp'+(d===T?' now':''),textContent:d===T||d===plus(T,1)?`${near(d)}, ${day(d)}`:longDay(d)}),...(A.length?A.map(agendaRow):[el('p',{className:'free',textContent:'Nothing planned.'})]))}
+    for(const d of show){const A=seen(d);o.push(el('h2',{className:'grp'+(d===T?' now':''),textContent:d===T||d===plus(T,1)?`${near(d)}, ${day(d)}`:longDay(d)}),...(A.length?A.map(agendaRow):[el('p',{className:'free',textContent:'Nothing planned.'})]))}
   }else{const[y,m]=cal.month.split('-').map(Number),first=new Date(y,m-1,1),n=new Date(y,m,0).getDate(),lead=(first.getDay()+6)%7,move=k=>{const d=new Date(y,m-1+k,1);cal.month=ymd(d).slice(0,7);cal.day=cal.month===T.slice(0,7)?T:cal.month+'-01';render()};
     o.push(el('div',{className:'mh'},el('button',{textContent:'‹','aria-label':'Previous month',onclick(){move(-1)}}),el('b',{textContent:first.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}),el('button',{textContent:'›','aria-label':'Next month',onclick(){move(1)}})),
-      el('div',{className:'mg'},...['M','T','W','T','F','S','S'].map(x=>el('span',{textContent:x,'aria-hidden':'true'})),...Array.from({length:lead},()=>el('i')),...Array.from({length:n},(_,k)=>{const d=`${cal.month}-${pad(k+1)}`,kinds=set.has(d)?[...new Set(agenda(d).map(x=>x.k))]:[];return el('button',{className:d===T?'now':'','aria-pressed':d===cal.day,'aria-label':longDay(d)+(kinds.length?', has plans':''),onclick(){cal.day=d;render()}},String(k+1),el('span',{className:'dots'},...kinds.map(x=>el('i',{className:x}))))})),
-      el('h2',{className:'grp',textContent:longDay(cal.day)}),...(agenda(cal.day).length?agenda(cal.day).map(agendaRow):[el('p',{className:'free',textContent:'Nothing planned.'})]))}
+      el('div',{className:'mg'},...['M','T','W','T','F','S','S'].map(x=>el('span',{textContent:x,'aria-hidden':'true'})),...Array.from({length:lead},()=>el('i')),...Array.from({length:n},(_,k)=>{const d=`${cal.month}-${pad(k+1)}`,kinds=set.has(d)?[...new Set(seen(d).map(x=>x.k))]:[];return el('button',{className:d===T?'now':'','aria-pressed':d===cal.day,'aria-label':longDay(d)+(kinds.length?', has plans':''),onclick(){cal.day=d;render()}},String(k+1),el('span',{className:'dots'},...kinds.map(x=>el('i',{className:x}))))})),
+      el('h2',{className:'grp',textContent:longDay(cal.day)}),...(seen(cal.day).length?seen(cal.day).map(agendaRow):[el('p',{className:'free',textContent:'Nothing planned.'})]))}
+  const bad=gcMsg||c3Msg||(meta_.cal?.need?'Google Calendar needs reconnecting.':'');
+  o.push(el('div',{className:'srcs'},el('p',{className:'hint2',textContent:bad||[meta_.cal?.on?`Google Calendar: ${ago(gc.at).toLowerCase()}`:'Google Calendar isn’t connected',settings.cf3?`CF3 Hub: ${ago(c3.at).toLowerCase()}`:'CF3 Hub isn’t connected'].join('. ')+'.'}),el('button',{className:'plain',textContent:'Connections',onclick:linksSheet})));sources();
   $('crows').replaceChildren(...o)}
 $('cnew').onclick=()=>newRec('plan1',{date:cal.mode==='month'?cal.day:today()});
 
@@ -1334,29 +1358,30 @@ $('done').onclick=()=>{if($('addname').value.trim())$('add').requestSubmit();$('
 $('dlg').onclose=()=>{const t=stack.at(-1);t.v==='joke'?jokeInfo(t):render()};
 
 /* ---------- markets: Google Finance prices, read from a small sheet this app keeps in Drive ---------- */
-const MK={spx:['S&P 500','',0],ndx:['Nasdaq 100','',0],ftse:['FTSE 100','',0],oil:['Brent oil fund','$',2],gold:['Gold','$',0],btc:['Bitcoin','$',0],gbp:['GBP / USD','',4],eur:['EUR / USD','',4]};
+const MK={spx:['S&P 500','',0],ndx:['Nasdaq 100','',0],ftse:['FTSE 100','',0],oil:['Brent oil fund','$',2],gold:['Gold','$',0],btc:['Bitcoin','$',0],eth:['Ethereum','$',0],gbp:['GBP / USD','',4],eur:['EUR / USD','',4]};
 const MSHEET=(()=>{const g=(s,x)=>`GOOGLEFINANCE("${s}"${x?`,${x}`:''})`,t=f=>`=TO_TEXT(ROUND(${f}))`,row=(k,s,chg)=>[k,t(`${g(s)}*10000`),t(chg)],
     own=(k,s)=>row(k,s,`${g(s,'"changepct"')}*10000`),fx=(k,s)=>{const back=n=>`INDEX(${g(s,`"price",TODAY()-${n}`)},2,2)`;return row(k,s,`(${g(s)}/IFERROR(${back(1)},${back(2)})-1)*1000000`)};
-  return[['Prices for Salam Hub. Please leave this sheet as it is.','',''],own('spx','INDEXSP:.INX'),own('ndx','INDEXNASDAQ:NDX'),own('ftse','INDEXFTSE:UKX'),own('oil','NYSEARCA:BNO'),own('gld','NYSEARCA:GLD'),fx('btc','CURRENCY:BTCUSD'),fx('gbp','CURRENCY:GBPUSD'),fx('eur','CURRENCY:EURUSD')].map(r=>r.map(x=>`"${x.replace(/"/g,'""')}"`).join(',')).join('\r\n')})();
+  return[['Prices for Salam Hub. Please leave this sheet as it is.','',''],own('spx','INDEXSP:.INX'),own('ndx','INDEXNASDAQ:NDX'),own('ftse','INDEXFTSE:UKX'),own('oil','NYSEARCA:BNO'),own('gld','NYSEARCA:GLD'),fx('btc','CURRENCY:BTCUSD'),fx('eth','CURRENCY:ETHUSD'),fx('gbp','CURRENCY:GBPUSD'),fx('eur','CURRENCY:EURUSD')].map(r=>r.map(x=>`"${x.replace(/"/g,'""')}"`).join(',')).join('\r\n')})();
 let mk=store.get('cn-mk')||{v:{}},mkp=store.get('cn-mkp')||{order:[],off:[]},asked=0,askedGold=0,tries=0;
 const five=300000;
-async function sheetId(){
-  const known=store.get('cn-mks');if(known)return known;
-  const q=encodeURIComponent(`appProperties has { key='app' and value='${APP}-markets1' } and trashed=false`),l=await J(`drive/v3/files?q=${q}&fields=files(id)&orderBy=createdTime`);let id=l.files[0]?.id;
-  if(!id){const b='cn'+uid(),m={name:'Market prices',mimeType:'application/vnd.google-apps.spreadsheet',parents:[meta_.folder],appProperties:{app:APP+'-markets1'}};
-    id=(await J('upload/drive/v3/files?uploadType=multipart&fields=id',{method:'POST',headers:{'Content-Type':'multipart/related; boundary='+b},body:`--${b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(m)}\r\n--${b}\r\nContent-Type: text/csv\r\n\r\n${MSHEET}\r\n--${b}--`})).id}
-  store.set('cn-mks',id);return id}
+async function sheetId(kind,name,csv){   // finds or makes one of this app's own sheets
+  const key='cn-s-'+kind,known=store.get(key);if(known)return known;
+  const find=async k=>(await J(`drive/v3/files?q=${encodeURIComponent(`appProperties has { key='app' and value='${APP}-${k}' } and trashed=false`)}&fields=files(id)&orderBy=createdTime`)).files;let id=(await find(kind))[0]?.id;
+  if(!id){const b='cn'+uid(),m={name,mimeType:'application/vnd.google-apps.spreadsheet',parents:[meta_.folder],appProperties:{app:APP+'-'+kind}};
+    id=(await J('upload/drive/v3/files?uploadType=multipart&fields=id',{method:'POST',headers:{'Content-Type':'multipart/related; boundary='+b},body:`--${b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(m)}\r\n--${b}\r\nContent-Type: text/csv\r\n\r\n${csv}\r\n--${b}--`})).id;
+    if(kind==='markets2')for(const f of await find('markets1'))await J(`drive/v3/files/${f.id}?fields=id`,{method:'PATCH',...body({trashed:true})}).catch(()=>{})}   // the older price sheet is replaced
+  store.set(key,id);return id}
 async function prices(){
   if(document.hidden||!navigator.onLine)return;const now=Date.now();
   if(now-askedGold>five&&!(now-(mk.gat||0)<five)){askedGold=now;
     fetch('https://xaus.com/api/v1/spot',{signal:AbortSignal.timeout(12000)}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{const p=+d.spot_usd_oz;if(p>0){mk.gold=p;mk.gat=Date.now();store.set('cn-mk',mk);drawMarkets()}}).catch(()=>{})}
-  if(!live()||!meta_.folder||now-asked<five||now-(mk.at||0)<five)return;asked=now;
-  try{const id=await sheetId(),t=await(await api(`drive/v3/files/${id}/export?mimeType=text%2Fcsv`)).text();let n=0;
+  if(!live()||!meta_.folder||now-asked<five||now-(mk.at||0)<five&&mk.v.eth)return;asked=now;
+  try{const id=await sheetId('markets2','Market prices',MSHEET),t=await(await api(`drive/v3/files/${id}/export?mimeType=text%2Fcsv`)).text();let n=0;
     for(const r of t.split(/\r?\n/)){const[k,p,c]=r.split(',').map(x=>x.replace(/^"|"$/g,'').trim());if(!/^-?\d+$/.test(p||'')||!(+p>0))continue;mk.v[k]=[+p/10000,/^-?\d+$/.test(c)?+c/10000:null];n++}
     if(n){mk.at=Date.now();store.set('cn-mk',mk)}
-    if(n<6&&tries++<5){mk.at=0;setTimeout(()=>{asked=0;prices()},6000*tries)}else if(n>=6)tries=0;   // a new sheet takes a few seconds to fill in
-    drawMarkets()}
-  catch(e){if(e?.code===404)store.set('cn-mks',null);if(e?.auth)banner()}}
+    if((n<7||!mk.v.eth)&&tries++<5){mk.at=0;setTimeout(()=>{asked=0;prices()},6000*tries)}else if(n>=7)tries=0;   // a new sheet takes a few seconds to fill in
+    drawMarkets();if(stack.at(-1).v==='start')drawSig()}
+  catch(e){if(e?.code===404)store.set('cn-s-markets2',null);if(e?.auth)banner()}}
 const money=(k,x)=>{const[,s,d]=MK[k];return s+x.toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d})};
 const mOrder=()=>[...mkp.order.filter(k=>MK[k]),...Object.keys(MK).filter(k=>!mkp.order.includes(k))];
 const quote=k=>k!=='gold'?mk.v[k]:mk.gold?[mk.gold,mk.v.gld?.[1]??null]:null;
@@ -1374,8 +1399,10 @@ const LIFE='life-uk',lesson=id=>LESSONS.find(l=>l.id===id),shuffle=a=>{a=[...a];
 const daysApart=(a,b)=>Math.round((dateOf(b)-dateOf(a))/864e5);
 function lifeNow(){const d=get(LIFE);if(!d?.start)return null;const left=LESSONS.filter(l=>!d.done[l.id]),n=LESSONS.length-left.length,days=Math.max(1,daysApart(d.start,today())+1);
   return{d,left,n,days,due:left.slice(0,Math.max(0,days-n)),again:Object.entries(d.redo).filter(([id,r])=>r.s<2&&r.due<=today()&&lesson(id)).map(([id])=>id)}}
-function lifeTile(){const s=ready&&lifeNow(),b=$('lifebox');b.innerHTML=svg('M12 4L2.500 8.500 12 13l9.500-4.500zM6 10.500V16c1.600 1.500 3.700 2.200 6 2.200s4.400-.7 6-2.200v-5.500M21.500 8.500V14');
-  b.append(el('span',{},el('strong',{textContent:'Life in the UK'}),!ready?'Loading…':!s?'Start one short lesson a day':s.due.length?`${count(s.due.length,'lesson')} to do`:s.again.length?`Done for today. ${count(s.again.length,'question')} to review`:!s.left.length?'All lessons done':'Done for today'),s&&s.due.length?el('em',{textContent:s.due.length}):'');b.onclick=()=>go('life')}
+function lifeTile(){const s=ready&&lifeNow(),b=$('lifebox'),T=today(),doneAt=s?Object.entries(s.d.done).filter(([id,v])=>lesson(id)&&ymd(new Date(v.t))===T).sort((x,y)=>y[1].t-x[1].t)[0]?.[0]:null;b.innerHTML=svg('M12 4L2.500 8.500 12 13l9.500-4.500zM6 10.500V16c1.600 1.500 3.700 2.200 6 2.200s4.400-.7 6-2.200v-5.500M21.500 8.500V14');
+  const red=!!s&&s.due.length>0&&!doneAt,x=!ready?null:!s?LESSONS[0]:red?s.due[0]:lesson(doneAt)||s.due[0]||[...LESSONS].reverse().find(l=>s.d.done[l.id])||LESSONS[0];
+  const note=!ready?'Loading…':!s?'Tap to start one short lesson a day':red?'Not done today':s.due.length?`Done today. ${count(s.due.length,'lesson')} still waiting`:s.again.length?`Done for today. ${count(s.again.length,'question')} to review`:!s.left.length?'All lessons done':'Done for today';
+  b.className=red?'red':'';b.append(el('span',{},el('small',{textContent:'Life in the UK'}),...(x?[el('strong',{textContent:x.title}),el('span',{textContent:FACTS[x.id]})]:[]),el('span',{className:'st8',textContent:note})),s&&s.due.length?el('em',{textContent:s.due.length,'aria-label':count(s.due.length,'lesson')+' waiting'}):'');b.onclick=()=>go('life')}
 function startLife(){queue(LIFE,norm({kind:'life1',start:today(),...stamp()}));
   if(today()<'2027-04-05'&&!get('life-book'))queue('life-book',norm({kind:'plan1',title:'Life in the UK test: check GOV.UK for changes, then book',date:'2027-04-05',notes:'Take it in May if you can, so there is time for a second try. Check which ID you need to bring.',...stamp()}));
   study('daily')}
@@ -1422,8 +1449,173 @@ function drawStudy(t){const o=[],c=t.Q[t.at],L=c&&lesson(c.id),mock=t.mode==='mo
   if(c.shown)o.push(el('p',{className:'verdict '+(c.ok?'yes':'no'),textContent:c.ok?'That’s right':'Not quite'}),el('p',{className:'why',textContent:q.why+(c.ok?'':' This one will come back in 3 days.')}),el('p',{className:'body small',textContent:L.text}),src(L),btn(t.at+1<t.Q.length?'Next':'Finish',next));
   $('strows').replaceChildren(...o)}
 
+const date=x=>/^\d{4}-\d\d-\d\d$/.test(x)?x:'',hm=x=>/^([01]\d|2[0-3]):[0-5]\d$/.test(x)?x:'';
+/* ---------- calendar sources: Google Calendar and CF3 Hub, both view-only ---------- */
+const CSCOPE='https://www.googleapis.com/auth/calendar.events.readonly';
+let ctok=store.get('cn-ctok'),gc=store.get('cn-gcal')||{at:0,items:[]},c3=store.get('cn-cf3')||{at:0,items:[]},gcTry=0,c3Try=0,gcMsg='',c3Msg='';
+const calLive=()=>!!ctok&&ctok.exp>Date.now()+30000,ten=600000;
+const saveSet=p=>{settings={...settings,...p};queue(SET,settings)};
+function connectCal(quiet){
+  if(!navigator.onLine)return toast('You’re offline. Try again when you have signal.');
+  const state='cal-'+uid()+uid();store.set('cn-state',state);
+  const p=new URLSearchParams({client_id:client(),redirect_uri:home(),response_type:'token',scope:CSCOPE,state,prompt:quiet?'none':'select_account'});if(quiet&&meta_.cal?.email)p.set('login_hint',meta_.cal.email);
+  location.assign('https://accounts.google.com/o/oauth2/v2/auth?'+p)}
+function calQuiet(){   // a fresh pass for the calendar, at most every few hours and never in the middle of something
+  if(!meta_.cal?.on||meta_.cal.need||calLive()||!live()||stack.length>1||!navigator.onLine||$('dlg').open||$('set').open||$('sheet').open||$('qn').value||Date.now()-gc.at<108e5||Date.now()-(store.get('cn-cquiet')||0)<18e5||[...entries.values()].some(e=>e.dirty)||busy)return;
+  store.set('cn-cquiet',Date.now());connectCal(true)}
+const hmOf=d=>pad(d.getHours())+':'+pad(d.getMinutes());
+function fromGoogle(x){   // one Google event becomes one row on each day it covers
+  if(x.status==='cancelled'||x.eventType==='workingLocation'||x.attendees?.some(a=>a.self&&a.responseStatus==='declined'))return null;
+  const s=x.start||{},e=x.end||{},o={id:str(x.id),name:str(x.summary).trim()||'Busy',place:str(x.location),url:str(x.htmlLink),mail:x.eventType==='fromGmail'};
+  if(s.date)return{...o,from:s.date,to:e.date&&e.date>s.date?plus(e.date,-1):s.date,t:'',end:''};
+  if(!s.dateTime)return null;const a=new Date(s.dateTime),b=new Date(e.dateTime||s.dateTime);if(isNaN(a)||isNaN(b))return null;
+  const last=b>a?new Date(b-1):a;return{...o,from:ymd(a),to:ymd(last),t:hmOf(a),end:hmOf(b)}}
+async function googleCal(force){
+  if(!meta_.cal?.on||!calLive()||!navigator.onLine||!force&&(Date.now()-gc.at<ten||Date.now()-gcTry<60000))return;gcTry=Date.now();
+  try{const A=new Date(),from=new Date(A.getFullYear(),A.getMonth()-2,1),to=new Date(A.getFullYear()+1,A.getMonth()+1,1),items=[];let pg='',who='';
+    for(let i=0;i<6;i++){const q=new URLSearchParams({timeMin:from.toISOString(),timeMax:to.toISOString(),singleEvents:'true',orderBy:'startTime',maxResults:'500',fields:'summary,nextPageToken,items(id,status,summary,location,start,end,eventType,htmlLink,attendees(self,responseStatus))',...(pg?{pageToken:pg}:{})});
+      const r=await fetch(G+'calendar/v3/calendars/primary/events?'+q,{headers:{Authorization:'Bearer '+ctok.t},signal:AbortSignal.timeout(20000)});
+      if(r.status===401){ctok=null;store.set('cn-ctok',null);return calChanged()}
+      if(!r.ok){let m='';try{m=(await r.json()).error?.message||''}catch{}throw{code:r.status,m}}
+      const d=await r.json();who=d.summary||who;for(const x of arr(d.items)){const e=fromGoogle(x);if(e)items.push(e)}pg=d.nextPageToken;if(!pg)break}
+    gc={at:Date.now(),items};store.set('cn-gcal',gc);gcMsg='';if(/@/.test(who)&&meta_.cal){meta_.cal.email=who;saveMeta()}}
+  catch(e){gcMsg=e?.code===403?/not been used|disabled/i.test(e.m)?'The Google Calendar API isn’t switched on yet in your Google Cloud project.':'Google refused to share this calendar.':'Couldn’t reach Google Calendar. It will try again.'}
+  calChanged()}
+const splitLink=s=>{try{const u=new URL(s.trim()),key=u.hash.slice(1);return u.protocol==='https:'&&key.length>=16?{url:u.origin+u.pathname,key}:null}catch{return null}};
+async function cf3Cal(force){
+  const L=splitLink(str(settings.cf3));if(!L||!navigator.onLine||!force&&(Date.now()-c3.at<ten||Date.now()-c3Try<60000))return;c3Try=Date.now();
+  try{const r=await fetch(L.url,{headers:{Authorization:'Bearer '+L.key},signal:AbortSignal.timeout(20000),credentials:'omit'});if(!r.ok)throw{code:r.status};
+    const d=await r.json();if(!Array.isArray(d.events))throw 0;
+    c3={at:Date.now(),items:d.events.map(x=>({id:str(x.id),from:date(x.date),name:str(x.title).trim()||'CF3 event',type:str(x.type),venue:str(x.venue),address:str(x.address),doors:hm(x.doors),show:hm(x.show),status:str(x.status),role:['host','act'].includes(x.role)?x.role:''})).filter(x=>x.from)};store.set('cn-cf3',c3);c3Msg=''}
+  catch(e){c3Msg=e?.code===401||e?.code===403?'CF3 Hub didn’t accept this link. Ask for a new one.':'Couldn’t reach CF3 Hub. It will try again.'}
+  calChanged()}
+const sources=force=>{googleCal(force);cf3Cal(force)};
+function calChanged(){const v=stack.at(-1).v;if(v==='start')drawToday();else if(v==='cal')drawCal();if($('sheet').open&&$('sheet').dataset.k==='links')linksSheet()}
+const vwords=s=>fold(s).split(/[^\p{L}\d]+/u).filter(w=>w.length>3&&!['comedy','club','open','night','london','stand'].includes(w));
+const CK={cf3:'CF3',cfme:'CF3, I’m performing',mine:'Personal'};
+function outside(d,o){   // adds the day's CF3 and Google events, and folds a gig logged here into its CF3 event
+  const gone=settings.hide||[];
+  for(const x of c3.items)if(x.from===d&&!gone.includes('c'+x.id)){const t=x.doors||x.show,w=vwords(x.venue),i=o.findIndex(y=>y.gig&&(w.some(z=>vwords(y.gig.venue).includes(z))||y.t&&[x.doors,x.show].includes(y.t)));
+    const own=i>=0?o.splice(i,1)[0]:null,me=x.role||own;
+    o.push({t,name:x.name,k:me?'cfme':'cf3',tag:x.role==='host'?'CF3, you’re hosting':me?'CF3, you’re performing':'CF3',info:[x.status,x.venue].filter(Boolean).join(' · '),go(){cf3Sheet(x,own)}})}
+  for(const x of gc.items)if(x.from<=d&&x.to>=d&&!gone.includes('g'+x.id))o.push({t:x.from===d?x.t:'',name:x.name,k:'mine',info:x.place.split(',')[0].trim(),tag:x.from!==x.to?`Until ${day(x.to)}`:'',go(){googleSheet(x)}})}
+const outsideDays=()=>{const S=new Set(),gone=settings.hide||[];for(const x of c3.items)if(!gone.includes('c'+x.id))S.add(x.from);
+  for(const x of gc.items)if(!gone.includes('g'+x.id)){let d=x.from;for(let i=0;i<60&&d<=x.to;i++,d=plus(d,1))S.add(d)}return[...S]};
+const fact=(a,b)=>b?[el('p',{className:'kv'},el('span',{textContent:a}),el('b',{dir:'auto',textContent:b}))]:[];
+function infoSheet(k,name,rows,note,id,...more){const s=$('sheet');s.dataset.k='';s.replaceChildren(el('p',{className:'tagk '+k,textContent:CK[k]}),el('h2',{dir:'auto',textContent:name}),...rows.flat(),el('p',{className:'hint2',textContent:note}),...more,
+  el('div',{className:'two'},el('button',{className:'alt',textContent:'Hide from calendar',onclick(){s.close();const was=settings.hide||[];saveSet({hide:[...was,id]});render();toast('Hidden',()=>{saveSet({hide:(settings.hide||[]).filter(x=>x!==id)});render()})}}),el('button',{className:'go',textContent:'Close',onclick(){s.close()}})));s.showModal()}
+const when=(a,b)=>a&&b&&a!==b?`${a} to ${b}`:a;
+const cf3Sheet=(x,own)=>infoSheet(x.role||own?'cfme':'cf3',x.name,[fact('Status',x.status||'Not set'),fact('Date',longDay(x.from)),fact('Doors',x.doors),fact('Show',x.show),fact('Type',x.type),fact('Venue',[x.venue,x.address].filter(Boolean).join(', ')),fact('You',x.role==='host'?'Hosting':x.role||own?'Performing':'Not in the line-up')],'From CF3 Hub. Make changes there.','c'+x.id,...(own?[el('button',{className:'go wide',style:'margin-bottom:10px',textContent:'Open my gig',onclick(){$('sheet').close();own.go()}})]:[]));
+const googleSheet=x=>infoSheet('mine',x.name,[fact('Date',x.from===x.to?longDay(x.from):`${longDay(x.from)} to ${longDay(x.to)}`),fact('Time',when(x.t,x.end)||'All day'),fact('Place',x.place)],x.mail?'Google added this from an email. Make changes in Google Calendar.':'From your Google Calendar. Make changes there.','g'+x.id,...(safe(x.url)?[el('a',{className:'golink',href:safe(x.url),target:'_blank',rel:'noopener',textContent:'Open in Google Calendar'})]:[]));
+const ago=t=>t?'Updated '+new Date(t).toLocaleString('en-GB',{...(Date.now()-t>864e5?{day:'numeric',month:'short'}:{}),hour:'2-digit',minute:'2-digit'}):'Not updated yet';
+function linksSheet(){const s=$('sheet'),on=meta_.cal?.on,L=settings.cf3,inp=el('input',{id:'cf3in',placeholder:'https://…','aria-label':'Private link from CF3 Hub',autocomplete:'off',autocapitalize:'off',spellcheck:false}),hid=(settings.hide||[]).length,was=$('cf3in')?.value;if(was)inp.value=was;
+  s.dataset.k='links';s.replaceChildren(el('h2',{textContent:'Calendar connections'}),
+    el('h3',{textContent:'Google Calendar'}),el('p',{className:'hint2',textContent:gcMsg||(!on?'Shows what’s on your Google Calendar, including bookings Google finds in your Gmail. This app can only look, and never sees your emails.':meta_.cal.need||!calLive()&&Date.now()-gc.at>108e5?`Needs reconnecting${meta_.cal.email?' as '+meta_.cal.email:''}. ${ago(gc.at)}.`:`Connected${meta_.cal.email?' as '+meta_.cal.email:''}. ${ago(gc.at)}.`)}),
+    el('div',{className:'two'},el('button',{className:on&&calLive()?'alt':'go',textContent:!on?'Connect calendar':calLive()?'Update now':'Reconnect',onclick(){on&&calLive()?googleCal(true):connectCal()}}),...(on?[el('button',{className:'alt',textContent:'Disconnect',onclick(){delete meta_.cal;saveMeta();ctok=null;store.set('cn-ctok',null);gc={at:0,items:[]};store.set('cn-gcal',gc);gcMsg='';linksSheet();render()}})]:[])),
+    el('h3',{textContent:'CF3 Hub'}),el('p',{className:'hint2',textContent:c3Msg||(L?`Connected. ${ago(c3.at)}.`:'Paste the private link from CF3 Hub. It’s saved in your own Drive, so you only do this once.')}),
+    ...(L?[el('div',{className:'two'},el('button',{className:'alt',textContent:'Update now',onclick(){cf3Cal(true)}}),el('button',{className:'alt',textContent:'Remove link',onclick(){saveSet({cf3:''});c3={at:0,items:[]};store.set('cn-cf3',c3);c3Msg='';linksSheet();render()}}))]
+      :[inp,el('button',{className:'go wide',style:'margin-top:8px',textContent:'Save link',onclick(){const v=inp.value.trim();if(!splitLink(v)){c3Msg='That doesn’t look like the full link. It starts with https:// and has a # near the end.';return linksSheet()}inp.value='';c3Msg='Checking…';saveSet({cf3:v});linksSheet();cf3Cal(true)}})]),
+    ...(hid?[el('button',{className:'alt wide',style:'margin-top:16px',textContent:`Show ${count(hid,'hidden event')} again`,onclick(){saveSet({hide:[]});linksSheet();render()}})]:[]),
+    el('button',{className:'wide',style:'margin-top:10px',textContent:'Close',onclick(){s.close()}}));if(!s.open)s.showModal()}
+$('links').onclick=()=>{$('set').close();linksSheet()};
+$('sheet').addEventListener('close',()=>{$('sheet').dataset.k=''});
+
+/* ---------- main page: press, hold and drag to rearrange ---------- */
+const BLK={wx:'Weather',quick:'Quick note',mk:'Markets',sig:'Crypto signals',today:'Calendar',life:'Life in the UK',notes:'Notes',comedy:'Comedy'};
+const blk=k=>$('home').querySelector(`[data-b="${k}"]`),homeNow=()=>[...$('home').children].map(x=>x.dataset.b);
+const homeOrder=()=>{const o=arr(settings.home).filter(k=>BLK[k]);Object.keys(BLK).forEach((k,i,A)=>{if(!o.includes(k)){const p=o.indexOf(A[i-1]);o.splice(p+1,0,k)}});return[...new Set(o)]};
+let dg=null;
+function arrange(){if(dg)return;const o=homeOrder();if(o.join()!==homeNow().join())for(const k of o)$('home').append(blk(k));for(const[k,id]of[['notes','d1'],['comedy','d2']])$(id).classList.toggle('flip',!!settings.flip?.[k])}
+const saveHome=p=>saveSet({home:homeOrder(),flip:settings.flip||{},...p,homeAt:Date.now()});
+function homeSheet(){const s=$('sheet'),rows=el('div'),paint=()=>{const o=homeOrder();rows.replaceChildren(...o.map((k,i)=>el('div',{className:'mrow'},el('label',{textContent:BLK[k]}),el('button',{textContent:'↑','aria-label':`Move ${BLK[k]} up`,disabled:!i,onclick(){[o[i-1],o[i]]=[o[i],o[i-1]];saveHome({home:o});paint();arrange()}}))))};paint();
+  s.replaceChildren(el('h2',{textContent:'Arrange main page'}),el('p',{className:'hint2',textContent:'You can also press and hold a box on the main page, then drag it. The order is the same on all your devices.'}),rows,el('div',{className:'two',style:'margin-top:14px'},el('button',{className:'alt',textContent:'Reset layout',onclick(){saveHome({home:Object.keys(BLK),flip:{}});paint();arrange()}}),el('button',{className:'go',textContent:'Done',onclick(){s.close()}})));s.showModal()}
+$('arr').onclick=()=>{$('set').close();homeSheet()};
+{const H=$('home'),HOLD=420;let wait=0;
+  const lift=()=>{const d=dg;if(!d||d.on)return;d.on=true;d.b.classList.add('lift');H.classList.add('moving');navigator.vibrate?.(25);try{d.b.setPointerCapture(d.pid)}catch{}loop()};
+  const place=()=>{const d=dg;d.b.style.transform='';const r=d.b.getBoundingClientRect();let y=d.y-d.grab,top=y,bot=y+r.height;
+    const mid=e=>{const q=e.getBoundingClientRect();return q.top+q.height/2};let way=0;
+    for(let i=0;i<H.children.length;i++){const p=d.b.previousElementSibling,n=d.b.nextElementSibling;if(way<1&&p&&top<mid(p)){p.before(d.b);way=-1}else if(way>-1&&n&&bot>mid(n)){n.after(d.b);way=1}else break}
+    d.b.style.transform=`translateY(${y-d.b.getBoundingClientRect().top}px)`};
+  const loop=()=>{if(!dg?.on)return;const box=scroller(),r=box.getBoundingClientRect(),k=dg.y<r.top+70?-9:dg.y>r.bottom-70?9:0;if(k){box.scrollTop+=k;place()}requestAnimationFrame(loop)};
+  const end=save=>{clearTimeout(wait);const d=dg;dg=null;if(!d?.on)return;d.b.classList.remove('lift');d.b.style.transform='';H.classList.remove('moving');
+    const stop=e=>{e.preventDefault();e.stopPropagation()};addEventListener('click',stop,true);setTimeout(()=>removeEventListener('click',stop,true),350);
+    if(save&&homeNow().join()!==d.was)saveHome({home:homeNow()});arrange()};
+  H.addEventListener('pointerdown',e=>{if(e.button||dg||!e.isPrimary||e.target.closest('textarea,input,a,.plot,.dayz,.bs'))return;const b=e.target.closest('.blk');if(!b)return;
+    dg={b,pid:e.pointerId,x:e.clientX,x0:e.clientX,y:e.clientY,y0:e.clientY,grab:e.clientY-b.getBoundingClientRect().top,was:homeNow().join(),tile:e.target.closest('.tile'),mouse:e.pointerType==='mouse'};wait=setTimeout(lift,HOLD)});
+  addEventListener('pointermove',e=>{const d=dg;if(!d||e.pointerId!==d.pid)return;d.x=e.clientX;d.y=e.clientY;const dx=d.x-d.x0,dy=d.y-d.y0;
+    if(!d.on){if(Math.hypot(dx,dy)>9){if(d.mouse)lift();else{clearTimeout(wait);dg=null}}if(!dg?.on)return}
+    if(d.tile&&Math.abs(dx)>70&&Math.abs(dx)>2*Math.abs(dy)){const k=d.b.dataset.b,right=d.tile===d.tile.parentNode.children[settings.flip?.[k]?0:1];d.tile=null;if(right?dx<0:dx>0){saveHome({flip:{...settings.flip,[k]:!settings.flip?.[k]}});return end(false)}}
+    place()});
+  addEventListener('pointerup',e=>{if(dg&&e.pointerId===dg.pid)end(true)});addEventListener('pointercancel',e=>{if(dg&&e.pointerId===dg.pid)end(true)});
+  H.addEventListener('touchmove',e=>{if(dg?.on)e.preventDefault()},{passive:false});
+  H.addEventListener('contextmenu',e=>{if(!e.target.closest('textarea,a'))e.preventDefault()});H.addEventListener('dragstart',e=>e.preventDefault())}
+
+/* ---------- crypto signals: the daily trend, from closing prices ---------- */
+const COIN={BTC:{name:'Bitcoin',mk:'btc'},ETH:{name:'Ethereum',mk:'eth'}},HIST=[...['BTC','ETH'].map(c=>`=ARRAYFORMULA(IFERROR(TO_TEXT(ROUND(GOOGLEFINANCE("CURRENCY:${c}USD","price",DATE(2022,10,1),TODAY()+1,"DAILY")*10000)),""))`)].map(f=>`"${f.replace(/"/g,'""')}",""`).join(',');
+const PAST={BTC:{from:'March 2020',sig:13050,hold:7320,sf:44,hf:77,y:{2018:[-18,-74],2019:[57,94],2020:[163,304],2021:[46,60],2022:[0,-64],2023:[90,156],2024:[65,121],2025:[-8,-6],2026:[10,-44]}},
+  ETH:{from:'March 2020',sig:16150,hold:11500,sf:50,hf:79,y:{2018:[8,-82],2019:[46,-2],2020:[204,475],2021:[177,399],2022:[-3,-68],2023:[25,91],2024:[16,46],2025:[37,-11],2026:[9,-46]}}};
+const LIVE0='2026-12-31',FEE=.0025;
+let hist=store.get('cn-hist')||{at:0},mood=store.get('cn-mood'),mine=store.get('cn-mine'),hTry=0,hN=0,xTry=0,an={};
+async function priceHist(){
+  if(document.hidden||!navigator.onLine)return;const now=Date.now(),T=new Date().toISOString().slice(0,10);
+  if(now-xTry>ten){xTry=now;const get_=u=>fetch(u,{signal:AbortSignal.timeout(15000)}).then(r=>r.ok?r.json():Promise.reject());
+    if(!(now-mood?.at<36e5*3))get_('https://api.alternative.me/fng/?limit=1').then(d=>{const v=+d.data[0].value;if(v>=0&&v<=100){mood={at:Date.now(),v};store.set('cn-mood',mood);sigChanged()}}).catch(()=>{});
+    if(!(now-mine?.at<36e5*8))get_('https://mempool.space/api/v1/mining/hashrate/3m').then(d=>{const h=d.hashrates.slice(0,-1).map(x=>+x.avgHashrate).filter(x=>x>0),m=n=>h.slice(-n).reduce((a,b)=>a+b,0)/n;if(h.length>=60){mine={at:Date.now(),r:m(30)/m(60)-1};store.set('cn-mine',mine);sigChanged()}}).catch(()=>{})}
+  if(!live()||!meta_.folder||now-hTry<60000||hist.day===T&&now-hist.at<36e5*6)return;hTry=now;
+  try{const id=await sheetId('history1','Price history',HIST),t=await(await api(`drive/v3/files/${id}/export?mimeType=text%2Fcsv`)).text(),o={BTC:[],ETH:[]};
+    for(const r of t.split(/\r?\n/)){const c=r.split(',').map(x=>x.replace(/"/g,'').trim());['BTC','ETH'].forEach((k,i)=>{const s=c[i*2],p=c[i*2+1];if(!/^\d+$/.test(s||'')||!/^\d+$/.test(p||'')||!(+p>0))return;const d=new Date(Math.floor(+s/10000)*864e5-2209161600000).toISOString().slice(0,10);if(d<T&&d>(o[k].at(-1)?.[0]||''))o[k].push([d,+p/10000])})}
+    if(o.BTC.length>300&&o.ETH.length>300){hist={at:Date.now(),day:T,BTC:o.BTC,ETH:o.ETH};store.set('cn-hist',hist);an={};sigChanged()}
+    else if(hN++<6)setTimeout(()=>{hTry=0;priceHist()},6000*hN)}
+  catch(e){if(e?.code===404)store.set('cn-s-history1',null);if(e?.auth)banner()}}
+const sigChanged=()=>{const v=stack.at(-1).v;if(v==='start')drawSig();else if(v==='sig')drawSignal(stack.at(-1))};
+const sma=(a,n)=>{let s=0;return a.map((x,i)=>{s+=x-(i>=n?a[i-n]:0);return i>=n-1?s/n:null})};
+const side=(p,a,b)=>a==null||b==null?null:p>a&&p>b?1:p<a&&p<b?-1:0;
+const ema=(a,n)=>{const k=2/(n+1);let e=a[0];return a.map(x=>e+=k*(x-e))};
+function rsi(a,n=14){let u=0,d=0;for(let i=1;i<a.length;i++){const c=a[i]-a[i-1],g=Math.max(c,0),l=Math.max(-c,0);if(i===1){u=g;d=l}else{u+=(g-u)/n;d+=(l-d)/n}}return d?100-100/(1+u/d):100}
+function analyse(c){if(an[c])return an[c];const H=hist[c];if(!H||H.length<300)return null;
+  const D=H.map(x=>x[0]),P=H.map(x=>x[1]),a=sma(P,50),b=sma(P,200),S=P.map((p,i)=>side(p,a[i],b[i])),n=P.length-1;let ch=n;while(ch>0&&S[ch-1]===S[n])ch--;
+  const ends=f=>P.filter((_,i)=>i<n?f(D[i])!==f(D[i+1]):f(D[i])!==f(plus(D[i],1))),wk=d=>{const x=dateOf(d);return plus(d,-((x.getDay()+6)%7))},W=ends(wk),M=ends(d=>d.slice(0,7)),tr=(q,x,y)=>side(q.at(-1),sma(q,x).at(-1),sma(q,y).at(-1));
+  const slow=ema(P,26),m=ema(P,12).map((x,i)=>x-slow[i]),hs=m.at(-1)-ema(m,9).at(-1),r=rsi(P);
+  let s=D.findIndex(d=>d>=LIVE0),eq=1,pos=0;const rec=[];if(s>=0&&D[s]===LIVE0)for(let i=s;i<n;i++){const np=S[i]===1?1:0;eq*=(1+(P[i+1]/P[i]-1)*np)*(np!==pos?1-FEE:1);pos=np;rec.push(eq)}
+  const y=D.indexOf((+D[n].slice(0,4)-1)+D[n].slice(4));
+  return an[c]={D,P,a,b,S,n,now:S[n],since:D[ch],sinceP:P[ch],week:tr(W,10,40),month:tr(M,3,10),hs,r,mom:hs>0?r>70?0:1:r<30?0:-1,rec,held:s>=0?P[n]/P[s]:1,days:rec.length,year:y>=0?P[n]/P[y]-1:null}}
+const WORD={1:['▲ Up','up'],0:['Mixed','mx'],'-1':['▼ Down','dn']},pill=(v,w)=>el('i',{className:'pill '+(WORD[v]?.[1]||'mx'),textContent:w||WORD[v]?.[0]||'–'});
+const usd=x=>'$'+x.toLocaleString('en-GB',{maximumFractionDigits:0}),gbp=x=>'£'+(Math.round(x/10)*10).toLocaleString('en-GB');
+const spot=(c,A)=>mk.v[COIN[c].mk]?.[0]||A?.P[A.n];
+function drawSig(){const h=el('strong',{});h.innerHTML=svg('M4 4v16h16M8 15v-4M12 15V7M16 15v-6');h.append(el('span',{textContent:'Crypto signals'}));
+  const any=hist.BTC;$('sig').replaceChildren(el('header',{},h,el('span',{textContent:'Daily trend'})),...(any?Object.keys(COIN).map(c=>{const A=analyse(c),p=spot(c,A);return el('button',{className:'sg',onclick(){go('sig',{coin:c})}},el('b',{textContent:COIN[c].name}),el('span',{textContent:p?usd(p):'–'}),A?pill(A.now):'')}):[el('p',{textContent:!meta_.account?'Connect Google Drive to see signals.':!navigator.onLine?'Signals will show when you’re online.':live()?'Getting price history…':'Reconnect Google Drive to see signals.'})]))}
+function drawSignal(t){const c=t.coin,A=analyse(c),X=COIN[c],o=[];$('sgname').textContent=X.name;if(!A){$('sgsub').textContent='';return $('sgrows').replaceChildren(el('p',{className:'hint2',textContent:'The price history hasn’t loaded yet.'}))}
+  const p=A.P[A.n],a=A.a[A.n],b=A.b[A.n],ov=(x,y)=>p>x?'above':'below',L=(t_,h)=>el('a',{href:h,target:'_blank',rel:'noopener',textContent:t_}),row=(n,v,w,...txt)=>el('div',{className:'bg'},el('div',{},el('b',{textContent:n}),pill(v,w)),el('p',{},...txt));
+  $('sgsub').replaceChildren(el('b',{textContent:usd(spot(c,A))}),pill(A.now));
+  o.push(el('p',{className:'lead',textContent:`${A.now===1?'Up':A.now===-1?'Down':'Mixed'}: the last daily close, ${usd(p)}, is ${ov(a)===ov(b)?`${ov(a)} both its 50-day average (${usd(a)}) and its 200-day average (${usd(b)})`:`${ov(a)} its 50-day average (${usd(a)}) but ${ov(b)} its 200-day average (${usd(b)})`}.`}),
+    el('p',{className:'hint2',textContent:`It has been ${A.now===1?'up':A.now===-1?'down':'mixed'} since ${longDay(A.since)}, when the price was ${usd(A.sinceP)}. It’s worked out once a day, from the close on ${day(A.D[A.n])}.`}),priceChart(t,A),
+    el('h2',{textContent:'In the background'}),el('p',{className:'hint2',textContent:'These don’t change the signal above. In testing they didn’t help as much.'}),
+    row('Weekly trend',A.week,'','The weekly close against its 10 and 40-week averages.'),row('Monthly trend',A.month,'','The month-end price against its 3 and 10-month averages.'),
+    row('Momentum',A.mom,A.mom===1?'▲ Rising':A.mom===-1?'▼ Falling':'Stretched',`MACD is ${A.hs>0?'above':'below'} its signal line, and RSI is ${Math.round(A.r)} out of 100${A.r>70?', which is high':A.r<30?', which is low':''}.`),
+    ...(mood&&Date.now()-mood.at<2592e5?[row('Mood',null,mood.v<25?'Extreme fear':mood.v<46?'Fear':mood.v<55?'Neutral':mood.v<=75?'Greed':'Extreme greed',`${mood.v} out of 100 on the `,L('Fear & Greed Index by Alternative.me','https://alternative.me/crypto/fear-and-greed-index/'),c==='ETH'?'. It’s measured for Bitcoin.':'.')]:[]),
+    ...(c==='BTC'&&mine&&Date.now()-mine.at<6048e5?[row('Mining power',mine.r>0?1:-1,mine.r>0?'▲ Growing':'▼ Shrinking',`The last 30 days are ${Math.abs(mine.r*100).toFixed(1)}% ${mine.r>0?'above':'below'} the last 60, from `,L('mempool.space','https://mempool.space/graphs/mining/hashrate-difficulty'),'.')]:[]),
+    ...(A.year!=null?[row('Year',A.year>0?1:-1,`${A.year>0?'▲':'▼'} ${Math.abs(A.year*100).toFixed(0)}%`,'The price against a year ago. Not tested as a signal.')]:[]));
+  const Q=PAST[c],pc=x=>(x>0?'+':'')+x+'%';
+  o.push(el('h2',{textContent:'How it did in the past'}),el('p',{className:'hint2',textContent:`£1,000 from ${Q.from} to December 2026. It holds ${X.name} only while the trend is up, and pays 0.25% on each trade.`}),
+    el('div',{className:'duo'},...[['Following the trend',Q.sig,Q.sf],['Just holding',Q.hold,Q.hf]].map(([n,v,f])=>el('div',{},el('span',{textContent:n}),el('b',{textContent:gbp(v)}),el('span',{textContent:`Worst fall ${f}%`})))),
+    el('table',{},el('thead',{},el('tr',{},...['Year','Trend','Holding'].map(x=>el('th',{scope:'col',textContent:x})))),el('tbody',{},...Object.entries(Q.y).reverse().map(([y,[s,h]])=>el('tr',{},el('th',{scope:'row',textContent:y}),el('td',{className:s>h?'win':'',textContent:pc(s)}),el('td',{className:h>s?'win':'',textContent:pc(h)}))))),
+    el('p',{className:'hint2',textContent:`The trend mostly helped in bad years and fell behind in strong ones. ${c==='ETH'?'With fees of 0.6% a trade, it only matched holding. ':''}The rule was picked after seeing these results, so the live record below matters more.`}),
+    el('h2',{textContent:'Live record'}),el('p',{className:'hint2',textContent:`£1,000 since 31 December 2026, using the same fixed rule and fee.${A.days<60?' It’s too early to mean much.':''}`}),
+    el('div',{className:'duo'},...[['Following the trend',A.rec.at(-1)??1],['Just holding',A.held]].map(([n,v])=>el('div',{},el('span',{textContent:n}),el('b',{textContent:'£'+Math.round(v*1000).toLocaleString('en-GB')}),el('span',{textContent:`After ${count(A.days,'day')}`})))),
+    el('p',{className:'hint2',style:'margin-top:18px'},'This is information, not financial advice, and the past may not repeat. Tax isn’t included, and each sale can count for UK capital gains. Prices are from ',L('Google Finance','https://www.google.com/finance/'),'.'));
+  $('sgrows').replaceChildren(...o)}
+function priceChart(t,A){const R={90:'3 months',365:'1 year',1095:'3 years'},len=t.len||365,s=Math.max(0,A.n-len+1),N_=A.n-s,W=Math.max(260,Math.min(innerWidth,720)-60),L=46,Rr=W-6,top=14,bot=196,ser=[A.P,A.a,A.b].map(x=>x.slice(s)),all_=ser.flat().filter(x=>x!=null),hi=Math.max(...all_),lo=Math.min(...all_),raw=(hi-lo)/4,mag=10**Math.floor(Math.log10(raw)),step=[1,2,2.5,5,10].map(x=>x*mag).find(x=>x>=raw),y=v=>bot-(v-lo)/(hi-lo||1)*(bot-top),x=i=>L+(Rr-L)*i/N_,ticks=[];for(let v=Math.ceil(lo/step)*step;v<=hi;v+=step)ticks.push(v);
+  const path=a=>{let p='',on=false;a.forEach((v,i)=>{if(v==null){on=false;return}p+=(on?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);on=true});return p},short=v=>v>=1000?(v/1000).toLocaleString('en-GB',{maximumFractionDigits:1})+'k':v,lab=i=>dateOf(A.D[s+i]).toLocaleDateString('en-GB',len>400?{month:'short',year:'2-digit'}:{day:'numeric',month:'short'});
+  const box=el('div',{className:'chart'}),say=el('div',{className:'legend'}),plot=el('div',{className:'plot',tabIndex:0,role:'slider','aria-label':'Date on the price chart','aria-valuemin':0,'aria-valuemax':N_});
+  plot.innerHTML=`<svg viewBox="0 0 ${W} 222" aria-hidden="true">${ticks.map(v=>`<path class="grid" d="M${L} ${y(v).toFixed(1)}H${Rr}"/><text class="ax" x="${L-6}" y="${(y(v)+4).toFixed(1)}" text-anchor="end">$${short(v)}</text>`).join('')}${[2,1,0].map(k=>`<path class="l${k}" d="${path(ser[k])}"/>`).join('')}${[0,Math.round(N_/2),N_].map((i,k)=>`<text class="ax" x="${x(i).toFixed(1)}" y="216" text-anchor="${['start','middle','end'][k]}">${lab(i)}</text>`).join('')}<g class="cur" hidden><path d="M0 ${top}V${bot}"/><circle r="5"/></g></svg>`;
+  const cur=plot.querySelector('.cur'),put=i=>{t.sel=i;const k=i??N_,vals=ser.map(z=>z[k]);say.replaceChildren(el('span',{className:'dt',textContent:dateOf(A.D[s+k]).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}),...['Price','50-day','200-day'].map((n,j)=>el('span',{},el('i',{className:'k'+j}),n+' ',el('b',{textContent:vals[j]==null?'–':usd(vals[j])}))));plot.setAttribute('aria-valuenow',k);plot.setAttribute('aria-valuetext',say.textContent);
+    if(i==null)return cur.setAttribute('hidden','');cur.removeAttribute('hidden');cur.firstChild.setAttribute('transform',`translate(${x(i)} 0)`);cur.lastChild.setAttribute('cx',x(i));cur.lastChild.setAttribute('cy',y(ser[0][i]))};
+  const hit=e=>{const r=plot.getBoundingClientRect();put(Math.min(N_,Math.max(0,Math.round(((e.clientX-r.left)/r.width*W-L)/(Rr-L)*N_))))};
+  plot.onpointerdown=e=>{hit(e);try{plot.setPointerCapture(e.pointerId)}catch{}};plot.onpointermove=e=>{if(e.pointerType==='mouse'||e.buttons)hit(e)};plot.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1,ArrowUp:1,ArrowDown:-1}[e.key];if(!d)return;e.preventDefault();put(Math.min(N_,Math.max(0,(t.sel??N_)+d*(len>90?7:1))))};
+  put(t.sel!=null&&t.sel<=N_?t.sel:null);box.append(el('div',{className:'seg',role:'group','aria-label':'How far back'},...seg(R,String(len),k=>{t.len=+k;t.sel=null;drawSignal(t)})),say,plot);return box}
+
 /* ---------- start ---------- */
-document.addEventListener('visibilitychange',()=>{if(document.hidden){if([...entries.values()].some(e=>e.dirty))sync()}else{if(stack.at(-1).v==='stage')awake();if(stack.at(-1).v==='start')drawStart();if(live())sync();else{banner();quietly()}}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if([...entries.values()].some(e=>e.dirty))sync()}else{if(stack.at(-1).v==='stage')awake();if(stack.at(-1).v==='start')drawStart();if(live())sync();else{banner();quietly()}calQuiet()}});
 addEventListener('online',()=>{live()?sync():(banner(),quietly())});addEventListener('offline',banner);
 setInterval(()=>{if(!document.hidden){live()?sync():banner();if(stack.at(-1).v==='start')drawToday()}},60000);
 navigator.serviceWorker?.addEventListener('message',e=>{if(e.data==='new-version'&&stack.length===1&&!$('set').open)toast('A new version is ready',()=>location.reload(),'Reload')});navigator.serviceWorker?.startMessages();
@@ -1436,7 +1628,8 @@ navigator.serviceWorker?.addEventListener('message',e=>{if(e.data==='new-version
   navigator.storage?.persist?.().catch(()=>{});
   if('serviceWorker'in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
   if(!meta_.account)migrate();else setTimeout(()=>{if(!live())migrate(),CALM.includes(stack.at(-1).v)&&render()},8000);
-  if(live())sync();else if(!back)quietly();
+  if(calNote)toast('The calendar wasn’t connected. Try again and tick the box.');
+  if(live())sync().then(calQuiet);else if(!back)quietly();
 })();
 }
 
