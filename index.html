@@ -172,6 +172,14 @@ button.wx{grid-template-columns:auto minmax(0,1fr) auto!important;column-gap:14p
 .kinds{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.kinds button{border-radius:22px;font-size:16px;min-height:40px;background:#eceae6;color:var(--soft);text-decoration:line-through}.kinds button[aria-pressed=true]{color:var(--ink);font-weight:700;text-decoration:none}.kinds .mine[aria-pressed=true]{background:#dcebfa}.kinds .cf3[aria-pressed=true]{background:#e6e1f4}.kinds .cfme[aria-pressed=true]{background:#f9d5de}.srcs{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}
 #sheet h3{font-size:18px;margin:16px 0 4px}#sheet .tagk{display:inline-block;margin:0 0 6px;border-radius:16px;padding:2px 12px;font-size:15px;font-weight:700}.tagk.mine{background:#dcebfa}.tagk.cf3{background:#e6e1f4}.tagk.cfme{background:#f9d5de}.kv{display:grid;grid-template-columns:76px 1fr;gap:8px;margin:0;padding:7px 0;border-bottom:1px solid var(--line)}.kv span{color:var(--soft)}.kv b{font-weight:400;overflow-wrap:anywhere}.kv+.hint2{margin-top:12px}.golink{display:inline-block;padding:4px 0 14px}
 #lifebox small{font-size:14px;font-weight:700;display:block}#lifebox>span>span{display:block}#lifebox .st8{font-weight:700;font-size:15px;margin-top:3px}#lifebox strong{font-size:20px}#lifebox.red{background:#fbdad5;color:#86231b}#lifebox.red em{background:#a32f26}
+.ev{background:#fff;border-left:8px solid var(--k);border-radius:4px 14px 14px 4px}.perf{--k:#c2306a}.comedy{--k:#6b4fb3}.music{--k:#2e7d43}.bday{--k:#0c7f8c}.mine{--k:#2f78bd}.ev.perf{--k:#c2306a}.ev.comedy{--k:#6b4fb3}.ev.music{--k:#2e7d43}.ev.bday{--k:#0c7f8c}.ev.mine,#today .ev.mine{--k:#2f78bd}
+.kt{display:inline-flex;align-items:center;gap:5px;font-style:normal;font-weight:700;font-size:14px;line-height:1.5;color:#fff;background:var(--k);border-radius:12px;padding:0 10px;margin-bottom:2px}.kt svg,.kinds svg,.soon svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#sheet .tagk{background:var(--k);color:#fff}
+.kinds{margin-bottom:8px}.kinds button{display:inline-flex;align-items:center;gap:6px;text-decoration:none;background:#e6e4df;color:var(--soft)}.kinds button[aria-pressed=true]{background:var(--k)!important;color:#fff}.kinds button[aria-pressed=false]{text-decoration:line-through}.who{margin-bottom:14px}.who button{font-size:15px;min-height:42px}.who .dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--k);margin-inline-end:5px}
+.types{margin:8px 0 12px}.chips.types .chip[aria-pressed=true]{background:var(--k)!important;color:#fff!important;font-weight:700}#sheet .lab{margin:12px 0 4px}
+.mg{gap:4px}.mg button{position:relative;overflow:hidden;min-height:52px;justify-content:flex-start;padding-top:9px;border-radius:9px}.mg button b{font-weight:400;font-size:17px}.mg button.now{outline:0;color:var(--ink)}.mg button.now b{font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.mg button.perf{background:var(--k);color:#fff}.mg button.perf b{font-weight:700}.mg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 3px #24496d}.mg button.perf[aria-pressed=true]{background:var(--k);color:#fff}.mg button>svg{position:absolute;top:4px;right:3px;width:13px;height:13px;fill:none;stroke:#0c7f8c;stroke-width:2.2;stroke-linecap:round}.mg button.perf>svg{stroke:#fff}.bars{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column}.bars i{height:8px;background:var(--k);border-top:1px solid #fff}.mg button[aria-pressed=true] .bars{left:3px;right:3px;bottom:3px}
+.soon{display:flex;align-items:center;gap:8px;width:100%;text-align:start;padding:0 4px;color:#08606a;font-weight:700;line-height:1.3}.soon svg{width:22px;height:22px}
+.sg{grid-template-columns:auto 1fr 92px}.sg span{text-align:end;white-space:nowrap}.chg{font-style:normal;font-size:15px;margin-inline-start:8px;color:var(--soft)}.chg.up{color:#2f673c}.chg.dn{color:#a83a32}@media(max-width:350px){.sg .chg{display:block;margin:0}}
+.st.played{--k:var(--c4)}.res{margin:0;line-height:1.5}
 </style>
 </head>
 <body>
@@ -265,6 +273,7 @@ button.wx{grid-template-columns:auto minmax(0,1fr) auto!important;column-gap:14p
       <input id="othercity" placeholder="Type the city" aria-label="City" autocomplete="off" dir="auto" hidden>
       <div class="when"><label for="gdate">Date</label><input id="gdate" type="date"><button id="nodate" class="plain">Clear</button></div>
       <div class="when"><label for="gtime">Start</label><input id="gtime" type="time"></div>
+      <div class="fld" id="glang"><p class="lab">Language</p><div class="seg" id="glangs"></div></div>
       <div class="fld"><p class="lab">Gig type</p><div class="chips" id="types"></div></div>
       <div class="fld"><p class="lab">Set length in minutes</p><div class="chips" id="mins"></div><input id="other" type="number" inputmode="numeric" min="1" max="600" placeholder="Minutes" aria-label="Set length in minutes" hidden></div>
       <div class="when" id="hostrow"><label for="host">Host</label><input id="host" autocomplete="off" dir="auto"></div>
@@ -395,7 +404,7 @@ function norm(d){
     const legacy=d.kind==='set4'?d.legacy:date(d.date)||was.length?{date:date(d.date),was}:null;
     return{kind:'set4',title:str(d.title),lang:d.lang==='en'?'en':'ar',items,...(legacy?{legacy}:{}),...t}}
   const hm=x=>/^([01]\d|2[0-3]):[0-5]\d$/.test(x)?x:'';
-  if(d.kind==='plan1')return{kind:'plan1',title:str(d.title),date:date(d.date),time:hm(d.time),place:str(d.place),notes:str(d.notes),...t};
+  if(d.kind==='plan1')return{kind:'plan1',title:str(d.title),date:date(d.date),time:hm(d.time),place:str(d.place),notes:str(d.notes),type:/^(comedy|music|bday)$/.test(d.type)?d.type:'',lang:/^(ar|en|both)$/.test(d.lang)?d.lang:'ar',born:d.born>1900&&d.born<2100?Math.round(d.born):0,...t};
   if(d.kind==='life1'){const obj=(o,f)=>Object.fromEntries(Object.entries(o||{}).filter(([k,v])=>/^\w{1,12}$/.test(k)&&v&&+v.t>0).map(([k,v])=>[k,f(v)]));
     return{kind:'life1',start:date(d.start),done:obj(d.done,v=>({t:+v.t,ok:!!v.ok})),redo:obj(d.redo,v=>({t:+v.t,s:Math.min(2,Math.max(0,+v.s||0)),due:date(v.due)})),mocks:arr(d.mocks).filter(m=>m&&+m.t>0).map(m=>({t:+m.t,n:+m.n||0,of:+m.of||24,mins:+m.mins||0})),...t}}
   if(d.kind==='note1')return{kind:'note1',text:str(d.text),...t};
@@ -405,8 +414,8 @@ function norm(d){
       items:arr(d.items).filter(i=>i&&typeof i.id==='string'&&str(i.text)).map(i=>({id:i.id,text:str(i.text),done:+i.done||0,note:str(i.note),link:str(i.link),cat:str(i.cat),due:date(i.due),rep:/^(day|week|month|year)$/.test(i.rep)?i.rep:'',u:+i.u||0})),...t}}
   if(/^gig[123]$/.test(d.kind))return{kind:'gig3',venue:str(d.venue),city:str(d.city).trim()||'London',type:TYPES[d.type]?d.type:d.hosting?'host':'',date:date(d.date),time:hm(d.time),host:str(d.host),mins:Math.min(600,Math.max(0,Math.round(+d.mins||0))),rating:Math.min(10,Math.max(0,Math.round(+d.rating||0))),lang:d.lang==='en'?'en':'ar',set:str(d.set),notes:str(d.notes),title:str(d.title),
     items:Array.isArray(d.items)?d.items.filter(i=>i&&typeof i.id==='string').map(i=>({id:i.id,from:str(i.from),sub:str(i.sub),joke:str(i.joke),desc:str(i.desc),...text(i),mark:mark(i.mark),note:str(i.note)})):null,...t};
-  const topics=arr(d.topics).filter(x=>typeof x==='string'),status=STAT[d.status]?d.status:'new',rest={topics,status,...(d.section?{section:str(d.section)}:{}),...t};
-  if(/^joke[23]$/.test(d.kind)){const subs=arr(d.subs).filter(s=>s&&typeof s.id==='string').map(s=>({id:s.id,status:STAT[s.status]?s.status:status,v:{ar:text(s.v?.ar),en:text(s.v?.en)}}));
+  const topics=arr(d.topics).filter(x=>typeof x==='string'),ret=!!d.ret||d.status==='retired',st0=x=>STAT[x]&&x!=='retired'?x:'new',status=st0(d.status),rest={topics,status,ret,...(d.section?{section:str(d.section)}:{}),...t};
+  if(/^joke[23]$/.test(d.kind)){const subs=arr(d.subs).filter(s=>s&&typeof s.id==='string').map(s=>({id:s.id,status:s.status?st0(s.status):status,ret:!!s.ret||s.status==='retired',v:{ar:text(s.v?.ar),en:text(s.v?.en)}}));
     return{kind:'joke3',lang:/^(ar|en|both)$/.test(d.lang)?d.lang:'ar',title:{ar:str(d.title?.ar),en:str(d.title?.en)},desc:{ar:str(d.desc?.ar),en:str(d.desc?.en)},subs:subs.length?subs:[blank('s1',status)],...rest}}
   // jokes and notes from earlier versions become a joke with one sub-joke
   if(d.kind==='joke'){const a=text(d.v?.ar),e=text(d.v?.en);return{kind:'joke3',lang:/^(ar|en|both)$/.test(d.lang)?d.lang:'ar',title:{ar:a.title,en:e.title},desc:{ar:'',en:''},subs:[{id:'s1',status,v:{ar:{...a,title:''},en:{...e,title:''}}}],...rest}}
@@ -553,7 +562,7 @@ async function upload(e,dir){
   return make();
 }
 const union=(a=[],b=[])=>[...a,...b.filter(x=>!a.some(y=>y.id===x.id))];
-const mergeSet=(mine,theirs)=>({...theirs,...mine,...((theirs.homeAt||0)>(mine.homeAt||0)?{home:theirs.home,flip:theirs.flip,homeAt:theirs.homeAt}:{}),cf3:mine.cf3??theirs.cf3??'',hide:[...new Set([...arr(mine.hide),...arr(theirs.hide)])],sections:union(mine.sections,theirs.sections),topics:union(mine.topics,theirs.topics)});
+const mergeSet=(mine,theirs)=>({...theirs,...mine,...((theirs.homeAt||0)>(mine.homeAt||0)?{home:theirs.home,flip:theirs.flip,homeAt:theirs.homeAt}:{}),cf3:mine.cf3??theirs.cf3??'',kinds:{...theirs.kinds,...mine.kinds},hide:[...new Set([...arr(mine.hide),...arr(theirs.hide)])],sections:union(mine.sections,theirs.sections),topics:union(mine.topics,theirs.topics)});
 const took=id=>{if(id===SET)readSettings();if(stack.at(-1).id===id)render()};
 
 async function pass(){
@@ -844,24 +853,33 @@ function drawHub(){const l=ui.lang,J=find(l,'',{}),S=setsIn(l).sort((a,b)=>b[1].
 /* ---------- full lists ---------- */
 function filters(t,s,f){
   t.replaceChildren(new Option('Any topic',''),...settings.topics.map(x=>new Option(x.name,x.id)),new Option('Edit topics…','~edit'));if(f.topic&&!topicName(f.topic))f.topic='';t.value=f.topic;t.className=f.topic?'on':'';
-  s.replaceChildren(new Option('Any status',''),...Object.entries(STAT).map(([k,x])=>new Option(x,k)),new Option('No punchline yet','~nop'));s.value=f.stat;s.className=f.stat?'on':''}
+  s.replaceChildren(new Option('Any result',''),...Object.entries(RES).filter(([k])=>!/^(works|tested)$/.test(k)||all('joke3').some(([,j])=>j.status===k||j.subs.some(x=>x.status===k))).map(([k,x])=>new Option(MARK[k]?'Last time: '+x.toLowerCase():x,k)),new Option('No punchline yet','~nop'));s.value=f.stat;if(s.value!==f.stat){f.stat='';s.value=''}s.className=f.stat?'on':''}
 const wire=(t,s,f,go)=>{t.onchange=()=>{if(t.value==='~edit'){t.value=f.topic;return topics()}f.topic=t.value;go()};s.onchange=()=>{f.stat=s.value;go()}};
-const fits=(s,l,k)=>!k||(k==='~nop'?!plain(best(s,l).punch):s.status===k);
+const fits=(s,l,k,id)=>!k||(k==='~nop'?!plain(best(s,l).punch):resOf(id,s.id).k===k);
 function find(lang,q,f){q=fold(q.trim());
-  return jokesIn(lang).filter(([,j])=>(!f.topic||j.topics.includes(f.topic))&&(!f.stat||(f.stat!=='~nop'&&j.status===f.stat||j.subs.some(s=>fits(s,lang,f.stat))))&&(!q||fold([j.title.ar,j.title.en,j.desc.ar,j.desc.en,...j.subs.flatMap(s=>[s.v.ar.title,words(s.v.ar),s.v.en.title,words(s.v.en)]),...j.topics.map(topicName)].join(' ')).includes(q))).sort((a,b)=>b[1].updated-a[1].updated)}
+  return jokesIn(lang).filter(([id,j])=>(!f.topic||j.topics.includes(f.topic))&&(!f.stat||j.subs.some(s=>fits(s,lang,f.stat,id)))&&(!q||fold([j.title.ar,j.title.en,j.desc.ar,j.desc.en,...j.subs.flatMap(s=>[s.v.ar.title,words(s.v.ar),s.v.en.title,words(s.v.en)]),...j.topics.map(topicName)].join(' ')).includes(q))).sort((a,b)=>b[1].updated-a[1].updated)}
 const used=(i,id,sub)=>i.from===id&&(!sub||i.sub===sub);
 function past(id,sub){const r=[];for(const[gid,g]of all('gig3')){const items=(g.items||[]).filter(i=>used(i,id,sub));if(items.length)r.push({gid,g,items})}return r.sort((a,b)=>(b.g.date||'9').localeCompare(a.g.date||'9'))}
 const tally=items=>Object.entries(MARK).reverse().map(([k,t])=>[items.filter(i=>i.mark===k).length,t]).filter(([n])=>n).map(([n,t])=>items.length===1?t:`${n} ${t.toLowerCase()}`).join(', ');
 const lately=(id,sub)=>{const m=past(id,sub).find(x=>x.items.some(i=>i.mark));return m?[tally(m.items),m.g.date&&day(m.g.date)].filter(Boolean).join(', '):''};
-function jokeCard(j,lang,extra=[]){const S=j.subs.filter(full),t=titleIn(j,lang),w=S.map(s=>label(best(s,lang))).filter(Boolean),name=t||w[0]||'Untitled',d=way(name,DIR[lang])||DIR[lang],sum=(descIn(j,lang)||(t?w:w.slice(1)).join(' / ')).slice(0,200),by=Object.entries(STAT).map(([k,x])=>[S.filter(s=>s.status===k).length,x.toLowerCase(),k]).filter(([n])=>n),mixed=by.length>1||by[0]&&by[0][2]!==j.status;
+function jokeCard(id,j,lang,extra=[]){const S=j.subs.filter(full),t=titleIn(j,lang),w=S.map(s=>label(best(s,lang))).filter(Boolean),name=t||w[0]||'Untitled',d=way(name,DIR[lang])||DIR[lang],sum=(descIn(j,lang)||(t?w:w.slice(1)).join(' / ')).slice(0,200);
   return{r:d==='rtl',kids:[el('b',{dir:d,textContent:name}),...(sum?[el('span',{dir:way(sum,DIR[lang])||d,textContent:sum})]:[]),
-    el('small',{},el('i',{className:'st '+j.status,textContent:STAT[j.status]}),...[mixed?by.map(([n,x])=>`${n} ${x}`).join(', '):S.length>1?count(S.length,'sub-joke'):'',j.lang==='both'?(S.some(s=>has(s.v[lang]))||!S.length?'Both languages':`Not in ${LANG[lang]} yet`):'',...extra].filter(Boolean).map(x=>' · '+x),...j.topics.map(topicOf).filter(Boolean).flatMap(x=>[' ',el('i',{className:'tp t'+hue(x),style:'font-style:normal',textContent:x.name})]))]}}
-const jokeRow=([id,j])=>{const c=jokeCard(j,ui.lang,[lately(id)]);return el('button',{className:'card'+(c.r?' r':''),onclick(){go('joke',{id,ver:ui.lang})}},...c.kids)};
+    el('small',{},...chipOf(resOf(id,S.length===1?S[0].id:'')),...[S.length>1?count(S.length,'sub-joke'):'',j.lang==='both'?(S.some(s=>has(s.v[lang]))||!S.length?'Both languages':`Not in ${LANG[lang]} yet`):'',...extra].filter(Boolean).map(x=>' · '+x),...j.topics.map(topicOf).filter(Boolean).flatMap(x=>[' ',el('i',{className:'tp t'+hue(x),style:'font-style:normal',textContent:x.name})]))]}}
+/* how a joke is doing: worked out from the gigs it was done at; only retiring is set by hand */
+const RES={new:'New',bombed:'Bombed',fine:'Fine',well:'Did well',killed:'Killed',played:'Performed',works:'Worked before',tested:'Tested before',retired:'Retired'};
+function resOf(id,sub){const j=get(id),s=sub&&j?.subs.find(x=>x.id===sub);if(!j)return{k:'new',t:'New',more:''};
+  const H=past(id,sub),items=H.flatMap(x=>x.items).filter(i=>i.mark),last=H.find(x=>x.items.some(i=>i.mark)),L=last?last.items.filter(i=>i.mark):[],same=L.length&&L.every(i=>i.mark===L[0].mark),own=s?s.status:j.status;
+  const k=j.ret||s?.ret?'retired':last?same?L[0].mark:'played':H.length?'played':own==='works'||own==='tested'?own:'new',
+    more=[last&&(k==='retired'||!same)?'Last: '+tally(L):'',(last||H[0])?.g.date?day((last||H[0]).g.date):'',H.length>1?`${H.length} gigs${items.length?': '+(items.length===1?'1 '+tally(items).toLowerCase():tally(items)):''}`:''].filter(Boolean).join(' · ');
+  return{k,t:RES[k],more}}
+const chipOf=r=>[el('i',{className:'st '+r.k,textContent:r.t}),...(r.more?[' · '+r.more]:[])];
+const resLine=(id,sub,flip)=>{const r=resOf(id,sub);return el('div',{},el('p',{className:'lab',textContent:'How it’s doing'}),el('p',{className:'res'},...chipOf(r)),...(flip?[el('button',{className:'plain',textContent:r.k==='retired'?'Bring back':sub?'Retire this sub-joke':'Retire this joke',onclick:flip})]:[]))};
+const jokeRow=([id,j])=>{const c=jokeCard(id,j,ui.lang);return el('button',{className:'card'+(c.r?' r':''),onclick(){go('joke',{id,ver:ui.lang})}},...c.kids)};
 const shows=id=>all('gig3').filter(([,g])=>g.set===id).sort((a,b)=>(b[1].date||'9').localeCompare(a[1].date||'9'));
 const setRow=([id,s])=>{const d=way(s.title,DIR[s.lang])||'ltr',P=shows(id).filter(([,g])=>g.items);return el('button',{className:'card'+(d==='rtl'?' r':''),onclick(){go('set',{id})}},el('b',{dir:d,textContent:nameOf(s)}),el('small',{textContent:[count(s.items.length,'sub-joke'),P.length?`Performed ${P.length===1?'once':P.length+' times'}${P[0][1].date?', last '+day(P[0][1].date):''}`:''].filter(Boolean).join(' · ')}))};
 function drawList(t){const J=t.kind==='jokes',q=$('q').value,o=[];$('list').dataset.k=t.kind;$('head').textContent=`${LANG[ui.lang]} ${t.kind}`;$('new').setAttribute('aria-label',J?'New joke':'New set');
   $('ftopic').hidden=$('fstat').hidden=!J;if(J)filters($('ftopic'),$('fstat'),filt);
-  if(J){const r=find(ui.lang,q,filt);if(!r.length)o.push(q||filt.topic||filt.stat?empty('No jokes match','Try another word, topic or status.'):empty('No jokes here yet','Tap + and get it down before you forget it.'));o.push(...r.map(jokeRow))}
+  if(J){const r=find(ui.lang,q,filt);if(!r.length)o.push(q||filt.topic||filt.stat?empty('No jokes match','Try another word, topic or result.'):empty('No jokes here yet','Tap + and get it down before you forget it.'));o.push(...r.map(jokeRow))}
   else{const f=fold(q.trim()),S=setsIn(ui.lang).filter(([,s])=>!f||fold([s.title,...s.items.map(i=>[i.joke,i.title,words(i)].join(' '))].join(' ')).includes(f));
     if(!S.length)o.push(f?empty('No sets match','Try another word.'):empty('No sets here yet','Tap + to build one from your jokes.'));
     o.push(...S.sort((a,b)=>b[1].updated-a[1].updated).map(setRow))}
@@ -883,17 +901,17 @@ const pm=(k,def,again,name)=>{const on=isOpen(k,def),b=el('button',{className:'e
 const groupKey=(id,i)=>`g:${id}:${i.from||i.id}`,startFolded=id=>{for(const k of[...opened])if(k.includes(`g:${id}:`))opened.delete(k);for(const i of get(id)?.items||[])opened.delete(i.id)};
 const spread=(v,base)=>pieces(v).map(h=>{const e=el('div',{className:'rich'});show(e,h,base);return e});
 function drawSubs(t){const j=get(t.id),base=DIR[t.ver],again=()=>drawSubs(t);unfold($('jall'),j.subs.filter(full).map(s=>s.id),again);
-  $('subs').replaceChildren(...(j.subs.some(full)?j.subs:[]).map((s,n)=>{const v=best(s,t.ver),l=label(v),w=v.title.trim()?words(v).slice(0,200):'',d=way(l,base)||base,op=opened.has(s.id)&&full(s),extra=[j.lang==='both'&&full(s)&&!has(s.v[t.ver])?`Not in ${LANG[t.ver]} yet`:'',full(s)&&!plain(v.punch)?'No punchline yet':'',lately(t.id,s.id)].filter(Boolean).map(x=>' · '+x);
+  $('subs').replaceChildren(...(j.subs.some(full)?j.subs:[]).map((s,n)=>{const v=best(s,t.ver),l=label(v),w=v.title.trim()?words(v).slice(0,200):'',d=way(l,base)||base,op=opened.has(s.id)&&full(s),extra=[j.lang==='both'&&full(s)&&!has(s.v[t.ver])?`Not in ${LANG[t.ver]} yet`:'',full(s)&&!plain(v.punch)?'No punchline yet':''].filter(Boolean).map(x=>' · '+x);
   return line({n:n+1,id:s.id,what:'sub-joke',box:$('subs'),tail:full(s)?more(s.id,again):'',done:()=>{const ids=ordered($('subs'));edit(t.id,x=>x.subs=ids.map(i=>x.subs.find(y=>y.id===i)).filter(Boolean));drawSubs(t)}},
-    el('button',{className:'card'+(d==='rtl'?' r':''),onclick(){go('sub',{id:t.id,sub:s.id,ver:t.ver})}},...(op&&!v.title.trim()?[]:[el('b',{dir:d,textContent:l||'Tap to write'})]),...(op?spread(v,base):w?[el('span',{dir:way(w,d)||d,textContent:w})]:[]),el('small',{},el('i',{className:'st '+s.status,textContent:STAT[s.status]}),...extra)))}))}
+    el('button',{className:'card'+(d==='rtl'?' r':''),onclick(){go('sub',{id:t.id,sub:s.id,ver:t.ver})}},...(op&&!v.title.trim()?[]:[el('b',{dir:d,textContent:l||'Tap to write'})]),...(op?spread(v,base):w?[el('span',{dir:way(w,d)||d,textContent:w})]:[]),el('small',{},...chipOf(resOf(t.id,s.id)),...extra)))}))}
 $('desc').oninput=()=>{const t=stack.at(-1),v=$('desc').value,b=DIR[t.ver];$('desc').dir=way(v,b)||b;grow();edit(t.id,j=>j.desc[t.ver]=v)};
 $('jtitle').oninput=()=>{const t=stack.at(-1),v=$('jtitle').value,b=DIR[t.ver];$('jtitle').dir=way(v,b)||b;edit(t.id,j=>j.title[t.ver]=v)};
-$('addsub').onclick=()=>{const t=stack.at(-1),empty_=get(t.id).subs.find(s=>!full(s)&&s.status==='new'),s=empty_||blank(uid());if(!empty_)edit(t.id,j=>j.subs.push(s));go('sub',{id:t.id,sub:s.id,ver:t.ver});$('premise').focus();caret($('premise'))};
+$('addsub').onclick=()=>{const t=stack.at(-1),empty_=get(t.id).subs.find(s=>!full(s)),s=empty_||blank(uid());if(!empty_)edit(t.id,j=>j.subs.push(s));go('sub',{id:t.id,sub:s.id,ver:t.ver});$('premise').focus();caret($('premise'))};
 function jokeInfo(t){const d=get(t.id),h=past(t.id);
   $('jinfo').replaceChildren(
     el('div',{},el('p',{className:'lab',textContent:'Works in'}),el('div',{className:'seg'},...seg({ar:'Arabic',en:'English',both:'Both'},d.lang,k=>{
       edit(t.id,x=>{const from=x.lang==='both'?t.ver:x.lang;if(k!=='both'&&k!==from&&!x.title[k].trim()&&!x.desc[k].trim()&&!x.subs.some(s=>has(s.v[k]))){for(const p of['title','desc']){x[p][k]=x[p][from];x[p][from]=''}for(const s of x.subs){s.v[k]=s.v[from];s.v[from]=text()}}x.lang=k});if(k!=='both')switchTo(t.id,k);render()}))),
-    el('div',{},el('p',{className:'lab',textContent:'Status'}),el('div',{className:'seg'},...seg(STAT,d.status,k=>{edit(t.id,x=>x.status=k);jokeInfo(t)},1))),
+    resLine(t.id,'',()=>{edit(t.id,x=>{const on=!x.ret;x.ret=on;if(!on)x.subs.forEach(y=>y.ret=false)});render()}),
     el('div',{},el('p',{className:'lab',textContent:'Topics'}),el('div',{className:'chips'},...settings.topics.map(x=>el('button',{className:'chip t'+hue(x),textContent:x.name,'aria-pressed':d.topics.includes(x.id),onclick(){edit(t.id,y=>y.topics=y.topics.includes(x.id)?y.topics.filter(z=>z!==x.id):[...y.topics,x.id]);jokeInfo(t)}})),el('button',{className:'plain',textContent:settings.topics.length?'Edit topics':'+ Add a topic',onclick:topics}))),
     ...(h.length?[history_(h,'Performed at')]:[]),...inSets(t.id))}
 const inSets=(id,sub)=>{const S=all('set4').filter(([,s])=>s.items.some(i=>used(i,id,sub)));return S.length?[el('div',{},el('p',{className:'lab',textContent:'In sets'}),...S.map(([sid,s])=>el('button',{className:'hist',textContent:nameOf(s),onclick(){go('set',{id:sid})}})))]:[]};
@@ -902,7 +920,7 @@ const history_=(h,t)=>el('div',{},el('p',{className:'lab',textContent:t}),...h.m
 $('jcopy').onclick=()=>{const t=stack.at(-1),j=get(t.id);copy([[j.title[t.ver],j.desc[t.ver]].filter(Boolean).join('\n'),...j.subs.map(s=>asText(s.v[t.ver]))].filter(Boolean).join('\n\n'))};
 $('jdup').onclick=()=>{const t=stack.at(-1),j=structuredClone(get(t.id)),id=uid();if(!hasJoke(j))return toast('Write something first');
   for(const l of['ar','en'])if(j.title[l].trim()||inLang(j,l)&&(j.lang!=='both'||j.subs.some(s=>has(s.v[l]))))j.title[l]=(j.title[l].trim()||jokeName(j,l))+' (copy)';
-  j.status='new';j.subs.forEach(s=>{s.id=uid();s.status='new'});j.created=j.updated=Date.now();queue(id,j);t.id=id;render();scroller().scrollTop=0;toast('This is the copy. The original is unchanged.')};
+  j.status='new';j.ret=false;j.subs.forEach(s=>{s.id=uid();s.status='new';s.ret=false});j.created=j.updated=Date.now();queue(id,j);t.id=id;render();scroller().scrollTop=0;toast('This is the copy. The original is unchanged.')};
 $('jdel').onclick=()=>{const t=stack.at(-1),d=get(t.id);if(entries.has(t.id)){queue(t.id,null);toast('Joke deleted. Sets that use it keep their copy.',()=>{queue(t.id,d);render()})}else drafts.delete(t.id);leave()};
 
 /* ---------- writing: a master sub-joke, or its copy inside a set ---------- */
@@ -923,11 +941,9 @@ function tagRow(h=''){const E=el('div',{className:'rich',contentEditable:'true',
 function tagNames(){[...$('tags').children].forEach((r,n)=>{r.querySelector('h3').textContent=`Tag ${n+1}`;r.querySelector('.rich').setAttribute('aria-label',`Tag ${n+1}`)})}
 function saveTags(){const t=stack.at(-1),a=TAGS_().map(out).filter(Boolean);if(JSON.stringify(a)===JSON.stringify(where(t).tags))return;write(t,v=>v.tags=a);later()}
 $('addtag').onclick=()=>{const r=tagRow();$('tags').append(r);tagNames();const E=r.querySelector('.rich');E.focus();caret(E);r.scrollIntoView({block:'center'})};
-$('edup').onclick=()=>{const t=stack.at(-1),s=structuredClone(subOf(t)),old=t.sub;if(!full(s))return toast('Write something first');s.id=uid();s.status='new';for(const l of['ar','en'])if(s.v[l].title.trim())s.v[l].title+=' (copy)';
+$('edup').onclick=()=>{const t=stack.at(-1),s=structuredClone(subOf(t)),old=t.sub;if(!full(s))return toast('Write something first');s.id=uid();s.status='new';s.ret=false;for(const l of['ar','en'])if(s.v[l].title.trim())s.v[l].title+=' (copy)';
   edit(t.id,j=>j.subs.splice(j.subs.findIndex(x=>x.id===old)+1,0,s));t.sub=s.id;render();scroller().scrollTop=0;toast('This is the copy. The original is unchanged.')};
 function headOf(s,i){const m=i.from&&get(i.from);return m?titleIn(m,s.lang):i.joke}
-const statusBar=(now,pick)=>el('div',{},el('p',{className:'lab',textContent:'Status'}),el('div',{className:'seg',role:'group','aria-label':'Status'},...seg(STAT,now,pick,1)));
-const setStatus=(i,k)=>edit(i.from,j=>{const s=j.subs.find(x=>x.id===i.sub);if(s)s.status=k});
 function versions(t){   // the wordings used on stage, newest first; gigs in a row with the same wording share one entry
   const l=tongue(t),cur=where(t),it=t.v==='item'?item(t):null,id=it?it.from:t.id,sub=it?it.sub:t.sub,V=[];
   for(const[gid,g]of all('gig3').sort((a,b)=>(b[1].date||'9').localeCompare(a[1].date||'9')))if(g.lang===l)for(const i of g.items||[])if(id?used(i,id,sub):i.id===it.id){const k=sig(i),p=V.at(-1);p&&p.k===k?p.at.push([gid,g,i]):V.push({k,i,at:[[gid,g,i]]})}
@@ -936,14 +952,14 @@ function versions(t){   // the wordings used on stage, newest first; gigs in a r
     ...(v.i.title.trim()?[el('p',{dir:way(v.i.title,DIR[l])||DIR[l],textContent:v.i.title})]:[]),...spread(v.i,DIR[l]),
     v.k===sig(cur)?el('p',{className:'lab',style:'margin-top:6px',textContent:'Current wording'}):el('button',{className:'plain',textContent:'Use this version',onclick(){const old=get(t.id);write(t,x=>Object.assign(x,structuredClone(text(v.i))));render();toast('Old wording is back',()=>{queue(t.id,old);render()})}}))))]}
 function info(t){const d=get(t.id),o=[];
-  if(t.v==='sub'){const s=subOf(t);o.push(statusBar(s.status,k=>{edit(t.id,j=>j.subs.find(x=>x.id===t.sub).status=k);info(t)}));o.push(...versions(t),...inSets(t.id,t.sub))}
+  if(t.v==='sub'){o.push(resLine(t.id,t.sub,()=>{edit(t.id,j=>{const x=j.subs.find(x=>x.id===t.sub),on=resOf(t.id,t.sub).k!=='retired';x.ret=on;if(!on)j.ret=false});info(t)}));o.push(...versions(t),...inSets(t.id,t.sub))}
   else{const i=item(t),l=link(d,i),m=[];
     if(!l.master)m.push(el('p',{className:'tell',textContent:'This is only in this set.'}),el('button',{className:'go wide',textContent:l.joke?'Put back in the joke':'Add to Jokes',onclick(){promote(t);render()}}));
     else if(l.same)m.push(el('p',{className:'tell',textContent:'Same wording as in Jokes.'}));
     else m.push(el('p',{className:'tell',textContent:l.newer&&l.edited?'Changed here, and also changed in Jokes.':l.newer?'There’s a newer version in Jokes.':'You’ve changed this for the set.'}),
       el('div',{className:'two'},el('button',{className:'go',textContent:'Update master',onclick(){toMaster(t);info(t)}}),el('button',{className:'alt',textContent:'Use master version',onclick(){fromMaster(t);render()}})));
     o.push(el('div',{},...m));
-    if(l.master)o.push(statusBar(l.master.status,k=>{setStatus(i,k);info(t)}));
+    if(l.master)o.push(resLine(i.from,i.sub));
     o.push(...versions(t));
   }
   $('info').replaceChildren(...o);$('info').style.borderTopWidth=o.length?'':'0'}
@@ -1029,7 +1045,7 @@ function drawItems(t){const s=get(t.id),base=DIR[s.lang],again=()=>drawItems(t),
       const say=[!k.master?'Only in this set':k.newer?'Newer version in Jokes':k.edited?'Changed for this set':''].filter(Boolean).map(z=>' · '+z);
       return line({n:many?'':n+1,id:i.id,what:'sub-joke',box,cls:many?'child'+(m===g.length-1?' last':'')+(g.length<2?' solo':''):'',tail:has(i)?(many?more(i.id,again):pm(i.id,false,again,l)):'',done:byRow},
         el('button',{className:'card'+(d==='rtl'?' r':'')+(own?' t':''),onclick(){go('item',{id:t.id,item:i.id})}},...(top?[el('b',{dir:d,textContent:top})]:[]),...(many||!op?[]:about(i)),...(op?spread(i,base):x?[el('span',{dir:way(x,d)||d,textContent:x})]:[]),
-          el('small',{},...(k.master?[el('i',{className:'st '+k.master.status,textContent:STAT[k.master.status]})]:[]),k.master?say.join(''):say.join('').slice(3))),
+          el('small',{},...(k.master?chipOf(resOf(i.from,i.sub)):[]),k.master?say.join(''):say.join('').slice(3))),
         '')}))}));
   unfold($('sall'),s.items.flatMap(i=>[...(keys.includes(groupKey(t.id,i))||headOf(s,i)?[groupKey(t.id,i)]:[]),...(has(i)?[i.id]:[])]),again)}
 
@@ -1087,6 +1103,7 @@ function gigPage(t,g){const h=g.type!=='host'&&g.host.trim(),on=showing(g),notes
   if($('vnotes'))tall($('vnotes'))}
 function gigForm(t,g){$('venue').value=g.venue;$('gdate').value=g.date;$('gtime').value=g.time;$('nodate').hidden=!g.date;$('host').value=g.host;$('hostrow').hidden=g.type==='host';$('gnotes').value=g.notes;tall($('gnotes'));
   cityOptions($('city'),g.city,all('gig3').map(([,x])=>x.city));$('city').value=t.town?'~other':g.city;$('othercity').hidden=!t.town;
+  $('glang').hidden=!!(g.set||g.items);$('glangs').replaceChildren(...seg({ar:'Arabic',en:'English'},g.lang,k=>{edit(t.id,y=>y.lang=k);ui.lang=k;saveUi();drawGig(t)}));
   const odd=!!(t.other||g.mins&&!MINS.includes(g.mins)),chip=(x,on,f)=>el('button',{className:'chip',textContent:x,'aria-pressed':!!on,onclick:f}),pick=(f,o)=>{t.other=o;edit(t.id,f);drawGig(t);if(o)$('other').focus()};
   $('types').replaceChildren(...Object.entries(TYPES).map(([k,x])=>chip(x,g.type===k,()=>{edit(t.id,y=>y.type=y.type===k?'':k);drawGig(t)})));
   $('mins').replaceChildren(...MINS.map(m=>chip(m,!odd&&g.mins===m,()=>pick(x=>x.mins=x.mins===m&&!odd?0:m))),chip('Other',odd,()=>pick(x=>x.mins=0,!odd)));
@@ -1119,8 +1136,7 @@ function drawShow(t){const g=get(t.id),p=part(g),base=DIR[p.lang],open=showing(g
     q.forEach((i,z)=>{const own=i.title.trim(),op=many||open?isOpen(i.id)&&has(i):on&&has(i),l=label(i)||'Empty',top=many?own||(op?'':l):`${n+1}. ${own||(op?'':l)}`,x=op||!own||!on?'':words(i).slice(0,200),d=way(top||l,base)||base,m=masterOf(i);
       const kids=[el('button',{className:'card'+(d==='rtl'?' r':'')+(own?' t':''),'aria-expanded':op,onclick(){if(!many&&!on)return flip();turn(i.id,false,!op);again()}},...(top?[el('b',{dir:d,textContent:top})]:[]),...(many||!on?[]:A),...(op?spread(i,base):x?[el('span',{dir:way(x,d)||d,textContent:x})]:[]))];
       if(open&&on)kids.push(el('div',{className:'seg',role:'group','aria-label':'How did it land?'},...seg(MARK,i.mark||'',v=>onStage(t,i.id,y=>y.mark=y.mark===v?'':v),1)));
-      if(i.mark&&on){if(m)kids.push(el('p',{className:'lab',style:'margin:0 0 4px 6px',textContent:'Status in Jokes'}),el('div',{className:'seg',role:'group','aria-label':'Status in Jokes'},...seg(STAT,m.status,v=>{setStatus(i,v);again()},1)));
-        const e=el('input',{className:'note1',value:i.note,placeholder:'Note, e.g. pause longer','aria-label':'Note',dir:'auto'});e.oninput=()=>edit(t.id,y=>y.items.find(y=>y.id===i.id).note=e.value);kids.push(e)}
+      if(i.mark&&on){const e=el('input',{className:'note1',value:i.note,placeholder:'Note, e.g. pause longer','aria-label':'Note',dir:'auto'});e.oninput=()=>edit(t.id,y=>y.items.find(y=>y.id===i.id).note=e.value);kids.push(e)}
       o.push(el('div',{className:'it '+(many?'child'+(z===q.length-1?' last':''):'')},el('div',{className:'main'},...kids),many||!has(i)&&!open?'':pm(k,def,again,l)))})});
   unfold(b,keys,again);
   $('show').replaceChildren(...o)}
@@ -1133,12 +1149,12 @@ $('gdel').onclick=()=>{const t=stack.at(-1),g=get(t.id);if(entries.has(t.id)){qu
 
 /* ---------- picking whole jokes or single sub-jokes for a set ---------- */
 function drawPick(t){const s=get(t.id),inside=new Set(s.items.map(i=>i.from+'/'+i.sub));filters($('ptopic'),$('pstat'),pfilt);
-  const again=()=>{const y=scroller().scrollTop;drawPick(t);scroller().scrollTop=y},r=find(s.lang,$('pq').value,pfilt).filter(([,j])=>j.subs.some(x=>full(x)&&fits(x,s.lang,pfilt.stat)));
-  $('prow').replaceChildren(...(r.length?r.map(([id,j])=>{const S=j.subs.filter(x=>full(x)&&fits(x,s.lang,pfilt.stat)),some=S.length<j.subs.filter(full).length,keys=S.map(x=>id+'/'+x.id),free=keys.filter(k=>!inside.has(k)),on=free.filter(k=>t.sel.includes(k)),c=jokeCard(j,s.lang,[free.length?free.length<keys.length?'Partly in this set':'':'Already in this set',lately(id)]),op=some||t.open.includes(id);
+  const ok=(id,j,x)=>full(x)&&fits(x,s.lang,pfilt.stat,id)&&(pfilt.stat==='retired'||!j.ret&&!x.ret),again=()=>{const y=scroller().scrollTop;drawPick(t);scroller().scrollTop=y},r=find(s.lang,$('pq').value,pfilt).filter(([id,j])=>j.subs.some(x=>ok(id,j,x)));
+  $('prow').replaceChildren(...(r.length?r.map(([id,j])=>{const S=j.subs.filter(x=>ok(id,j,x)),some=S.length<j.subs.filter(full).length,keys=S.map(x=>id+'/'+x.id),free=keys.filter(k=>!inside.has(k)),on=free.filter(k=>t.sel.includes(k)),c=jokeCard(id,j,s.lang,[free.length?free.length<keys.length?'Partly in this set':'':'Already in this set']),op=some||t.open.includes(id);
     const state=!on.length?false:on.length===free.length?true:'mixed';
     return el('div',{className:'pj'},el('button',{className:'card','aria-pressed':state,disabled:!free.length,onclick(){t.sel=state===true?t.sel.filter(k=>!free.includes(k)):[...t.sel,...free.filter(k=>!t.sel.includes(k))];again()}},el('i',{textContent:state===true?'✓':state?'–':''}),el('div',{className:c.r?'r':''},...c.kids)),
       ...(S.length>1&&!some?[el('button',{className:'more plain','aria-expanded':op,textContent:op?'Hide sub-jokes':'Pick sub-jokes',onclick(){t.open=op?t.open.filter(x=>x!==id):[...t.open,id];again()}})]:[]),
-      ...(op?S.map((x,n)=>{const k=keys[n],y=t.sel.includes(k),l=label(best(x,s.lang)),m=inside.has(k)?'Already in this set':lately(id,x.id);return el('button',{className:'card sub','aria-pressed':y,disabled:inside.has(k),onclick(){t.sel=y?t.sel.filter(q=>q!==k):[...t.sel,k];again()}},el('i',{textContent:y?'✓':''}),el('div',{},el('b',{dir:way(l,DIR[s.lang])||DIR[s.lang],textContent:l}),el('small',{},el('i',{className:'st '+x.status,textContent:STAT[x.status]}),m?' · '+m:'')))}):[]))}):[$('pq').value||pfilt.topic||pfilt.stat?empty('No jokes match','Try another word, topic or status.'):empty(`No ${LANG[s.lang]} jokes yet`,'Add some to your jokes first.')]));
+      ...(op?S.map((x,n)=>{const k=keys[n],y=t.sel.includes(k),l=label(best(x,s.lang)),m=inside.has(k)?'Already in this set':'';return el('button',{className:'card sub','aria-pressed':y,disabled:inside.has(k),onclick(){t.sel=y?t.sel.filter(q=>q!==k):[...t.sel,k];again()}},el('i',{textContent:y?'✓':''}),el('div',{},el('b',{dir:way(l,DIR[s.lang])||DIR[s.lang],textContent:l}),el('small',{},...chipOf(resOf(id,x.id)),m?' · '+m:'')))}):[]))}):[$('pq').value||pfilt.topic||pfilt.stat?empty('No jokes match','Try another word, topic or result.'):empty(`No ${LANG[s.lang]} jokes yet`,'Add some to your jokes first.')]));
   $('addsel').disabled=!t.sel.length;$('addsel').style.opacity=t.sel.length?1:.45;$('addsel').textContent=t.sel.length?`Add ${count(t.sel.length,'sub-joke')}`:'Tick what you want'}
 $('pq').oninput=()=>drawPick(stack.at(-1));wire($('ptopic'),$('pstat'),pfilt,()=>drawPick(stack.at(-1)));
 $('addsel').onclick=()=>{const t=stack.at(-1);if(!t.sel.length)return;
@@ -1162,13 +1178,19 @@ const longDay=s=>dateOf(s).toLocaleDateString('en-GB',{weekday:'long',day:'numer
 const near=s=>s===today()?'Today':s===plus(today(),1)?'Tomorrow':s===plus(today(),-1)?'Yesterday':day(s);
 const lists=()=>{const m=new Map(LISTS.map(([id,d])=>[id,get(id)||d]));for(const[id,l]of all('list1'))m.set(id,l);return[...m].filter(([,l])=>!l.hidden).sort((a,b)=>(a[1].pos??50)-(b[1].pos??50)||a[1].created-b[1].created)};
 const todos=()=>lists().flatMap(([id,l])=>l.type==='todo'?l.items.filter(i=>i.due&&!i.done).map(i=>({id,i,l})):[]);
+const CK={perf:'Comedy, performing',comedy:'Comedy, not performing',music:'Music',bday:'Birthday',mine:'Other'},TAG={perf:'Performing',comedy:'Not performing',music:'Music',bday:'Birthday',mine:'Other'},LN={ar:'Arabic',en:'English',both:'Arabic and English'};
+const CAKE='M4 20h16M5 20v-7a2 2 0 012-2h10a2 2 0 012 2v7M5 15c1.200 1.200 2.300 1.200 3.500 0s2.300-1.200 3.500 0 2.300 1.200 3.500 0 2.300-1.200 3.500 0M12 11V7M12 4.200v.1';
+const bornOn=(p,d)=>p.type==='bday'&&p.date&&(p.date.slice(5)===d.slice(5)||p.date.slice(5)==='02-29'&&d.slice(5)==='02-28'&&!leap(+d.slice(0,4)))&&(!p.born||+d.slice(0,4)>=p.born),leap=y=>new Date(y,1,29).getMonth()===1;
+const turns=(p,d)=>p.born&&+d.slice(0,4)>p.born?`Turns ${d.slice(0,4)-p.born}`:'';
 function agenda(d){   // everything on one day, in time order
-  const o=[];for(const[id,p]of all('plan1'))if(p.date===d)o.push({t:p.time,name:p.title.trim()||'Untitled plan',info:p.place.trim(),k:'mine',go(){go('rec',{id})}});
-  for(const[id,g]of all('gig3'))if(g.date===d)o.push({t:g.time,name:gigName(g),info:[g.type&&TYPES[g.type],LANG[g.lang],g.city!=='London'&&g.city,g.mins&&g.mins+' min'].filter(Boolean).join(' · '),k:'mine',gig:g,tag:'Gig',go(){ui.lang=g.lang;go('gig',{id})}});
+  const o=[];for(const[id,p]of all('plan1'))if(p.type==='bday'?bornOn(p,d):p.date===d)o.push({t:p.type==='bday'?'':p.time,name:p.title.trim()||'Untitled event',info:p.type==='bday'?turns(p,d):[p.type==='comedy'&&LN[p.lang],p.place.trim()].filter(Boolean).join(' · '),k:p.type||'mine',go(){go('rec',{id,on:d})}});
+  for(const[id,g]of all('gig3'))if(g.date===d)o.push({t:g.time,name:gigName(g),info:[g.type&&g.type!=='host'&&TYPES[g.type],LN[g.lang],g.city!=='London'&&g.city,g.mins&&g.mins+' min'].filter(Boolean).join(' · '),k:'perf',gig:g,tag:g.type==='host'?'Hosting':'',go(){ui.lang=g.lang;go('gig',{id})}});
   for(const{id,i,l}of todos())if(i.due===d)o.push({t:'',name:i.text,info:l.name,k:'mine',todo:true,tag:'To do',go(){go('tasks',{id})}});
   outside(d,o);return o.sort((a,b)=>(a.t||'~').localeCompare(b.t||'~'))}
-const agendaRow=x=>el('button',{className:'ev '+x.k,onclick:x.go},el('time',{textContent:x.t||(x.todo?'Due':x.gig||x.k!=='mine'?'No time':'All day')}),el('div',{},el('b',{dir:'auto',textContent:x.name}),...(x.info||x.tag?[el('span',{dir:'auto',textContent:[x.tag,x.info].filter(Boolean).join(' · ')})]:[])));
-const busyDays=()=>[...new Set([...all('plan1').map(([,p])=>p.date),...all('gig3').map(([,g])=>g.date),...todos().map(({i})=>i.due),...outsideDays()].filter(Boolean))].sort();
+const kindTag=(k,t)=>{const e=el('i',{className:'kt '+k});if(k==='bday')e.innerHTML=svg(CAKE);e.append(t||TAG[k]);return e};
+const agendaRow=x=>el('button',{className:'ev '+x.k,onclick:x.go},el('time',{textContent:x.t||(x.todo?'Due':x.k==='perf'||x.cf3?'No time':'All day')}),el('div',{},kindTag(x.k,x.tag),el('b',{dir:'auto',textContent:x.name}),...(x.info?[el('span',{dir:'auto',textContent:x.info})]:[])));
+const busyDays=()=>{const Y=+today().slice(0,4),B=all('plan1').filter(([,p])=>p.type==='bday'&&p.date).flatMap(([,p])=>[Y,Y+1].map(y=>{const d=y+p.date.slice(4);return d.endsWith('02-29')&&!leap(y)?y+'-02-28':d}).filter(d=>bornOn(p,d)));
+  return[...new Set([...all('plan1').filter(([,p])=>p.type!=='bday').map(([,p])=>p.date),...B,...all('gig3').map(([,g])=>g.date),...todos().map(({i})=>i.due),...outsideDays()].filter(Boolean))].sort()};
 
 /* weather: only the city's position is sent; the last answer is kept for when there's no signal */
 const AT={London:[51.507,-.128],Manchester:[53.483,-2.244],Birmingham:[52.481,-1.899],Leeds:[53.801,-1.549],Liverpool:[53.408,-2.991],Bristol:[51.455,-2.588],Brighton:[50.823,-.137],Edinburgh:[55.953,-3.188],Glasgow:[55.861,-4.250],Cardiff:[51.482,-3.179],Belfast:[54.597,-5.930],Paris:[48.857,2.352],Berlin:[52.520,13.405],Amsterdam:[52.368,4.904],Madrid:[40.417,-3.704],Barcelona:[41.387,2.170],Lisbon:[38.722,-9.139],Brussels:[50.850,4.352],Vienna:[48.208,16.373],Rome:[41.903,12.496],Milan:[45.464,9.190],Dublin:[53.350,-6.260],Stockholm:[59.329,18.069],Copenhagen:[55.676,12.568],Beirut:[33.894,35.502]};
@@ -1244,10 +1266,11 @@ function dayChart(w,sel,now){const ok=v=>typeof v==='number',s0=w.h.time.findInd
 let wide=innerWidth;addEventListener('resize',()=>{if(innerWidth!==wide){wide=innerWidth;if(wxOpen&&stack.at(-1).v==='start')drawToday()}});
 const titled=(t,d)=>{const b=el('strong',{});b.innerHTML=svg(d);b.append(el('span',{className:'nm',textContent:t}));return b};
 const ICON={lis:'M4 6.500l1.800 1.800L9 5M4 13l1.800 1.800L9 11.500M12.500 7H20M12.500 13.500H20M4.500 19.500h3M12.500 19.500H20',not:'M11 4.500H6A1.500 1.500 0 0 0 4.500 6v12.500A1.500 1.500 0 0 0 6 20h12a1.500 1.500 0 0 0 1.500-1.500V13M9.500 14.500l.8-3.300L18 3.500l2.500 2.500-7.700 7.700z',jok:'M12 7c-1.800-1.500-4.500-2-8-2v13c3.500 0 6.200.5 8 2 1.800-1.500 4.500-2 8-2V5c-3.500 0-6.200.5-8 2zM12 7v13',gig:'M12 3.500a3 3 0 0 0-3 3V11a3 3 0 0 0 6 0V6.500a3 3 0 0 0-3-3zM5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21M8.500 21h7'};
-function drawToday(){const T=today(),A=agenda(T),late=todos().filter(({i})=>i.due<T),next=!A.length&&busyDays().find(d=>d>T),C=towns(),add=el('button',{className:'go','aria-label':'New plan',onclick(){newRec('plan1',{date:today()})}});add.innerHTML=PLUS;
+function drawToday(){const T=today(),A=agenda(T),late=todos().filter(({i})=>i.due<T),next=!A.length&&busyDays().find(d=>d>T&&agenda(d).some(x=>!x.on)),N1=next?agenda(next).filter(x=>!x.on):[],C=towns(),soon=[1,2,3,4,5,6,7].map(n=>plus(T,n)).filter(d=>d!==next||N1[0].k!=='bday').flatMap(d=>agenda(d).filter(x=>x.k==='bday').map(x=>({d,x}))).slice(0,3),add=el('button',{className:'go','aria-label':'New event',onclick(){newRec('plan1',{date:today()})}});add.innerHTML=PLUS;
   drawMarkets();prices();sources();$('wxbox').replaceChildren(weather('London'));$('wxmore').replaceChildren(...(wxOpen&&wx.London?.now?[weather('London',1)]:[]),...C.slice(1).map(c=>weather(c,wxOpen&&wx[c]?.now)));
-  $('today').replaceChildren(el('div',{className:'hd2'},el('button',{className:'op',onclick(){go('cal')}},titled('Calendar','M4 6.500h16v13H4zM4 10.500h16M8.500 4v4M15.500 4v4'),el('span',{textContent:longDay(T)})),add),
-    ...(!ready?[]:A.length?A.map(agendaRow):[el('p',{className:'free',textContent:next?'Nothing planned today. Next up:':'Nothing planned today.'}),...(next?[el('p',{className:'nx',textContent:near(next)}),...agenda(next).slice(0,2).map(agendaRow)]:[])]),
+  $('today').replaceChildren(el('div',{className:'hd2'},el('button',{className:'op',onclick(){cal.mode='month';cal.day=T;cal.month=T.slice(0,7);cal.past=false;go('cal')}},titled('Calendar','M4 6.500h16v13H4zM4 10.500h16M8.500 4v4M15.500 4v4'),el('span',{textContent:longDay(T)})),add),
+    ...(!ready?[]:A.length?A.map(agendaRow):[el('p',{className:'free',textContent:next?'Nothing today. Next up:':'Nothing planned today.'}),...(next?[el('p',{className:'nx',textContent:near(next)+(near(next)===day(next)?'':', '+day(next))}),agendaRow(N1[0])]:[])]),
+    ...(!ready?[]:soon.map(({d,x})=>{const e=el('button',{className:'soon',onclick:x.go});e.innerHTML=svg(CAKE);e.append(el('span',{dir:'auto',textContent:`${x.name}, ${day(d)}${x.info?` (${x.info.toLowerCase()})`:''}`}));return e})),
     ...(late.length?[el('button',{className:'late',textContent:`${count(late.length,'to-do')} overdue`,onclick(){go('tasks',{id:late[0].id})}})]:[]))}
 function drawStart(){arrange();drawSig();priceHist();drawToday();lifeTile();qsize();const L=lists(),left=L.reduce((n,[,l])=>n+(l.type==='todo'||l.name==='To buy'?l.items.filter(i=>!i.done).length:0),0),G=all('gig3'),soon=G.filter(([,g])=>!g.items&&g.date>=today()).length;
   const tile=(c,t,s,f)=>el('div',{className:'tile '+c},el('button',{onclick:f},titled(t,ICON[c]),el('span',{textContent:ready?s:'Loading…'})));
@@ -1268,17 +1291,19 @@ $('qsave').onclick=()=>{if(!$('qn').value.trim())return $('qn').focus();const v=
 for(const l of['ar','en'])$('q'+l).onclick=()=>{ui.lang=l;saveUi();if(!$('qn').value.trim())return newJoke();const v=taken(),id=jokeFrom(v,l);drawStart();toast(`Saved in your ${LANG[l]} jokes`,()=>go('joke',{id,ver:l}),'Open')};
 
 /* ---------- calendar ---------- */
-const cal={mode:store.get('cn-cal')||'days',day:'',month:'',past:false};
+const cal={mode:'month',day:'',month:'',past:false};
 function drawCal(){const T=today();if(!cal.day)cal.day=T;if(!cal.month)cal.month=cal.day.slice(0,7);
-  $('cmode').replaceChildren(...seg({days:'Day list',month:'Month'},cal.mode,k=>{cal.mode=k;store.set('cn-cal',k);if(k==='month')cal.month=cal.day.slice(0,7);render()}));
-  const off=store.get('cn-calf')||[],seen=d=>agenda(d).filter(x=>!off.includes(x.k)),D=busyDays().filter(d=>!off.length||seen(d).length),set=new Set(D),o=[el('div',{className:'kinds',role:'group','aria-label':'Show or hide'},...Object.entries(CK).map(([k,n])=>el('button',{className:k,'aria-pressed':!off.includes(k),textContent:n,onclick(){store.set('cn-calf',off.includes(k)?off.filter(x=>x!==k):[...off,k]);render()}})))];
+  $('cmode').replaceChildren(...seg({days:'Day list',month:'Month'},cal.mode,k=>{cal.mode=k;if(k==='month')cal.month=cal.day.slice(0,7);render()}));
+  const F=store.get('cn-calf2')||{off:[],who:''},grp_=k=>k==='perf'?'comedy':k,keep=p=>{store.set('cn-calf2',{...F,...p});render()},pass=x=>!F.off.includes(grp_(x.k))&&!(grp_(x.k)==='comedy'&&F.who&&F.who!==x.k),seen=d=>agenda(d).filter(pass);
+  const D=cal.mode==='days'?busyDays():[],o=[el('div',{className:'kinds',role:'group','aria-label':'Show or hide'},...[['comedy','Comedy'],['music','Music'],['bday','Birthdays'],['mine','Others']].map(([k,n])=>{const e=el('button',{className:k==='comedy'?'perf':k,'aria-pressed':!F.off.includes(k),onclick(){keep({off:F.off.includes(k)?F.off.filter(x=>x!==k):[...F.off,k]})}});if(k==='bday')e.innerHTML=svg(CAKE);e.append(n);return e})),
+    ...(F.off.includes('comedy')?[]:[el('div',{className:'seg who',role:'group','aria-label':'Which comedy'},...[['','All comedy'],['perf','Performing'],['comedy','Not performing']].map(([k,n])=>el('button',{'aria-pressed':F.who===k,onclick(){keep({who:k})}},...(k?[el('i',{className:'dot '+k})]:[]),n)))])];
   if(cal.mode==='days'){const before=D.filter(d=>d<T),end=plus(T,cal.far||60),later=D.some(d=>d>end),show=[...(cal.past?before:[]),...new Set([T,...D.filter(d=>d>T&&d<=end)])];
     if(before.length)o.push(el('button',{className:'plain',textContent:cal.past?'Hide earlier days':'Show earlier days',onclick(){cal.past=!cal.past;render()}}));
     for(const d of show){const A=seen(d).filter(x=>!x.on||d===T);if(!A.length&&d!==T)continue;o.push(el('h2',{className:'grp'+(d===T?' now':''),textContent:d===T||d===plus(T,1)?`${near(d)}, ${day(d)}`:longDay(d)}),...(A.length?A.map(agendaRow):[el('p',{className:'free',textContent:'Nothing planned.'})]))}
     if(later)o.push(el('button',{className:'plain',textContent:'Show later days',onclick(){cal.far=(cal.far||60)+90;render()}}))
   }else{const[y,m]=cal.month.split('-').map(Number),first=new Date(y,m-1,1),n=new Date(y,m,0).getDate(),lead=(first.getDay()+6)%7,move=k=>{const d=new Date(y,m-1+k,1);cal.month=ymd(d).slice(0,7);cal.day=cal.month===T.slice(0,7)?T:cal.month+'-01';render()};
     o.push(el('div',{className:'mh'},el('button',{textContent:'‹','aria-label':'Previous month',onclick(){move(-1)}}),el('b',{textContent:first.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}),el('button',{textContent:'›','aria-label':'Next month',onclick(){move(1)}})),
-      el('div',{className:'mg'},...['M','T','W','T','F','S','S'].map(x=>el('span',{textContent:x,'aria-hidden':'true'})),...Array.from({length:lead},()=>el('i')),...Array.from({length:n},(_,k)=>{const d=`${cal.month}-${pad(k+1)}`,kinds=set.has(d)?[...new Set(seen(d).map(x=>x.k))]:[];return el('button',{className:d===T?'now':'','aria-pressed':d===cal.day,'aria-label':longDay(d)+(kinds.length?', has plans':''),onclick(){cal.day=d;render()}},String(k+1),el('span',{className:'dots'},...kinds.map(x=>el('i',{className:x}))))})),
+      el('div',{className:'mg'},...['M','T','W','T','F','S','S'].map(x=>el('span',{textContent:x,'aria-hidden':'true'})),...Array.from({length:lead},()=>el('i')),...Array.from({length:n},(_,k)=>{const d=`${cal.month}-${pad(k+1)}`,K=new Set(seen(d).map(x=>x.k)),L=Object.keys(CK).filter(x=>K.has(x)),b=el('button',{className:(d===T?'now ':'')+(K.has('perf')?'perf':''),'aria-pressed':d===cal.day,'aria-label':longDay(d)+(L.length?': '+L.map(x=>CK[x]).join(', '):''),onclick(){cal.day=d;render()}},el('b',{textContent:k+1}),el('span',{className:'bars'},...L.filter(x=>x!=='perf').map(x=>el('i',{className:x}))));if(K.has('bday'))b.insertAdjacentHTML('beforeend',svg(CAKE));return b})),
       el('h2',{className:'grp',textContent:longDay(cal.day)}),...(seen(cal.day).length?seen(cal.day).map(agendaRow):[el('p',{className:'free',textContent:'Nothing planned.'})]))}
   const bad=gcMsg||c3Msg||(meta_.cal?.need?'Google Calendar needs reconnecting.':'');
   o.push(el('div',{className:'srcs'},el('p',{className:'hint2',textContent:bad||[meta_.cal?.on?`Google Calendar: ${ago(gc.at).toLowerCase()}`:'Google Calendar isn’t connected',settings.cf3?`CF3 Hub: ${ago(c3.at).toLowerCase()}`:'CF3 Hub isn’t connected'].join('. ')+'.'}),el('button',{className:'plain',textContent:'Connections',onclick:linksSheet})));sources();
@@ -1286,20 +1311,29 @@ function drawCal(){const T=today();if(!cal.day)cal.day=T;if(!cal.month)cal.month
 $('cnew').onclick=()=>newRec('plan1',{date:cal.mode==='month'?cal.day:today()});
 
 /* ---------- a plan: a read-only page, and a form behind Edit ---------- */
-const FORM={plan1:{big:'title',word:'plan',f:[['title','What’s happening?','big'],['date','Date','date'],['time','Time','time'],['place','Place','line'],['notes','Notes','area']]}};
+const FORM={plan1:{word:'event'}};
+const fieldsOf=d=>d.type==='bday'?[['title','Whose birthday?','big'],['date','Date','date'],['born','Birth year','year','Optional'],['notes','Notes','area','Present ideas, for example']]:[['title',d.type==='comedy'?'Which show?':d.type==='music'?'Who’s playing?':'What’s happening?','big'],['date','Date','date'],['time','Time','time'],['place','Place','line'],['notes','Notes','area']];
+function toGig(t){   // a comedy event you perform in lives in Comedy Gigs, and shows in the calendar from there
+  const d=get(t.id),id=uid(),old=t.id,place=d.place.trim(),name=d.title.trim(),g=norm({kind:'gig3',lang:d.lang==='en'?'en':'ar',city:'London',venue:place||name,date:d.date,time:d.time,notes:[place&&name,d.notes].filter(Boolean).join('\n'),...stamp()});
+  if(g.venue||g.notes)queue(id,g);else drafts.set(id,g);entries.has(old)?queue(old,null):drafts.delete(old);ui.lang=g.lang;saveUi();for(const x of stack)if(x.id===old){x.v='gig';x.id=id;delete x.on}render();toast('This is now in Comedy Gigs too')}
 const RB={plan1:d=>!d.title.trim()&&!d.place.trim()&&!d.notes.trim()};
 function newRec(kind,p={}){const id=uid();drafts.set(id,norm({kind,...p,...stamp()}));go('rec',{id});go('rec',{id,edit:true});$('rform').querySelector('.big').focus()}
 const safe=u=>{const t=u.trim().match(/https?:\/\/\S+/i)?.[0];try{return t&&new URL(t).href}catch{return''}};
 const rating=(now,pick)=>el('div',{className:'rate',role:'group','aria-label':'Rating out of 10'},...Array.from({length:10},(_,i)=>el('button',{textContent:i+1,'aria-pressed':now===i+1,onclick(){pick(now===i+1?0:i+1)}})));
 function cityOptions(sel,now,extra){const known=Object.values(CITIES).flat(),more=[...new Set(extra.concat(now))].filter(x=>x&&!known.includes(x)).sort(),grp=(n,L)=>{const o=el('optgroup',{label:n});o.append(...L.map(x=>new Option(x,x)));return o};
   sel.replaceChildren(...Object.entries(CITIES).map(([n,L])=>grp(n,L)),...(more.length?[grp('Your other cities',more)]:[]),new Option('Other…','~other'));sel.value=now}
-function drawRec(t){const d=get(t.id),S=FORM[d.kind],E=!!t.edit,set=(k,v)=>edit(t.id,x=>x[k]=v);$('rform').hidden=$('rdel').hidden=!E;$('rview').hidden=E;$('rword').textContent='Plan';
-  if(E)return $('rform').replaceChildren(el('div',{className:'row'},el('p',{className:'lab',textContent:'Editing'}),el('button',{className:'go',textContent:'Done',onclick(){leave()}})),...S.f.map(([k,l,w,ph])=>{const id='r_'+k;
+function drawRec(t){const d=get(t.id),E=!!t.edit,set=(k,v)=>edit(t.id,x=>x[k]=v);$('rform').hidden=$('rdel').hidden=!E;$('rview').hidden=E;$('rword').textContent='Event';
+  if(E)return $('rform').replaceChildren(el('div',{className:'row'},el('p',{className:'lab',textContent:'Editing'}),el('button',{className:'go',textContent:'Done',onclick(){leave()}})),
+    el('div',{className:'chips types'},...[['comedy','Comedy'],['music','Music'],['bday','Birthday'],['','Other']].map(([k,n])=>el('button',{className:'chip '+(k==='comedy'?'perf':k||'mine'),textContent:n,'aria-pressed':d.type===k,onclick(){set('type',k);render()}}))),
+    ...(d.type==='comedy'?[el('div',{className:'fld'},el('p',{className:'lab',textContent:'Are you performing?'}),el('div',{className:'seg'},...seg({yes:'Performing',no:'Not performing'},'no',k=>{if(k==='yes')toGig(t)}))),el('div',{className:'fld'},el('p',{className:'lab',textContent:'Language'}),el('div',{className:'seg'},...seg({ar:'Arabic',en:'English',both:'Both'},d.lang,k=>{set('lang',k);render()})))]:[]),
+    ...fieldsOf(d).map(([k,l,w,ph])=>{const id='r_'+k;
+    if(w==='year')return el('div',{className:'when'},el('label',{htmlFor:id,textContent:l}),el('input',{id,type:'number',inputMode:'numeric',min:1900,max:2099,value:d.born||'',placeholder:ph,onchange(e){const v=Math.round(+e.target.value);set('born',v>1900&&v<2100?v:0)}}));
     if(w==='big')return el('input',{id,className:'big',placeholder:l,'aria-label':l,value:d[k],autocomplete:'off',dir:'auto',oninput(e){set(k,e.target.value)}});
     if(w==='area'){const e=el('textarea',{id,rows:2,value:d[k],placeholder:ph||'','aria-label':l,dir:'auto',oninput(){tall(e);set(k,e.value)}});requestAnimationFrame(()=>tall(e));return el('div',{className:'fld'},el('p',{className:'lab',textContent:l}),e)}
     const i=el('input',{id,type:w==='date'?'date':w==='time'?'time':'text',value:d[k],placeholder:ph||'',autocomplete:'off',dir:w==='line'?'auto':'ltr'});if(w==='line')i.oninput=()=>set(k,i.value);else i.onchange=()=>set(k,i.value);return el('div',{className:'when'},el('label',{htmlFor:id,textContent:l}),i)}));
   const note=el('div',{className:'fld'},el('p',{className:'lab',textContent:'Notes'}),el('p',{className:'said'+(d.notes.trim()?'':' none'),dir:'auto',textContent:d.notes.trim()||'No notes have been added yet'})),eb=el('button',{className:'go',textContent:'Edit',onclick(){go('rec',{id:t.id,edit:true})}});
-  $('rview').replaceChildren(el('h1',{dir:'auto',textContent:d.title.trim()||'Untitled plan'}),el('div',{className:'row'},el('b',{textContent:[d.date?day(d.date):'No date yet',d.time].filter(Boolean).join(', ')}),eb),...(d.place.trim()?[el('p',{className:'facts',dir:'auto',textContent:d.place})]:[]),note);}
+  const B=d.type==='bday',nx=B&&d.date?[today().slice(0,4),+today().slice(0,4)+1].map(y=>y+d.date.slice(4)).find(x=>x>=today()):'';
+  $('rview').replaceChildren(el('p',{style:'margin:12px 0 0'},kindTag(d.type||'mine')),el('h1',{dir:'auto',textContent:d.title.trim()||'Untitled event'}),el('div',{className:'row'},el('b',{textContent:B&&d.date?[dateOf(d.date).toLocaleDateString('en-GB',{day:'numeric',month:'long'}),turns(d,t.on||nx).toLowerCase()].filter(Boolean).join(', '):[d.date?day(d.date):'No date yet',d.time].filter(Boolean).join(', ')}),eb),...(B?[el('p',{className:'facts',textContent:'Repeats every year'})]:d.type==='comedy'||d.place.trim()?[el('p',{className:'facts',dir:'auto',textContent:[d.type==='comedy'&&LN[d.lang],d.place.trim()].filter(Boolean).join(' · ')})]:[]),note);}
 $('rdel').onclick=()=>{const t=stack.at(-1),d=get(t.id),w=FORM[d.kind].word;if(entries.has(t.id)){queue(t.id,null);toast(w[0].toUpperCase()+w.slice(1)+' deleted',()=>{queue(t.id,d);render()})}else drafts.delete(t.id);leave()};
 
 /* ---------- lists ---------- */
@@ -1361,7 +1395,7 @@ $('done').onclick=()=>{if($('addname').value.trim())$('add').requestSubmit();$('
 $('dlg').onclose=()=>{const t=stack.at(-1);t.v==='joke'?jokeInfo(t):render()};
 
 /* ---------- markets: Google Finance prices, read from a small sheet this app keeps in Drive ---------- */
-const MK={spx:['S&P 500','',0],ndx:['Nasdaq 100','',0],ftse:['FTSE 100','',0],oil:['Brent oil fund','$',2],gold:['Gold','$',0],btc:['Bitcoin','$',0],eth:['Ethereum','$',0],gbp:['GBP / USD','',4],eur:['EUR / USD','',4]};
+const MK={spx:['S&P 500','',0],ndx:['Nasdaq 100','',0],ftse:['FTSE 100','',0],oil:['Brent oil fund','$',2],gold:['Gold','$',0],gbp:['GBP / USD','',4],eur:['EUR / USD','',4]};
 const MSHEET=(()=>{const g=(s,x)=>`GOOGLEFINANCE("${s}"${x?`,${x}`:''})`,t=f=>`=TO_TEXT(ROUND(${f}))`,row=(k,s,chg)=>[k,t(`${g(s)}*10000`),t(chg)],
     own=(k,s)=>row(k,s,`${g(s,'"changepct"')}*10000`),fx=(k,s)=>{const back=n=>`INDEX(${g(s,`"price",TODAY()-${n}`)},2,2)`;return row(k,s,`(${g(s)}/IFERROR(${back(1)},${back(2)})-1)*1000000`)};
   return[['Prices for Salam Hub. Please leave this sheet as it is.','',''],own('spx','INDEXSP:.INX'),own('ndx','INDEXNASDAQ:NDX'),own('ftse','INDEXFTSE:UKX'),own('oil','NYSEARCA:BNO'),own('gld','NYSEARCA:GLD'),fx('btc','CURRENCY:BTCUSD'),fx('eth','CURRENCY:ETHUSD'),fx('gbp','CURRENCY:GBPUSD'),fx('eur','CURRENCY:EURUSD')].map(r=>r.map(x=>`"${x.replace(/"/g,'""')}"`).join(',')).join('\r\n')})();
@@ -1469,7 +1503,7 @@ function calQuiet(){   // a fresh pass for the calendar, at most every few hours
 const hmOf=d=>pad(d.getHours())+':'+pad(d.getMinutes());
 function fromGoogle(x){   // one Google event becomes one row on each day it covers
   if(x.status==='cancelled'||x.eventType==='workingLocation'||x.attendees?.some(a=>a.self&&a.responseStatus==='declined'))return null;
-  const s=x.start||{},e=x.end||{},o={id:str(x.id),name:str(x.summary).trim()||'Busy',place:str(x.location),url:str(x.htmlLink),mail:x.eventType==='fromGmail'};
+  const s=x.start||{},e=x.end||{},o={id:str(x.id),name:str(x.summary).trim()||'Busy',place:str(x.location),url:str(x.htmlLink),mail:x.eventType==='fromGmail',bday:x.eventType==='birthday'};
   if(s.date)return{...o,from:s.date,to:e.date&&e.date>s.date?plus(e.date,-1):s.date,t:'',end:''};
   if(!s.dateTime)return null;const a=new Date(s.dateTime),b=new Date(e.dateTime||s.dateTime);if(isNaN(a)||isNaN(b))return null;
   const last=b>a?new Date(b-1):a;return{...o,from:ymd(a),to:ymd(last),t:hmOf(a),end:hmOf(b)}}
@@ -1495,7 +1529,7 @@ async function cf3Cal(force){
 const sources=force=>{if(safe_&&!force)return;googleCal(force);cf3Cal(force)};
 function calChanged(){const v=stack.at(-1).v;if(v==='start')drawToday();else if(v==='cal')drawCal();if($('sheet').open&&$('sheet').dataset.k==='links')linksSheet()}
 const vwords=s=>fold(s).split(/[^\p{L}\d]+/u).filter(w=>w.length>3&&!['comedy','club','open','night','london','stand'].includes(w));
-const CK={cf3:'CF3',cfme:'CF3, I’m performing',mine:'Personal'};
+const gkey=id=>'g'+id.replace(/_\d{8}(T\d{6}Z)?$/,''),gkind=x=>CK[settings.kinds?.[gkey(x.id)]]?settings.kinds[gkey(x.id)]:x.bday||/birthday|\bb-?day\b|عيد ميلاد/i.test(x.name)?'bday':'mine',c3lang=x=>/english/i.test(x.type+' '+x.name)?'en':'ar';
 let ix=null;
 function byDay(){   // outside events sorted into days once, not once per day drawn
   if(ix&&ix.g===gc.items&&ix.c===c3.items&&ix.h===settings.hide)return ix;const gone=new Set(settings.hide||[]),g=new Map(),c=new Map(),add=(m,d,x)=>{const a=m.get(d);a?a.push(x):m.set(d,[x])};
@@ -1506,15 +1540,20 @@ function outside(d,o){   // adds the day's CF3 and Google events, and folds a gi
   const I=byDay();
   for(const x of I.C.get(d)||[]){const t=x.doors||x.show,w=vwords(x.venue),i=o.findIndex(y=>y.gig&&(w.some(z=>vwords(y.gig.venue).includes(z))||y.t&&[x.doors,x.show].includes(y.t)));
     const own=i>=0?o.splice(i,1)[0]:null,me=x.role||own;
-    o.push({t,name:x.name,k:me?'cfme':'cf3',tag:x.role==='host'?'CF3, you’re hosting':me?'CF3, you’re performing':'CF3',info:[x.status,x.venue].filter(Boolean).join(' · '),go(){cf3Sheet(x,own)}})}
-  for(const x of I.G.get(d)||[])o.push({t:x.from===d?x.t:'',name:x.name,k:'mine',on:x.from!==d,info:x.place.split(',')[0].trim(),tag:x.from!==x.to?`Until ${day(x.to)}`:'',go(){googleSheet(x)}})}
+    o.push({t,name:x.name,k:me?'perf':'comedy',cf3:true,tag:x.role==='host'||own?.gig.type==='host'?'Hosting':'',info:['CF3',x.status,x.venue,LN[c3lang(x)]].filter(Boolean).join(' · '),go(){cf3Sheet(x,own)}})}
+  for(const x of I.G.get(d)||[])o.push({t:x.from===d?x.t:'',name:x.name,k:gkind(x),on:x.from!==d,info:[x.from!==x.to&&`Until ${day(x.to)}`,x.place.split(',')[0].trim()].filter(Boolean).join(' · '),go(){googleSheet(x)}})}
 const outsideDays=()=>{const I=byDay();return[...I.C.keys(),...I.G.keys()]};
 const fact=(a,b)=>b?[el('p',{className:'kv'},el('span',{textContent:a}),el('b',{dir:'auto',textContent:b}))]:[];
 function infoSheet(k,name,rows,note,id,...more){const s=$('sheet');s.dataset.k='';s.replaceChildren(el('p',{className:'tagk '+k,textContent:CK[k]}),el('h2',{dir:'auto',textContent:name}),...rows.flat(),el('p',{className:'hint2',textContent:note}),...more,
   el('div',{className:'two'},el('button',{className:'alt',textContent:'Hide from calendar',onclick(){s.close();const was=settings.hide||[];saveSet({hide:[...was,id]});render();toast('Hidden',()=>{saveSet({hide:(settings.hide||[]).filter(x=>x!==id)});render()})}}),el('button',{className:'go',textContent:'Close',onclick(){s.close()}})));s.showModal()}
 const when=(a,b)=>a&&b&&a!==b?`${a} to ${b}`:a;
-const cf3Sheet=(x,own)=>infoSheet(x.role||own?'cfme':'cf3',x.name,[fact('Status',x.status||'Not set'),fact('Date',longDay(x.from)),fact('Doors',x.doors),fact('Show',x.show),fact('Type',x.type),fact('Venue',[x.venue,x.address].filter(Boolean).join(', ')),fact('You',x.role==='host'?'Hosting':x.role||own?'Performing':'Not in the line-up')],'From CF3 Hub. Make changes there.','c'+x.id,...(own?[el('button',{className:'go wide',style:'margin-bottom:10px',textContent:'Open my gig',onclick(){$('sheet').close();own.go()}})]:[]));
-const googleSheet=x=>infoSheet('mine',x.name,[fact('Date',x.from===x.to?longDay(x.from):`${longDay(x.from)} to ${longDay(x.to)}`),fact('Time',when(x.t,x.end)||'All day'),fact('Place',x.place)],x.mail?'Google added this from an email. Make changes in Google Calendar.':'From your Google Calendar. Make changes there.','g'+x.id,...(safe(x.url)?[el('a',{className:'golink',href:safe(x.url),target:'_blank',rel:'noopener',textContent:'Open in Google Calendar'})]:[]));
+function gigFrom(p){const id=uid();queue(id,norm({kind:'gig3',city:'London',...p,...stamp()}));ui.lang=p.lang;saveUi();$('sheet').close();go('gig',{id});toast('Added to Comedy Gigs')}
+const addGig=p=>el('button',{className:'go wide',style:'margin-bottom:10px',textContent:'Add to my gigs',onclick(){gigFrom(p)}});
+const cf3Sheet=(x,own)=>{const me=x.role||own;infoSheet(me?'perf':'comedy',x.name,[fact('Status',x.status||'Not set'),fact('Date',longDay(x.from)),fact('Doors',x.doors),fact('Show',x.show),fact('Type',x.type),fact('Venue',[x.venue,x.address].filter(Boolean).join(', ')),fact('You',x.role==='host'?'Hosting':me?'Performing':'Not in the line-up')],'From CF3 Hub. Make changes there.','c'+x.id,
+  ...(own?[el('button',{className:'go wide',style:'margin-bottom:10px',textContent:'Open my gig',onclick(){$('sheet').close();own.go()}})]:x.role?[addGig({venue:x.venue||x.name,date:x.from,time:x.doors||x.show,lang:c3lang(x),type:x.role==='host'?'host':/open mic/i.test(x.type+x.name)?'mic':''})]:[]))};
+const googleSheet=x=>{const k=gkind(x),logged=all('gig3').some(([,g])=>g.date===x.from);infoSheet(k,x.name,[fact('Date',x.from===x.to?longDay(x.from):`${longDay(x.from)} to ${longDay(x.to)}`),fact('Time',when(x.t,x.end)||'All day'),fact('Place',x.place)],x.mail?'Google added this from an email. Make changes in Google Calendar.':'From your Google Calendar. Make changes there.','g'+x.id,
+  el('p',{className:'lab',textContent:'Type'}),el('div',{className:'chips types'},...Object.entries(CK).map(([z,n])=>el('button',{className:'chip '+z,textContent:n,'aria-pressed':z===k,onclick(){saveSet({kinds:{...settings.kinds,[gkey(x.id)]:z}});$('sheet').close();render();googleSheet(x)}}))),
+  ...(k==='perf'&&!logged?[addGig({venue:x.place.split(',')[0].trim()||x.name,date:x.from,time:x.t,lang:'ar'})]:[]),...(safe(x.url)?[el('a',{className:'golink',href:safe(x.url),target:'_blank',rel:'noopener',textContent:'Open in Google Calendar'})]:[]))};
 const ago=t=>t?'Updated '+new Date(t).toLocaleString('en-GB',{...(Date.now()-t>864e5?{day:'numeric',month:'short'}:{}),hour:'2-digit',minute:'2-digit'}):'Not updated yet';
 function linksSheet(){const s=$('sheet'),on=meta_.cal?.on,L=settings.cf3,inp=el('input',{id:'cf3in',placeholder:'https://…','aria-label':'Private link from CF3 Hub',autocomplete:'off',autocapitalize:'off',spellcheck:false}),hid=(settings.hide||[]).length,was=$('cf3in')?.value;if(was)inp.value=was;
   s.dataset.k='links';s.replaceChildren(el('h2',{textContent:'Calendar connections'}),
@@ -1589,12 +1628,13 @@ function analyse(c){if(an[c])return an[c];const H=hist[c];if(!H||H.length<300)re
   return an[c]={D,P,a,b,S,n,now:S[n],since:D[ch],sinceP:P[ch],week:tr(W,10,40),month:tr(M,3,10),hs,r,mom:hs>0?r>70?0:1:r<30?0:-1,rec,held:s>=0?P[n]/P[s]:1,days:rec.length,year:y>=0?P[n]/P[y]-1:null}}
 const WORD={1:['▲ Up','up'],0:['Mixed','mx'],'-1':['▼ Down','dn']},pill=(v,w)=>el('i',{className:'pill '+(WORD[v]?.[1]||'mx'),textContent:w||WORD[v]?.[0]||'–'});
 const usd=x=>'$'+x.toLocaleString('en-GB',{maximumFractionDigits:0}),gbp=x=>'£'+(Math.round(x/10)*10).toLocaleString('en-GB');
+const chg=c=>{const x=mk.v[COIN[c].mk]?.[1];if(x==null)return'';const r=Math.round(x*100)/100;return el('i',{className:'chg '+(r>0?'up':r<0?'dn':''),'aria-label':`today ${r>0?'up':r<0?'down':'no change'} ${Math.abs(r).toFixed(2)}%`,textContent:`${r>0?'▲ ':r<0?'▼ ':''}${Math.abs(r).toFixed(2)}%`})};
 const spot=(c,A)=>mk.v[COIN[c].mk]?.[0]||A?.P[A.n];
 function drawSig(){const h=el('strong',{});h.innerHTML=svg('M4 4v16h16M8 15v-4M12 15V7M16 15v-6');h.append(el('span',{textContent:'Crypto signals'}));
-  const any=hist.BTC;$('sig').replaceChildren(el('header',{},h,el('span',{textContent:'Daily trend'})),...(any?Object.keys(COIN).map(c=>{const A=analyse(c),p=spot(c,A);return el('button',{className:'sg',onclick(){go('sig',{coin:c})}},el('b',{textContent:COIN[c].name}),el('span',{textContent:p?usd(p):'–'}),A?pill(A.now):'')}):[el('p',{textContent:!meta_.account?'Connect Google Drive to see signals.':!navigator.onLine?'Signals will show when you’re online.':live()?'Getting price history…':'Reconnect Google Drive to see signals.'})]))}
+  const any=hist.BTC;$('sig').replaceChildren(el('header',{},h,el('span',{textContent:'Daily trend'})),...(any?Object.keys(COIN).map(c=>{const A=analyse(c),p=spot(c,A);return el('button',{className:'sg',onclick(){go('sig',{coin:c})}},el('b',{textContent:COIN[c].name}),el('span',{},p?usd(p):'–',chg(c)),A?pill(A.now):'')}):[el('p',{textContent:!meta_.account?'Connect Google Drive to see signals.':!navigator.onLine?'Signals will show when you’re online.':live()?'Getting price history…':'Reconnect Google Drive to see signals.'})]))}
 function drawSignal(t){const c=t.coin,A=analyse(c),X=COIN[c],o=[];$('sgname').textContent=X.name;if(!A){$('sgsub').textContent='';return $('sgrows').replaceChildren(el('p',{className:'hint2',textContent:'The price history hasn’t loaded yet.'}))}
   const p=A.P[A.n],a=A.a[A.n],b=A.b[A.n],ov=(x,y)=>p>x?'above':'below',L=(t_,h)=>el('a',{href:h,target:'_blank',rel:'noopener',textContent:t_}),row=(n,v,w,...txt)=>el('div',{className:'bg'},el('div',{},el('b',{textContent:n}),pill(v,w)),el('p',{},...txt));
-  $('sgsub').replaceChildren(el('b',{textContent:usd(spot(c,A))}),pill(A.now));
+  $('sgsub').replaceChildren(el('b',{textContent:usd(spot(c,A))}),chg(c),pill(A.now));
   o.push(el('p',{className:'lead',textContent:`${A.now===1?'Up':A.now===-1?'Down':'Mixed'}: the last daily close, ${usd(p)}, is ${ov(a)===ov(b)?`${ov(a)} both its 50-day average (${usd(a)}) and its 200-day average (${usd(b)})`:`${ov(a)} its 50-day average (${usd(a)}) but ${ov(b)} its 200-day average (${usd(b)})`}.`}),
     el('p',{className:'hint2',textContent:`It has been ${A.now===1?'up':A.now===-1?'down':'mixed'} since ${longDay(A.since)}, when the price was ${usd(A.sinceP)}. It’s worked out once a day, from the close on ${day(A.D[A.n])}.`}),priceChart(t,A),
     el('h2',{textContent:'In the background'}),el('p',{className:'hint2',textContent:'These don’t change the signal above. In testing they didn’t help as much.'}),
